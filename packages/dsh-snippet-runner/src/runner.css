@@ -1,0 +1,21 @@
+.snr-panel { padding:12px; color:#e6edf8; font:12px/1.5 system-ui,-apple-system,sans-serif; }
+.snr-head { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:8px; }
+.snr-row { display:flex; align-items:center; gap:6px; }
+.snr-panel button { padding:4px 8px; border-radius:6px; border:1px solid #ffffff24; background:#192338; color:#e6edf8; cursor:pointer; font-size:11px; }
+.snr-primary { background:#2563eb33!important; border-color:#60a5fa88!important; color:#bfdbfe!important; }
+.snr-chips { display:flex; gap:5px; flex-wrap:wrap; margin-bottom:8px; }
+.snr-chip { display:inline-flex; align-items:center; }
+.snr-x { margin-left:2px; padding:2px 5px!important; color:#fca5a5!important; }
+.snr-input, .snr-panel textarea { background:#0e1524; color:#e6edf8; border:1px solid #ffffff28; border-radius:6px; padding:6px 8px; font:11px/1.5 ui-monospace,Consolas,monospace; box-sizing:border-box; }
+.snr-input { flex:1; }
+.snr-panel textarea { width:100%; resize:vertical; margin-bottom:8px; }
+.snr-out { padding:8px 10px; border-radius:8px; border:1px solid #ffffff1c; background:#0b1220; }
+.snr-out.ok { border-color:#34d39955; }
+.snr-out.bad { border-color:#f8717166; background:#241319; color:#fecaca; }
+.snr-out pre { margin:4px 0 0; white-space:pre-wrap; font:11px/1.45 ui-monospace,Consolas,monospace; }
+.snr-log { font:11px/1.4 ui-monospace,Consolas,monospace; color:#93c5fd; }
+.snr-notice { margin-top:8px; padding:6px 8px; border-radius:6px; background:#1c2940; color:#93c5fd; font-size:11px; }
+.snr-mask { position:fixed; inset:0; z-index:9998; background:#00000070; display:grid; place-items:center; padding:16px; }
+.snr-modal { width:min(640px,100%); background:#0f1624; border:1px solid #2b3a59; border-radius:12px; box-shadow:0 16px 48px #000a; }
+.snr-tbtn { width:28px; height:28px; display:inline-grid; place-items:center; border:0; border-radius:6px; background:transparent; color:inherit; cursor:pointer; }
+.snr-tbtn:hover { background:#ffffff14; }

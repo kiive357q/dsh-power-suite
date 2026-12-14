@@ -1,0 +1,18 @@
+.clg-panel { padding:12px; color:#e6edf8; font:12px/1.5 system-ui,-apple-system,sans-serif; }
+.clg-head { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:8px; }
+.clg-row { display:flex; align-items:center; gap:6px; }
+.clg-input, .clg-panel select { background:#0e1524; color:#e6edf8; border:1px solid #ffffff28; border-radius:6px; padding:5px 8px; font:inherit; }
+.clg-input { flex:1; min-width:0; }
+.clg-panel button { padding:4px 9px; border-radius:6px; border:1px solid #ffffff24; background:#192338; color:#e6edf8; cursor:pointer; font-size:11px; }
+.clg-primary { background:#2563eb33!important; border-color:#60a5fa88!important; color:#bfdbfe!important; }
+.clg-check { display:flex; align-items:center; gap:7px; margin-bottom:8px; color:#b7c5df; }
+.clg-banner { display:flex; align-items:center; justify-content:space-between; padding:8px 10px; border-radius:8px; border:1px solid #60a5fa44; background:#121e33; margin-bottom:6px; }
+.clg-banner small { display:block; color:#93a6c8; font-size:10px; }
+.clg-pill { margin-left:6px; padding:1px 6px; border-radius:99px; font-size:10px; background:#34d39926; color:#86efac; }
+.clg-pre { background:#0a0f1a; border:1px solid #ffffff1c; border-radius:8px; padding:10px; margin:0; max-height:280px; overflow:auto; white-space:pre-wrap; font:11px/1.5 ui-monospace,Consolas,monospace; }
+.clg-muted { color:#93a6c8; font-size:11px; }
+.clg-notice { margin-top:8px; padding:6px 8px; border-radius:6px; background:#1c2940; color:#93c5fd; font-size:11px; }
+.clg-mask { position:fixed; inset:0; z-index:9998; background:#00000070; display:grid; place-items:center; padding:16px; }
+.clg-modal { width:min(640px,100%); background:#0f1624; border:1px solid #2b3a59; border-radius:12px; box-shadow:0 16px 48px #000a; }
+.clg-tbtn { width:28px; height:28px; display:inline-grid; place-items:center; border:0; border-radius:6px; background:transparent; color:inherit; cursor:pointer; }
+.clg-tbtn:hover { background:#ffffff14; }

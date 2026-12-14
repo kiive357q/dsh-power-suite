@@ -1,0 +1,3 @@
+- insert:
+    - id: snippet-runner
+      name: 'dsh-snippet-runner'
