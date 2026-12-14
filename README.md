@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-**A curated 20-in-1 monorepo of zero-bloat, offline-first developer, AI & research plugins for DeepSeek Harness (`0.2.2-rc.5+`).**
+**A curated 24-in-1 monorepo of zero-bloat, offline-first developer, DevOps, AI & research plugins for DeepSeek Harness (`0.2.2-rc.5+`).**
 
 Every plugin under `packages/` ships with:
 - Native DSH `0.2.2-rc.5+` right-sidebar workbench + 28px conversation toolbar modal trigger
@@ -10,7 +10,7 @@ Every plugin under `packages/` ships with:
 - Prebuilt standalone `.tgz` tarball attached to [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases)
 - Automated Node `node:test` verification suite & zero external runtime dependencies
 
-## Included Plugins (20 Total)
+## Included Plugins (24 Total)
 
 | Plugin | Version | Highlights | Slash Commands |
 | --- | --- | --- | --- |
@@ -34,6 +34,10 @@ Every plugin under `packages/` ships with:
 | [`dsh-svg-icon-inspector`](packages/dsh-svg-icon-inspector) | `0.1.0` | Offline SVG XSS sanitizer, minifier, Data-URI encoder & React JSX component converter | `/svg-clean`, `/svg-jsx` |
 | [`dsh-unit-num-converter`](packages/dsh-unit-num-converter) | `0.1.0` | BigInt DEC/HEX/BIN/OCT radix converter, SI/IEC bytes & local LLM VRAM + KV-cache estimator | `/radix`, `/vram` |
 | [`dsh-toml-config-lab`](packages/dsh-toml-config-lab) | `0.1.0` | Zero-dependency TOML / INI <-> JSON bidirectional converter (`pyproject.toml`, `Cargo.toml`) | `/toml-json` |
+| [`dsh-sql-formatter-lab`](packages/dsh-sql-formatter-lab) | `0.1.0` | Offline SQL pretty-formatter, minifier & destructive query safety linter (`DELETE/UPDATE` without `WHERE`) | `/sql-fmt`, `/sql-lint` |
+| [`dsh-dockerfile-auditor`](packages/dsh-dockerfile-auditor) | `0.1.0` | Offline Dockerfile security & image-size static auditor (12 rules, 0–100 score, non-root & secret checks) | `/docker-audit` |
+| [`dsh-chmod-cidr-lab`](packages/dsh-chmod-cidr-lab) | `0.1.0` | IPv4 CIDR subnet calculator (mask, range, hosts, IP membership) & interactive Unix `chmod` matrix | `/cidr`, `/chmod` |
+| [`dsh-openapi-explorer`](packages/dsh-openapi-explorer) | `0.1.0` | Offline OpenAPI 3.x / Swagger 2.0 JSON endpoint browser & one-click `cURL`/`fetch()` snippet generator | `/openapi-list` |
 
 ## Quick Install
 
@@ -45,7 +49,7 @@ dsh plugin --profile desktop add ./dsh-json-schema-lab-0.1.0.tgz
 dsh plugin --profile desktop add ./dsh-log-tailer-0.1.0.tgz
 ```
 
-## Build, Test & Pack All 20 Plugins
+## Build, Test & Pack All 24 Plugins
 
 ```bash
 npm run build:all

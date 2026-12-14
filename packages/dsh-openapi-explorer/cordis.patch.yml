@@ -1,0 +1,3 @@
+- insert:
+    - id: openapi-explorer
+      name: 'dsh-openapi-explorer'

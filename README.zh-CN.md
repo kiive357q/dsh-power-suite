@@ -1,10 +1,10 @@
-# dsh-power-suite · DeepSeek Harness 20 合 1 离线开发者与科研效率插件套件
+# dsh-power-suite · DeepSeek Harness 24 合 1 离线开发、运维与科研插件套件
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-面向 **DeepSeek Harness (`0.2.2-rc.5+`)** 的 20 合 1 零依赖、离线优先开发者与科研插件合集仓库。`packages/` 下每款插件均可独立安装，自带右侧栏工作台、28px 输入栏弹窗、零 Token 原生斜杠命令与自动化测试，并在 [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases) 附带独立预构建 `.tgz` 安装包。
+面向 **DeepSeek Harness (`0.2.2-rc.5+`)** 的 24 合 1 零依赖、离线优先开发/运维/科研插件合集仓库。`packages/` 下每款插件均可独立安装，自带右侧栏工作台、28px 输入栏弹窗、零 Token 原生斜杠命令与自动化测试，并在 [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases) 附带独立预构建 `.tgz` 安装包。
 
-## 内置插件一览（20 款）
+## 内置插件一览（24 款）
 
 | 插件包 | 版本 | 核心能力 | 斜杠命令 |
 | --- | --- | --- | --- |
@@ -28,6 +28,10 @@
 | [`dsh-svg-icon-inspector`](packages/dsh-svg-icon-inspector) | `0.1.0` | 离线 SVG XSS 清洗、体积压缩、Data-URI 与 React JSX 图标组件一键生成器 | `/svg-clean`, `/svg-jsx` |
 | [`dsh-unit-num-converter`](packages/dsh-unit-num-converter) | `0.1.0` | BigInt 进制互转、SI/IEC 字节换算与本地 LLM 参数量/量化/KV Cache 显存估算器 | `/radix`, `/vram` |
 | [`dsh-toml-config-lab`](packages/dsh-toml-config-lab) | `0.1.0` | 零依赖 TOML/INI 与 JSON 双向转换及配置文件解析台（适配 `pyproject.toml`/`Cargo.toml`） | `/toml-json` |
+| [`dsh-sql-formatter-lab`](packages/dsh-sql-formatter-lab) | `0.1.0` | 离线 SQL 格式化/压缩与危险语句静态审查器（拦截无 `WHERE` 的删改、`DROP`/`TRUNCATE`） | `/sql-fmt`, `/sql-lint` |
+| [`dsh-dockerfile-auditor`](packages/dsh-dockerfile-auditor) | `0.1.0` | 离线 Dockerfile 安全与镜像体积静态审查（12 条规则、0–100 评分、非 root 与密钥泄漏检测） | `/docker-audit` |
+| [`dsh-chmod-cidr-lab`](packages/dsh-chmod-cidr-lab) | `0.1.0` | 离线 IPv4 CIDR 子网掩码/范围/归属计算器 + Unix `chmod` 八进制/符号交互权限矩阵 | `/cidr`, `/chmod` |
+| [`dsh-openapi-explorer`](packages/dsh-openapi-explorer) | `0.1.0` | 离线 OpenAPI 3.x / Swagger 2.0 JSON 接口浏览器与一键 `cURL`/`fetch()` 代码生成器 | `/openapi-list` |
 
 ## 开源协议
 

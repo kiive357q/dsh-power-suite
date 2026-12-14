@@ -1,0 +1,3 @@
+- insert:
+    - id: dockerfile-auditor
+      name: 'dsh-dockerfile-auditor'

@@ -1,0 +1,3 @@
+- insert:
+    - id: chmod-cidr-lab
+      name: 'dsh-chmod-cidr-lab'

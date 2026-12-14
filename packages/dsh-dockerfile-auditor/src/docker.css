@@ -1,0 +1,20 @@
+.dfa-panel { padding:12px; color:#e6edf8; font:12px/1.5 system-ui,-apple-system,sans-serif; }
+.dfa-head { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:8px; }
+.dfa-row { display:flex; align-items:center; gap:6px; }
+.dfa-input, .dfa-panel textarea { background:#0e1524; color:#e6edf8; border:1px solid #ffffff28; border-radius:6px; padding:5px 8px; font:11px/1.45 ui-monospace,Consolas,monospace; box-sizing:border-box; }
+.dfa-input { flex:1; }
+.dfa-panel textarea { width:100%; margin-bottom:8px; resize:vertical; }
+.dfa-panel button { padding:4px 8px; border-radius:6px; border:1px solid #ffffff24; background:#192338; color:#e6edf8; cursor:pointer; font-size:11px; }
+.dfa-primary { background:#2563eb33!important; border-color:#60a5fa88!important; color:#bfdbfe!important; }
+.dfa-score { display:flex; justify-content:space-between; align-items:center; padding:8px 10px; border-radius:8px; margin-bottom:8px; background:#122b22; border:1px solid #34d39955; }
+.dfa-score.grade-C, .dfa-score.grade-D { background:#35161e; border-color:#f8717166; }
+.dfa-list { display:flex; flex-direction:column; gap:5px; max-height:200px; overflow-y:auto; }
+.dfa-ok { padding:8px; border-radius:6px; background:#122b22; color:#86efac; }
+.dfa-item { padding:6px 8px; border-radius:6px; font-size:11px; border:1px solid #ffffff1a; background:#121928; }
+.dfa-item.sev-high { border-color:#f8717166; background:#2b1218; color:#fecaca; }
+.dfa-item.sev-medium { border-color:#fbbf2466; background:#2b2210; color:#fde68a; }
+.dfa-notice { margin-top:8px; padding:6px 8px; border-radius:6px; background:#1c2940; color:#93c5fd; font-size:11px; }
+.dfa-mask { position:fixed; inset:0; z-index:9998; background:#00000070; display:grid; place-items:center; padding:16px; }
+.dfa-modal { width:min(640px,100%); background:#0f1624; border:1px solid #2b3a59; border-radius:12px; box-shadow:0 16px 48px #000a; }
+.dfa-tbtn { width:28px; height:28px; display:inline-grid; place-items:center; border:0; border-radius:6px; background:transparent; color:inherit; cursor:pointer; }
+.dfa-tbtn:hover { background:#ffffff14; }
