@@ -1,8 +1,8 @@
 {
   "name": "dsh-power-suite",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "private": true,
-  "description": "Curated 40-in-1 offline-first developer, DevOps, AI & research plugin suite for DeepSeek Harness (0.2.2-rc.5+).",
+  "description": "Curated 44-in-1 offline-first developer, DevOps, AI & research plugin suite for DeepSeek Harness (0.2.2-rc.5+).",
   "type": "module",
   "scripts": {
     "build:all": "node scripts/suite.mjs build",

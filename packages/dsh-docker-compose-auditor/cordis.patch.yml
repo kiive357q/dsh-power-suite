@@ -1,0 +1,3 @@
+- insert:
+    - id: docker-compose-auditor
+      name: 'dsh-docker-compose-auditor'

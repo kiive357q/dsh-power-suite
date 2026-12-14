@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.9.0 (2026-12-14)
+- Expanded `dsh-power-suite` from 40 to **44** prebuilt, tested DeepSeek Harness `0.2.2-rc.5+` plugins:
+  - **`dsh-curl-code-converter@0.1.0`**: Offline cURL parser & JS `fetch()` / Python `httpx` / Go `net/http` / PowerShell code generator (`/curl-fetch`, `/curl-py`).
+  - **`dsh-protobuf-schema-lab@0.1.0`**: Offline `.proto` parser, field-tag conflict/reserved-range linter, gRPC service browser & TypeScript emitter (`/proto-inspect`).
+  - **`dsh-ssl-pem-inspector@0.1.0`**: Offline X.509 TLS certificate & PEM public-key inspector with expiry countdown & private-key guard (`/cert-info`).
+  - **`dsh-docker-compose-auditor@0.1.0`**: Offline `docker-compose.yml` topology visualizer, host port-collision & circular `depends_on` detector + security auditor (`/compose-audit`).
+
 ## v0.8.0 (2026-12-14)
 - Expanded `dsh-power-suite` from 36 to **40** prebuilt, tested DeepSeek Harness `0.2.2-rc.5+` plugins:
   - **`dsh-yaml-k8s-linter@0.1.0`**: Offline YAML syntax/tab/duplicate-key linter & Kubernetes manifest hardening auditor (`/k8s-audit`).

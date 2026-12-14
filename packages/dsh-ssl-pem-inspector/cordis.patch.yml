@@ -1,0 +1,3 @@
+- insert:
+    - id: ssl-pem-inspector
+      name: 'dsh-ssl-pem-inspector'

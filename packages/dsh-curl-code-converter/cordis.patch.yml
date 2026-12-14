@@ -1,0 +1,3 @@
+- insert:
+    - id: curl-code-converter
+      name: 'dsh-curl-code-converter'

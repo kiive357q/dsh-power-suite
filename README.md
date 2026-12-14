@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-**A curated 40-in-1 monorepo of zero-bloat, offline-first developer, DevOps, AI & research plugins for DeepSeek Harness (`0.2.2-rc.5+`).**
+**A curated 44-in-1 monorepo of zero-bloat, offline-first developer, DevOps, AI & research plugins for DeepSeek Harness (`0.2.2-rc.5+`).**
 
 Every plugin under `packages/` ships with:
 - Native DSH `0.2.2-rc.5+` right-sidebar workbench + 28px conversation toolbar modal trigger
@@ -10,7 +10,7 @@ Every plugin under `packages/` ships with:
 - Prebuilt standalone `.tgz` tarball attached to [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases)
 - Automated Node `node:test` verification suite & zero external runtime dependencies
 
-## Included Plugins (40 Total)
+## Included Plugins (44 Total)
 
 | Plugin | Version | Highlights | Slash Commands |
 | --- | --- | --- | --- |
@@ -54,6 +54,10 @@ Every plugin under `packages/` ships with:
 | [`dsh-url-query-studio`](packages/dsh-url-query-studio) | `0.1.0` | Offline RFC 3986 URL breakdown inspector, UTM/tracker stripper & IDN punycode/credential guard | `/url-parse`, `/url-clean` |
 | [`dsh-makefile-task-runner`](packages/dsh-makefile-task-runner) | `0.1.0` | Read-only workspace task & script catalog for `package.json`, `Makefile`, `justfile` & `pyproject.toml` | `/tasks` |
 | [`dsh-math-matrix-stats`](packages/dsh-math-matrix-stats) | `0.1.0` | Zero-`eval` scientific expression evaluator, descriptive stats (IQR/P95/P99) & matrix transpose/det analyzer | `/calc`, `/stats` |
+| [`dsh-curl-code-converter`](packages/dsh-curl-code-converter) | `0.1.0` | Offline cURL parser & HTTP client snippet generator for JS `fetch()`, Python `httpx`, Go `net/http` & PowerShell | `/curl-fetch`, `/curl-py` |
+| [`dsh-protobuf-schema-lab`](packages/dsh-protobuf-schema-lab) | `0.1.0` | Offline `.proto` parser, field-tag conflict/reserved-range linter, gRPC RPC browser & TypeScript interface emitter | `/proto-inspect` |
+| [`dsh-ssl-pem-inspector`](packages/dsh-ssl-pem-inspector) | `0.1.0` | Offline X.509 TLS certificate & PEM public-key inspector (expiry countdown, SANs, SHA-256 & private-key guard) | `/cert-info` |
+| [`dsh-docker-compose-auditor`](packages/dsh-docker-compose-auditor) | `0.1.0` | Offline `docker-compose.yml` topology map, host port-collision & circular `depends_on` detector + security auditor | `/compose-audit` |
 
 ## Quick Install
 
@@ -65,7 +69,7 @@ dsh plugin --profile desktop add ./dsh-json-schema-lab-0.1.0.tgz
 dsh plugin --profile desktop add ./dsh-log-tailer-0.1.0.tgz
 ```
 
-## Build, Test & Pack All 40 Plugins
+## Build, Test & Pack All 44 Plugins
 
 ```bash
 npm run build:all

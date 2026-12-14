@@ -1,0 +1,39 @@
+.pem-tbtn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 28px; height: 28px; border: 0; border-radius: 6px;
+  background: transparent; color: inherit; cursor: pointer;
+}
+.pem-tbtn:hover { background: rgba(128,128,128,.16); }
+.pem-mask {
+  position: fixed; inset: 0; z-index: 9999; display: flex; align-items: center; justify-content: center;
+  background: rgba(10,12,18,.56); backdrop-filter: blur(2px);
+}
+.pem-modal {
+  width: min(740px, 94vw); max-height: 86vh; overflow: auto; border-radius: 12px;
+  background: var(--bg-primary, #14171f); color: var(--text-primary, #e7eaf0);
+  border: 1px solid rgba(148,163,184,.25); padding: 14px;
+}
+.pem-panel { display: flex; flex-direction: column; gap: 10px; font-size: 12.5px; }
+.pem-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.pem-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.pem-panel input, .pem-panel textarea {
+  width: 100%; box-sizing: border-box; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px; padding: 7px 8px; border-radius: 6px; border: 1px solid rgba(148,163,184,.28);
+  background: rgba(15,23,42,.38); color: inherit;
+}
+.pem-row input { flex: 1; min-width: 180px; }
+.pem-panel button {
+  border: 1px solid rgba(148,163,184,.3); border-radius: 6px; padding: 3px 9px;
+  background: rgba(148,163,184,.12); color: inherit; cursor: pointer; font-size: 12px;
+}
+.pem-panel button.pem-primary { background: #2563eb; border-color: #2563eb; color: #fff; }
+.pem-meta { font-size: 11.5px; opacity: .82; }
+.pem-danger { padding: 7px 9px; border-radius: 6px; background: rgba(239,68,68,.16); color: #fca5a5; font-size: 12px; }
+.pem-list { display: flex; flex-direction: column; gap: 8px; }
+.pem-card {
+  display: flex; flex-direction: column; gap: 4px; padding: 8px 10px; border-radius: 8px;
+  background: rgba(148,163,184,.08); font-size: 11.5px; word-break: break-all;
+}
+.pem-card.st-valid { border-left: 3px solid #22c55e; }
+.pem-card.st-expiring_soon { border-left: 3px solid #f59e0b; }
+.pem-card.st-expired { border-left: 3px solid #ef4444; }

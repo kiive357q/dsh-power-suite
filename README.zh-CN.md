@@ -1,10 +1,10 @@
-# dsh-power-suite · DeepSeek Harness 40 合 1 离线开发、运维与科研插件套件
+# dsh-power-suite · DeepSeek Harness 44 合 1 离线开发、运维与科研插件套件
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-面向 **DeepSeek Harness (`0.2.2-rc.5+`)** 的 40 合 1 零依赖、离线优先开发/运维/科研插件合集仓库。`packages/` 下每款插件均可独立安装，自带右侧栏工作台、28px 输入栏弹窗、零 Token 原生斜杠命令与自动化测试，并在 [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases) 附带独立预构建 `.tgz` 安装包。
+面向 **DeepSeek Harness (`0.2.2-rc.5+`)** 的 44 合 1 零依赖、离线优先开发/运维/科研插件合集仓库。`packages/` 下每款插件均可独立安装，自带右侧栏工作台、28px 输入栏弹窗、零 Token 原生斜杠命令与自动化测试，并在 [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases) 附带独立预构建 `.tgz` 安装包。
 
-## 内置插件一览（40 款）
+## 内置插件一览（44 款）
 
 | 插件包 | 版本 | 核心能力 | 斜杠命令 |
 | --- | --- | --- | --- |
@@ -48,6 +48,10 @@
 | [`dsh-url-query-studio`](packages/dsh-url-query-studio) | `0.1.0` | 离线 RFC 3986 URL 拆解器、UTM/追踪参数一键剥离器与 IDN 同形字/明文凭据警报 | `/url-parse`, `/url-clean` |
 | [`dsh-makefile-task-runner`](packages/dsh-makefile-task-runner) | `0.1.0` | 只读工作区脚本任务目录（自动扫描 `package.json`、`Makefile`、`justfile`、`pyproject.toml`） | `/tasks` |
 | [`dsh-math-matrix-stats`](packages/dsh-math-matrix-stats) | `0.1.0` | 零 `eval` 安全科学表达式计算器、描述统计（均值/标准差/IQR/P95/P99）与矩阵转置/行列式分析台 | `/calc`, `/stats` |
+| [`dsh-curl-code-converter`](packages/dsh-curl-code-converter) | `0.1.0` | 离线 cURL 命令解析与多语言客户端代码生成器（JS `fetch()` / Python `httpx` / Go `net/http` / PowerShell） | `/curl-fetch`, `/curl-py` |
+| [`dsh-protobuf-schema-lab`](packages/dsh-protobuf-schema-lab) | `0.1.0` | 离线 `.proto` 解析器、字段编号冲突/保留段审查、gRPC 服务浏览与 TypeScript 接口生成器 | `/proto-inspect` |
+| [`dsh-ssl-pem-inspector`](packages/dsh-ssl-pem-inspector) | `0.1.0` | 离线 X.509 SSL/TLS 证书与 PEM 公钥检视台（到期倒计时、SAN、SHA-256 指纹与私钥防泄漏警告） | `/cert-info` |
+| [`dsh-docker-compose-auditor`](packages/dsh-docker-compose-auditor) | `0.1.0` | 离线 `docker-compose.yml` 服务拓扑图、宿主机端口冲突检测、循环依赖与容器安全审计器 | `/compose-audit` |
 
 ## 开源协议
 
