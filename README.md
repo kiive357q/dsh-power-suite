@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-**A curated 44-in-1 monorepo of zero-bloat, offline-first developer, DevOps, AI & research plugins for DeepSeek Harness (`0.2.2-rc.5+`).**
+**A curated 50-in-1 monorepo of zero-bloat, offline-first developer, DevOps, AI & research plugins for DeepSeek Harness (`0.2.2-rc.5+`).**
 
 Every plugin under `packages/` ships with:
 - Native DSH `0.2.2-rc.5+` right-sidebar workbench + 28px conversation toolbar modal trigger
@@ -10,7 +10,7 @@ Every plugin under `packages/` ships with:
 - Prebuilt standalone `.tgz` tarball attached to [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases)
 - Automated Node `node:test` verification suite & zero external runtime dependencies
 
-## Included Plugins (44 Total)
+## Included Plugins (50 Total)
 
 | Plugin | Version | Highlights | Slash Commands |
 | --- | --- | --- | --- |
@@ -58,6 +58,12 @@ Every plugin under `packages/` ships with:
 | [`dsh-protobuf-schema-lab`](packages/dsh-protobuf-schema-lab) | `0.1.0` | Offline `.proto` parser, field-tag conflict/reserved-range linter, gRPC RPC browser & TypeScript interface emitter | `/proto-inspect` |
 | [`dsh-ssl-pem-inspector`](packages/dsh-ssl-pem-inspector) | `0.1.0` | Offline X.509 TLS certificate & PEM public-key inspector (expiry countdown, SANs, SHA-256 & private-key guard) | `/cert-info` |
 | [`dsh-docker-compose-auditor`](packages/dsh-docker-compose-auditor) | `0.1.0` | Offline `docker-compose.yml` topology map, host port-collision & circular `depends_on` detector + security auditor | `/compose-audit` |
+| [`dsh-case-string-lab`](packages/dsh-case-string-lab) | `0.1.0` | Acronym-aware identifier case converter (`camel`/`Pascal`/`snake`/`kebab`/`SCREAMING`) & multiline sort/dedupe tool | `/case`, `/dedupe-lines` |
+| [`dsh-base-datauri-codec`](packages/dsh-base-datauri-codec) | `0.1.0` | Offline `xxd`-style UTF-8 hex dump inspector, HTML entity codec & Data-URI encoder/decoder | `/hexdump`, `/html-esc` |
+| [`dsh-cron-systemd-gen`](packages/dsh-cron-systemd-gen) | `0.1.0` | Hardened Linux `systemd` `.service`/`.timer` unit builder & Windows PowerShell `Register-ScheduledTask` generator | `/systemd-gen` |
+| [`dsh-nginx-caddy-gen`](packages/dsh-nginx-caddy-gen) | `0.1.0` | Production Nginx & Caddy reverse-proxy generator with WebSocket, AI/LLM SSE unbuffered streaming & TLS headers | `/nginx-proxy`, `/caddy-proxy` |
+| [`dsh-license-header-gen`](packages/dsh-license-header-gen) | `0.1.0` | Offline SPDX Open-Source `LICENSE` text & multi-language source-file header generator (7 licenses) | `/spdx` |
+| [`dsh-prompt-eval-rubric`](packages/dsh-prompt-eval-rubric) | `0.1.0` | Deterministic zero-API LLM output evaluation rubric engine (JSON/regex/length/forbidden assertions) & Markdown scorecard | `/eval-output` |
 
 ## Quick Install
 
@@ -69,7 +75,7 @@ dsh plugin --profile desktop add ./dsh-json-schema-lab-0.1.0.tgz
 dsh plugin --profile desktop add ./dsh-log-tailer-0.1.0.tgz
 ```
 
-## Build, Test & Pack All 44 Plugins
+## Build, Test & Pack All 50 Plugins
 
 ```bash
 npm run build:all

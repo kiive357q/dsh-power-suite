@@ -1,0 +1,3 @@
+- insert:
+    - id: nginx-caddy-gen
+      name: 'dsh-nginx-caddy-gen'

@@ -1,0 +1,3 @@
+- insert:
+    - id: license-header-gen
+      name: 'dsh-license-header-gen'

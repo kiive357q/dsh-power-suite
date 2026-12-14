@@ -1,10 +1,10 @@
-# dsh-power-suite · DeepSeek Harness 44 合 1 离线开发、运维与科研插件套件
+# dsh-power-suite · DeepSeek Harness 50 合 1 离线开发、运维与科研插件套件
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-面向 **DeepSeek Harness (`0.2.2-rc.5+`)** 的 44 合 1 零依赖、离线优先开发/运维/科研插件合集仓库。`packages/` 下每款插件均可独立安装，自带右侧栏工作台、28px 输入栏弹窗、零 Token 原生斜杠命令与自动化测试，并在 [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases) 附带独立预构建 `.tgz` 安装包。
+面向 **DeepSeek Harness (`0.2.2-rc.5+`)** 的 50 合 1 零依赖、离线优先开发/运维/科研插件合集仓库。`packages/` 下每款插件均可独立安装，自带右侧栏工作台、28px 输入栏弹窗、零 Token 原生斜杠命令与自动化测试，并在 [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases) 附带独立预构建 `.tgz` 安装包。
 
-## 内置插件一览（44 款）
+## 内置插件一览（50 款）
 
 | 插件包 | 版本 | 核心能力 | 斜杠命令 |
 | --- | --- | --- | --- |
@@ -52,6 +52,12 @@
 | [`dsh-protobuf-schema-lab`](packages/dsh-protobuf-schema-lab) | `0.1.0` | 离线 `.proto` 解析器、字段编号冲突/保留段审查、gRPC 服务浏览与 TypeScript 接口生成器 | `/proto-inspect` |
 | [`dsh-ssl-pem-inspector`](packages/dsh-ssl-pem-inspector) | `0.1.0` | 离线 X.509 SSL/TLS 证书与 PEM 公钥检视台（到期倒计时、SAN、SHA-256 指纹与私钥防泄漏警告） | `/cert-info` |
 | [`dsh-docker-compose-auditor`](packages/dsh-docker-compose-auditor) | `0.1.0` | 离线 `docker-compose.yml` 服务拓扑图、宿主机端口冲突检测、循环依赖与容器安全审计器 | `/compose-audit` |
+| [`dsh-case-string-lab`](packages/dsh-case-string-lab) | `0.1.0` | 离线标识符命名风格互转（驼峰/帕斯卡/蛇形/短横线/常量）与多行文本排序去重器 | `/case`, `/dedupe-lines` |
+| [`dsh-base-datauri-codec`](packages/dsh-base-datauri-codec) | `0.1.0` | 离线 `xxd` 风格 UTF-8 十六进制转储、HTML 实体编解码与 Data-URI 构建/解析台 | `/hexdump`, `/html-esc` |
+| [`dsh-cron-systemd-gen`](packages/dsh-cron-systemd-gen) | `0.1.0` | 离线加固版 Linux `systemd` 服务/定时器单元与 Windows `Register-ScheduledTask` 脚本生成器 | `/systemd-gen` |
+| [`dsh-nginx-caddy-gen`](packages/dsh-nginx-caddy-gen) | `0.1.0` | 离线生产级 Nginx 与 Caddy 反向代理配置生成器（内置 WebSocket、AI/LLM SSE 无缓冲流式输出与 TLS 加固） | `/nginx-proxy`, `/caddy-proxy` |
+| [`dsh-license-header-gen`](packages/dsh-license-header-gen) | `0.1.0` | 离线 SPDX 开源协议全文（MIT/Apache-2.0/BSD/ISC/MPL/GPL/Unlicense）与多语言源码协议头生成器 | `/spdx` |
+| [`dsh-prompt-eval-rubric`](packages/dsh-prompt-eval-rubric) | `0.1.0` | 零 API 确定性大模型输出评估工作台（JSON/键完整性/正则/禁词/字数加权断言 + Markdown 评分表） | `/eval-output` |
 
 ## 开源协议
 

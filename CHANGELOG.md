@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.0.0 (2026-12-14) — 50-in-1 Major Milestone
+- Reached **50** prebuilt, verified, zero-dependency DeepSeek Harness `0.2.2-rc.5+` plugins in `dsh-power-suite`:
+  - **`dsh-case-string-lab@0.1.0`**: Acronym-aware identifier case converter & multiline trim/sort/dedupe tool (`/case`, `/dedupe-lines`).
+  - **`dsh-base-datauri-codec@0.1.0`**: Offline `xxd`-style UTF-8 hex dump, HTML entity codec & Data-URI builder/inspector (`/hexdump`, `/html-esc`).
+  - **`dsh-cron-systemd-gen@0.1.0`**: Hardened Linux `systemd` `.service`/`.timer` unit & Windows PowerShell `Register-ScheduledTask` generator (`/systemd-gen`).
+  - **`dsh-nginx-caddy-gen@0.1.0`**: Production Nginx & Caddy reverse-proxy generator with WebSocket, AI/LLM SSE unbuffered streaming & TLS presets (`/nginx-proxy`, `/caddy-proxy`).
+  - **`dsh-license-header-gen@0.1.0`**: Offline SPDX OSS `LICENSE` & multi-language source-file header generator (`/spdx`).
+  - **`dsh-prompt-eval-rubric@0.1.0`**: Deterministic zero-API LLM output evaluation rubric engine & Markdown scorecard (`/eval-output`).
+
 ## v0.9.0 (2026-12-14)
 - Expanded `dsh-power-suite` from 40 to **44** prebuilt, tested DeepSeek Harness `0.2.2-rc.5+` plugins:
   - **`dsh-curl-code-converter@0.1.0`**: Offline cURL parser & JS `fetch()` / Python `httpx` / Go `net/http` / PowerShell code generator (`/curl-fetch`, `/curl-py`).

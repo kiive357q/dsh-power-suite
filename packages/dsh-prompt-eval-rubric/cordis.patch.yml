@@ -1,0 +1,3 @@
+- insert:
+    - id: prompt-eval-rubric
+      name: 'dsh-prompt-eval-rubric'

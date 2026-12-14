@@ -1,0 +1,3 @@
+- insert:
+    - id: base-datauri-codec
+      name: 'dsh-base-datauri-codec'

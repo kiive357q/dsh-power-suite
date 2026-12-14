@@ -1,0 +1,3 @@
+- insert:
+    - id: cron-systemd-gen
+      name: 'dsh-cron-systemd-gen'
