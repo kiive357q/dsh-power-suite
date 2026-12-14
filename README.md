@@ -2,26 +2,30 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-**A curated monorepo of 8 zero-bloat, offline-first developer & productivity plugins for DeepSeek Harness (`0.2.2-rc.5+`).**
+**A curated 12-in-1 monorepo of zero-bloat, offline-first developer & productivity plugins for DeepSeek Harness (`0.2.2-rc.5+`).**
 
 Every plugin under `packages/` ships with:
 - Native DSH `0.2.2-rc.5+` right-sidebar workbench + 28px conversation toolbar modal trigger
 - Zero-token native slash commands
 - Prebuilt standalone `.tgz` tarball attached to [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases)
-- Automated Node `node:test` verification suite & zero external runtime bloat
+- Automated Node `node:test` verification suite & zero external runtime dependencies
 
-## Included Plugins (8 Total)
+## Included Plugins (12 Total)
 
 | Plugin | Version | Highlights | Slash Commands |
 | --- | --- | --- | --- |
-| [`dsh-sqlite-studio`](packages/dsh-sqlite-studio) | `0.1.0` | Zero-dependency Node 22 `node:sqlite` read-only SQLite explorer, table chips, safe SQL runner & Markdown table copy | `/sqlite-schema`, `/sql` |
-| [`dsh-regex-cron-lab`](packages/dsh-regex-cron-lab) | `0.1.0` | Offline Regex debugger, deterministic UTC 5-field Cron next-runs evaluator, offline JWT decoder, Epoch/Base64 codec | `/cron`, `/regex`, `/jwt` |
-| [`dsh-mermaid-studio`](packages/dsh-mermaid-studio) | `0.1.0` | Offline Mermaid syntax linter, zero-CDN pure-SVG flowchart & sequence diagram renderer, 6 curated templates | `/mermaid-check` |
-| [`dsh-session-exporter`](packages/dsh-session-exporter) | `0.1.0` | Export active DSH sessions to Markdown (YAML frontmatter), dark/light standalone HTML, or JSON with auto secret redaction | `/export-dir` |
-| [`dsh-changelog-gen`](packages/dsh-changelog-gen) | `0.1.0` | Conventional Commits parser, automatic Semver version bumper, and grouped Markdown / GitHub Release Notes generator | `/changelog`, `/next-version` |
-| [`dsh-json-schema-lab`](packages/dsh-json-schema-lab) | `0.1.0` | Offline JSON formatter/key-sorter, safe JSONPath query engine, TypeScript interface & JSON Schema inferrer, YAML converter | `/json-fmt`, `/json-ts`, `/json-path` |
-| [`dsh-webhook-inspector`](packages/dsh-webhook-inspector) | `0.1.0` | Local ephemeral HTTP webhook receiver (`/webhook-inbox/<channel>`), header redaction, HMAC-SHA256 verifier & cURL replay | `/webhook-url`, `/webhook-recent` |
-| [`dsh-snippet-runner`](packages/dsh-snippet-runner) | `0.1.0` | Timeout-enforced Node VM JS sandbox scratchpad (no `fs`/`process`), console capture & persistent snippet library | `/eval-js`, `/snippets` |
+| [`dsh-sqlite-studio`](packages/dsh-sqlite-studio) | `0.1.0` | Node 22 `node:sqlite` read-only SQLite explorer, table chips, safe SQL runner & Markdown copy | `/sqlite-schema`, `/sql` |
+| [`dsh-regex-cron-lab`](packages/dsh-regex-cron-lab) | `0.1.0` | Offline Regex debugger, UTC 5-field Cron evaluator, JWT decoder, Epoch/Base64 codec | `/cron`, `/regex`, `/jwt` |
+| [`dsh-mermaid-studio`](packages/dsh-mermaid-studio) | `0.1.0` | Offline Mermaid syntax linter, zero-CDN pure-SVG flowchart & sequence renderer, 6 templates | `/mermaid-check` |
+| [`dsh-session-exporter`](packages/dsh-session-exporter) | `0.1.0` | Export active DSH sessions to Markdown (YAML frontmatter), dark/light HTML, or JSON with secret redaction | `/export-dir` |
+| [`dsh-changelog-gen`](packages/dsh-changelog-gen) | `0.1.0` | Conventional Commits parser, automatic Semver bumper & grouped Markdown Release Notes generator | `/changelog`, `/next-version` |
+| [`dsh-json-schema-lab`](packages/dsh-json-schema-lab) | `0.1.0` | Offline JSON formatter/sorter, safe JSONPath engine, TypeScript interface & JSON Schema inferrer, YAML converter | `/json-fmt`, `/json-ts`, `/json-path` |
+| [`dsh-webhook-inspector`](packages/dsh-webhook-inspector) | `0.1.0` | Local HTTP webhook inbox (`/webhook-inbox/<channel>`), header redaction, HMAC-SHA256 verifier & cURL replay | `/webhook-url`, `/webhook-recent` |
+| [`dsh-snippet-runner`](packages/dsh-snippet-runner) | `0.1.0` | Timeout-enforced Node VM JS sandbox scratchpad (no `fs`/`process`), console capture & snippet library | `/eval-js`, `/snippets` |
+| [`dsh-crypto-codec-lab`](packages/dsh-crypto-codec-lab) | `0.1.0` | Offline SHA-256/512/HMAC, Base64/Base64URL/Hex/URL codec, UUID v4 & CSPRNG password generator with entropy meter | `/hash`, `/gen-secret`, `/b64` |
+| [`dsh-log-tailer`](packages/dsh-log-tailer) | `0.1.0` | Fast O(1) tail-seek `.log`/`.jsonl` viewer with ERROR/WARN/INFO filtering, live 2s follow & secret redaction | `/tail-log` |
+| [`dsh-markdown-preview`](packages/dsh-markdown-preview) | `0.1.0` | Zero-CDN XSS-safe Markdown previewer, automatic TOC outline extractor, stats & dark/light HTML export | `/md-toc`, `/md-stats` |
+| [`dsh-health-monitor`](packages/dsh-health-monitor) | `0.1.0` | Concurrent local dev-service & AI endpoint HTTP health monitor with latency tracking & SSRF guard | `/probe`, `/services-health` |
 
 ## Quick Install
 
@@ -29,12 +33,11 @@ Download any `.tgz` package you want from [Releases](https://github.com/kiive357
 
 ```bash
 dsh plugin --profile desktop add ./dsh-sqlite-studio-0.1.0.tgz
-dsh plugin --profile desktop add ./dsh-changelog-gen-0.1.0.tgz
 dsh plugin --profile desktop add ./dsh-json-schema-lab-0.1.0.tgz
-dsh plugin --profile desktop add ./dsh-webhook-inspector-0.1.0.tgz
+dsh plugin --profile desktop add ./dsh-log-tailer-0.1.0.tgz
 ```
 
-## Build, Test & Pack All 8 Plugins
+## Build, Test & Pack All 12 Plugins
 
 ```bash
 npm run build:all

@@ -1,0 +1,3 @@
+- insert:
+    - id: markdown-preview
+      name: 'dsh-markdown-preview'

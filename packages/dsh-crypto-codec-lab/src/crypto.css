@@ -1,0 +1,21 @@
+.ccl-panel { padding:12px; color:#e6edf8; font:12px/1.5 system-ui,-apple-system,sans-serif; }
+.ccl-head { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:8px; }
+.ccl-row { display:flex; align-items:center; gap:6px; }
+.ccl-tabs { display:flex; gap:6px; margin-bottom:8px; }
+.ccl-tabs button[aria-pressed="true"], .ccl-primary { background:#2563eb33!important; border-color:#60a5fa88!important; color:#bfdbfe!important; }
+.ccl-panel button { padding:4px 8px; border-radius:6px; border:1px solid #ffffff24; background:#192338; color:#e6edf8; cursor:pointer; font-size:11px; }
+.ccl-input, .ccl-panel select, .ccl-panel textarea { background:#0e1524; color:#e6edf8; border:1px solid #ffffff28; border-radius:6px; padding:5px 8px; font:inherit; box-sizing:border-box; }
+.ccl-input { flex:1; min-width:0; }
+.ccl-panel textarea { width:100%; resize:vertical; margin-bottom:8px; font:11px/1.45 ui-monospace,Consolas,monospace; }
+.ccl-stack { display:flex; flex-direction:column; gap:8px; }
+.ccl-btns { display:flex; gap:5px; flex-wrap:wrap; }
+.ccl-out { background:#0a0f1a; border:1px solid #ffffff1c; border-radius:8px; padding:8px; display:flex; flex-direction:column; gap:6px; }
+.ccl-out pre { margin:0; white-space:pre-wrap; word-break:break-all; font:11px/1.45 ui-monospace,Consolas,monospace; }
+.ccl-digest { display:flex; flex-direction:column; gap:2px; }
+.ccl-digest small { color:#93a6c8; font-size:10px; }
+.ccl-digest code { font-size:11px; color:#93c5fd; word-break:break-all; cursor:pointer; }
+.ccl-notice { margin-top:8px; padding:6px 8px; border-radius:6px; background:#1c2940; color:#93c5fd; font-size:11px; }
+.ccl-mask { position:fixed; inset:0; z-index:9998; background:#00000070; display:grid; place-items:center; padding:16px; }
+.ccl-modal { width:min(580px,100%); background:#0f1624; border:1px solid #2b3a59; border-radius:12px; box-shadow:0 16px 48px #000a; }
+.ccl-tbtn { width:28px; height:28px; display:inline-grid; place-items:center; border:0; border-radius:6px; background:transparent; color:inherit; cursor:pointer; }
+.ccl-tbtn:hover { background:#ffffff14; }
