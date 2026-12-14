@@ -1,0 +1,3 @@
+- insert:
+    - id: env-template-gen
+      name: 'dsh-env-template-gen'

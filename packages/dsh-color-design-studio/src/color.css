@@ -1,0 +1,20 @@
+.cds-panel { padding:12px; color:#e6edf8; font:12px/1.5 system-ui,-apple-system,sans-serif; display:flex; flex-direction:column; gap:10px; }
+.cds-head { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+.cds-row { display:flex; align-items:center; gap:6px; }
+.cds-card { padding:9px; border-radius:8px; border:1px solid #ffffff1a; background:#11192a; }
+.cds-card small { color:#93a6c8; font-size:10px; }
+.cds-input { flex:1; min-width:0; background:#0e1524; color:#e6edf8; border:1px solid #ffffff28; border-radius:6px; padding:4px 7px; font:11px ui-monospace,Consolas,monospace; }
+.cds-panel button { padding:4px 8px; border-radius:6px; border:1px solid #ffffff24; background:#192338; color:#e6edf8; cursor:pointer; font-size:11px; }
+.cds-primary { background:#2563eb33!important; border-color:#60a5fa88!important; color:#bfdbfe!important; }
+.cds-sample { margin:8px 0; padding:10px; border-radius:8px; display:flex; justify-content:space-between; align-items:center; border:1px solid #ffffff20; }
+.cds-badges { display:flex; gap:6px; flex-wrap:wrap; font-size:10px; }
+.cds-badges .ok { padding:2px 6px; border-radius:4px; background:#122b22; color:#86efac; }
+.cds-badges .bad { padding:2px 6px; border-radius:4px; background:#35161e; color:#fecaca; }
+.cds-swatches { display:grid; grid-template-columns:repeat(auto-fill,minmax(76px,1fr)); gap:5px; }
+.cds-swatch { display:flex; flex-direction:column; align-items:flex-start; padding:6px!important; border:0!important; border-radius:6px!important; }
+.cds-err { color:#fecaca; margin-top:6px; }
+.cds-notice { padding:6px 8px; border-radius:6px; background:#1c2940; color:#93c5fd; font-size:11px; }
+.cds-mask { position:fixed; inset:0; z-index:9998; background:#00000070; display:grid; place-items:center; padding:16px; }
+.cds-modal { width:min(560px,100%); background:#0f1624; border:1px solid #2b3a59; border-radius:12px; box-shadow:0 16px 48px #000a; }
+.cds-tbtn { width:28px; height:28px; display:inline-grid; place-items:center; border:0; border-radius:6px; background:transparent; color:inherit; cursor:pointer; }
+.cds-tbtn:hover { background:#ffffff14; }

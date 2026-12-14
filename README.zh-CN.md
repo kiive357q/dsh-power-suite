@@ -1,10 +1,10 @@
-# dsh-power-suite · DeepSeek Harness 12 合 1 离线开发者效率插件套件
+# dsh-power-suite · DeepSeek Harness 16 合 1 离线开发者效率插件套件
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-面向 **DeepSeek Harness (`0.2.2-rc.5+`)** 的 12 合 1 零依赖、离线优先开发者插件合集仓库。`packages/` 下每款插件均可独立安装，自带右侧栏工作台、28px 输入栏弹窗、零 Token 原生斜杠命令与自动化测试，并在 [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases) 附带独立预构建 `.tgz` 安装包。
+面向 **DeepSeek Harness (`0.2.2-rc.5+`)** 的 16 合 1 零依赖、离线优先开发者插件合集仓库。`packages/` 下每款插件均可独立安装，自带右侧栏工作台、28px 输入栏弹窗、零 Token 原生斜杠命令与自动化测试，并在 [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases) 附带独立预构建 `.tgz` 安装包。
 
-## 内置插件一览（12 款）
+## 内置插件一览（16 款）
 
 | 插件包 | 版本 | 核心能力 | 斜杠命令 |
 | --- | --- | --- | --- |
@@ -20,6 +20,10 @@
 | [`dsh-log-tailer`](packages/dsh-log-tailer) | `0.1.0` | O(1) 尾部定位高速日志与 JSONL 实时追踪台，支持 ERROR/WARN/INFO 筛选、自动脱敏与实时轮询 | `/tail-log` |
 | [`dsh-markdown-preview`](packages/dsh-markdown-preview) | `0.1.0` | 零 CDN 防 XSS 离线 Markdown 预览器、自动 TOC 大纲提取、字数/阅读时长统计与暗/亮独立 HTML 导出 | `/md-toc`, `/md-stats` |
 | [`dsh-health-monitor`](packages/dsh-health-monitor) | `0.1.0` | 本地微服务与 AI 端点并发健康探针面板，带毫秒延迟统计、SSRF 防护与可持久化端点列表 | `/probe`, `/services-health` |
+| [`dsh-color-design-studio`](packages/dsh-color-design-studio) | `0.1.0` | 离线 HEX/RGB/HSL 转换、WCAG 2.1 AA/AAA 无障碍对比度检测与 11 阶 CSS 色阶生成器 | `/contrast`, `/palette` |
+| [`dsh-csv-table-lab`](packages/dsh-csv-table-lab) | `0.1.0` | 离线 RFC 4180 CSV/TSV 表格浏览器、数值列统计（min/max/mean/sum）与 Markdown/JSON 导出 | `/csv-md`, `/csv-stats` |
+| [`dsh-text-diff-lab`](packages/dsh-text-diff-lab) | `0.1.0` | 无需 Git 的离线 LCS 双文本与双文件 Diff 对比器、相似度评分与 Unified Patch 导出 | `/text-diff` |
+| [`dsh-env-template-gen`](packages/dsh-env-template-gen) | `0.1.0` | 零秘密泄漏的 `.env` 结构审计器与安全 `.env.example` 模板生成器（检测重复键与自动脱敏） | `/gen-env-example`, `/env-keys` |
 
 ## 开源协议
 

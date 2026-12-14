@@ -1,0 +1,21 @@
+.csv-panel { padding:12px; color:#e6edf8; font:12px/1.5 system-ui,-apple-system,sans-serif; }
+.csv-head { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:8px; }
+.csv-row { display:flex; align-items:center; gap:6px; }
+.csv-tabs { display:flex; gap:6px; margin-bottom:8px; }
+.csv-tabs button[aria-pressed="true"], .csv-primary { background:#2563eb33!important; border-color:#60a5fa88!important; color:#bfdbfe!important; }
+.csv-panel button { padding:4px 8px; border-radius:6px; border:1px solid #ffffff24; background:#192338; color:#e6edf8; cursor:pointer; font-size:11px; }
+.csv-input, .csv-panel textarea { background:#0e1524; color:#e6edf8; border:1px solid #ffffff28; border-radius:6px; padding:5px 8px; font:inherit; box-sizing:border-box; }
+.csv-input { flex:1; }
+.csv-panel textarea { width:100%; font:11px/1.45 ui-monospace,Consolas,monospace; }
+.csv-wrap { max-height:260px; overflow:auto; border:1px solid #ffffff1c; border-radius:8px; background:#0a0f1a; }
+.csv-wrap table { width:100%; border-collapse:collapse; font-size:11px; }
+.csv-wrap th, .csv-wrap td { padding:5px 7px; border-bottom:1px solid #ffffff14; text-align:left; white-space:nowrap; }
+.csv-wrap th { background:#131d30; color:#93c5fd; position:sticky; top:0; }
+.csv-stats { display:flex; flex-direction:column; gap:6px; max-height:260px; overflow:auto; }
+.csv-card { padding:7px 9px; border-radius:6px; border:1px solid #ffffff1a; background:#11192a; }
+.csv-card small { color:#93a6c8; }
+.csv-notice { margin-top:8px; padding:6px 8px; border-radius:6px; background:#1c2940; color:#93c5fd; font-size:11px; }
+.csv-mask { position:fixed; inset:0; z-index:9998; background:#00000070; display:grid; place-items:center; padding:16px; }
+.csv-modal { width:min(700px,100%); background:#0f1624; border:1px solid #2b3a59; border-radius:12px; box-shadow:0 16px 48px #000a; }
+.csv-tbtn { width:28px; height:28px; display:inline-grid; place-items:center; border:0; border-radius:6px; background:transparent; color:inherit; cursor:pointer; }
+.csv-tbtn:hover { background:#ffffff14; }
