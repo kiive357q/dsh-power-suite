@@ -1,0 +1,3 @@
+- insert:
+    - id: graphql-schema-lab
+      name: 'dsh-graphql-schema-lab'

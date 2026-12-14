@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.6.0 (2026-12-14)
+- Expanded `dsh-power-suite` from 28 to **32** prebuilt, tested DeepSeek Harness `0.2.2-rc.5+` plugins:
+  - **`dsh-mock-data-gen@0.1.0`**: Deterministic seeded Mulberry32 mock dataset generator with JSON, RFC 4180 CSV & SQL `INSERT` exports (`/mock-json`, `/mock-csv`, `/mock-sql`).
+  - **`dsh-graphql-schema-lab@0.1.0`**: Offline GraphQL SDL parser, unresolved-type linter & cycle-safe query/mutation skeleton + `$variables` generator (`/gql-types`).
+  - **`dsh-xml-html-tree@0.1.0`**: Offline XML/HTML well-formedness linter, pretty-printer, minifier & XML-to-JSON tree converter (`/xml-fmt`, `/xml-stats`).
+  - **`dsh-semver-range-lab@0.1.0`**: Offline SemVer 2.0.0 comparator, `^`/`~`/hyphen/`||` range evaluator, version sorter & bump previewer (`/semver-check`, `/semver-sort`).
+
 ## v0.5.0 (2026-12-14)
 - Expanded `dsh-power-suite` from 24 to **28** prebuilt, tested DeepSeek Harness `0.2.2-rc.5+` plugins:
   - **`dsh-dep-license-audit@0.1.0`**: Offline dependency & SPDX license risk auditor (`package.json`/`node_modules` & `pyproject.toml`) + Markdown SBOM export (`/license-audit`).

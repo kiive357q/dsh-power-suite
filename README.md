@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-**A curated 28-in-1 monorepo of zero-bloat, offline-first developer, DevOps, AI & research plugins for DeepSeek Harness (`0.2.2-rc.5+`).**
+**A curated 32-in-1 monorepo of zero-bloat, offline-first developer, DevOps, AI & research plugins for DeepSeek Harness (`0.2.2-rc.5+`).**
 
 Every plugin under `packages/` ships with:
 - Native DSH `0.2.2-rc.5+` right-sidebar workbench + 28px conversation toolbar modal trigger
@@ -10,7 +10,7 @@ Every plugin under `packages/` ships with:
 - Prebuilt standalone `.tgz` tarball attached to [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases)
 - Automated Node `node:test` verification suite & zero external runtime dependencies
 
-## Included Plugins (28 Total)
+## Included Plugins (32 Total)
 
 | Plugin | Version | Highlights | Slash Commands |
 | --- | --- | --- | --- |
@@ -42,6 +42,10 @@ Every plugin under `packages/` ships with:
 | [`dsh-git-stats-heatmap`](packages/dsh-git-stats-heatmap) | `0.1.0` | Offline Git 12-week SVG contribution heatmap, weekday cadence & top contributors analytics | `/git-stats` |
 | [`dsh-json-diff-patch`](packages/dsh-json-diff-patch) | `0.1.0` | Order-independent semantic JSON deep diff & RFC 6902 JSON Patch generator | `/json-diff` |
 | [`dsh-unicode-i18n-lab`](packages/dsh-unicode-i18n-lab) | `0.1.0` | Unicode codepoint / BiDi Trojan-Source / invisible / homoglyph inspector & i18n JSON key/placeholder comparator | `/unicode-inspect`, `/i18n-diff` |
+| [`dsh-mock-data-gen`](packages/dsh-mock-data-gen) | `0.1.0` | Deterministic seeded Mulberry32 mock dataset generator (`users`, `orders`, `events`, `products`) with JSON/CSV/SQL export | `/mock-json`, `/mock-csv`, `/mock-sql` |
+| [`dsh-graphql-schema-lab`](packages/dsh-graphql-schema-lab) | `0.1.0` | Offline GraphQL SDL parser, unresolved-type linter & cycle-safe runnable query/mutation + `$variables` generator | `/gql-types` |
+| [`dsh-xml-html-tree`](packages/dsh-xml-html-tree) | `0.1.0` | Offline XML/HTML well-formedness linter, pretty-printer, minifier, depth stats & XML-to-JSON tree converter | `/xml-fmt`, `/xml-stats` |
+| [`dsh-semver-range-lab`](packages/dsh-semver-range-lab) | `0.1.0` | Offline SemVer 2.0.0 comparator, `^`/`~`/hyphen/`||` range evaluator, version sorter & bump previewer | `/semver-check`, `/semver-sort` |
 
 ## Quick Install
 
@@ -53,7 +57,7 @@ dsh plugin --profile desktop add ./dsh-json-schema-lab-0.1.0.tgz
 dsh plugin --profile desktop add ./dsh-log-tailer-0.1.0.tgz
 ```
 
-## Build, Test & Pack All 28 Plugins
+## Build, Test & Pack All 32 Plugins
 
 ```bash
 npm run build:all

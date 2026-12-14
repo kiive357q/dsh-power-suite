@@ -1,0 +1,3 @@
+- insert:
+    - id: semver-range-lab
+      name: 'dsh-semver-range-lab'

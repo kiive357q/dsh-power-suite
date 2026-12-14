@@ -1,10 +1,10 @@
-# dsh-power-suite · DeepSeek Harness 28 合 1 离线开发、运维与科研插件套件
+# dsh-power-suite · DeepSeek Harness 32 合 1 离线开发、运维与科研插件套件
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-面向 **DeepSeek Harness (`0.2.2-rc.5+`)** 的 28 合 1 零依赖、离线优先开发/运维/科研插件合集仓库。`packages/` 下每款插件均可独立安装，自带右侧栏工作台、28px 输入栏弹窗、零 Token 原生斜杠命令与自动化测试，并在 [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases) 附带独立预构建 `.tgz` 安装包。
+面向 **DeepSeek Harness (`0.2.2-rc.5+`)** 的 32 合 1 零依赖、离线优先开发/运维/科研插件合集仓库。`packages/` 下每款插件均可独立安装，自带右侧栏工作台、28px 输入栏弹窗、零 Token 原生斜杠命令与自动化测试，并在 [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases) 附带独立预构建 `.tgz` 安装包。
 
-## 内置插件一览（28 款）
+## 内置插件一览（32 款）
 
 | 插件包 | 版本 | 核心能力 | 斜杠命令 |
 | --- | --- | --- | --- |
@@ -36,6 +36,10 @@
 | [`dsh-git-stats-heatmap`](packages/dsh-git-stats-heatmap) | `0.1.0` | 离线 Git 12 周贡献热力图 SVG、周分布节奏与核心贡献者统计面板 | `/git-stats` |
 | [`dsh-json-diff-patch`](packages/dsh-json-diff-patch) | `0.1.0` | 忽略键顺序的语义化深度 JSON Diff 与 RFC 6902 JSON Patch 生成器 | `/json-diff` |
 | [`dsh-unicode-i18n-lab`](packages/dsh-unicode-i18n-lab) | `0.1.0` | 离线 Unicode 码点 / BiDi 木马 / 零宽隐藏字符 / 同形字检测与 i18n JSON 多语言键值/占位符核对台 | `/unicode-inspect`, `/i18n-diff` |
+| [`dsh-mock-data-gen`](packages/dsh-mock-data-gen) | `0.1.0` | 基于确定性种子（Mulberry32）的离线测试数据生成器（`users`/`orders`/`events`/`products`），支持 JSON/CSV/SQL `INSERT` 导出 | `/mock-json`, `/mock-csv`, `/mock-sql` |
+| [`dsh-graphql-schema-lab`](packages/dsh-graphql-schema-lab) | `0.1.0` | 离线 GraphQL SDL 解析器、未知类型静态审查与防环路 Query/Mutation 骨架及 `$variables` 生成器 | `/gql-types` |
+| [`dsh-xml-html-tree`](packages/dsh-xml-html-tree) | `0.1.0` | 离线 XML/HTML 良构性校验器、格式化/压缩器、嵌套深度统计与 XML 转 JSON 树转换台 | `/xml-fmt`, `/xml-stats` |
+| [`dsh-semver-range-lab`](packages/dsh-semver-range-lab) | `0.1.0` | 离线 SemVer 2.0.0 版本比较、`^`/`~`/连字符/`||` 区间求值、版本降序排序与下一版本推演工具 | `/semver-check`, `/semver-sort` |
 
 ## 开源协议
 

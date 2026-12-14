@@ -1,0 +1,37 @@
+.mock-tbtn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 28px; height: 28px; border: 0; border-radius: 6px;
+  background: transparent; color: inherit; cursor: pointer;
+}
+.mock-tbtn:hover { background: rgba(128,128,128,.16); }
+.mock-mask {
+  position: fixed; inset: 0; z-index: 9999; display: flex; align-items: center; justify-content: center;
+  background: rgba(10,12,18,.56); backdrop-filter: blur(2px);
+}
+.mock-modal {
+  width: min(760px, 94vw); max-height: 86vh; overflow: auto; border-radius: 12px;
+  background: var(--bg-primary, #14171f); color: var(--text-primary, #e7eaf0);
+  border: 1px solid rgba(148,163,184,.25); padding: 14px;
+}
+.mock-panel { display: flex; flex-direction: column; gap: 10px; font-size: 12.5px; }
+.mock-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.mock-row { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+.mock-controls { display: flex; align-items: flex-end; flex-wrap: wrap; gap: 8px; }
+.mock-controls label { display: flex; flex-direction: column; gap: 3px; font-size: 11px; opacity: .9; }
+.mock-controls select, .mock-controls input {
+  padding: 4px 7px; border-radius: 6px; border: 1px solid rgba(148,163,184,.3);
+  background: rgba(15,23,42,.45); color: inherit; font-size: 12px; width: 100px;
+}
+.mock-panel button {
+  border: 1px solid rgba(148,163,184,.3); border-radius: 6px; padding: 4px 10px;
+  background: rgba(148,163,184,.12); color: inherit; cursor: pointer; font-size: 12px;
+}
+.mock-panel button.mock-primary { background: #2563eb; border-color: #2563eb; color: #fff; }
+.mock-meta { font-size: 11px; opacity: .75; margin-left: auto; }
+.mock-pre {
+  margin: 0; padding: 10px; border-radius: 8px; max-height: 340px; overflow: auto;
+  background: rgba(15,23,42,.5); border: 1px solid rgba(148,163,184,.2);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px;
+  white-space: pre-wrap; word-break: break-word;
+}
+.mock-notice { font-size: 11.5px; color: #38bdf8; }

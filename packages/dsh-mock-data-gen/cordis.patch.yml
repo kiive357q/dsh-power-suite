@@ -1,0 +1,3 @@
+- insert:
+    - id: mock-data-gen
+      name: 'dsh-mock-data-gen'

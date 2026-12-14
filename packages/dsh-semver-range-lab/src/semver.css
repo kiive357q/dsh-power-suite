@@ -1,0 +1,37 @@
+.sv-tbtn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 28px; height: 28px; border: 0; border-radius: 6px;
+  background: transparent; color: inherit; cursor: pointer;
+}
+.sv-tbtn:hover { background: rgba(128,128,128,.16); }
+.sv-mask {
+  position: fixed; inset: 0; z-index: 9999; display: flex; align-items: center; justify-content: center;
+  background: rgba(10,12,18,.56); backdrop-filter: blur(2px);
+}
+.sv-modal {
+  width: min(680px, 94vw); max-height: 86vh; overflow: auto; border-radius: 12px;
+  background: var(--bg-primary, #14171f); color: var(--text-primary, #e7eaf0);
+  border: 1px solid rgba(148,163,184,.25); padding: 14px;
+}
+.sv-panel { display: flex; flex-direction: column; gap: 10px; font-size: 12.5px; }
+.sv-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.sv-row { display: flex; align-items: center; gap: 6px; }
+.sv-chk { display: inline-flex; align-items: center; gap: 4px; font-size: 11.5px; }
+.sv-input, .sv-panel textarea {
+  width: 100%; box-sizing: border-box; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px; padding: 7px 9px; border-radius: 6px; border: 1px solid rgba(148,163,184,.28);
+  background: rgba(15,23,42,.38); color: inherit;
+}
+.sv-panel button {
+  border: 1px solid rgba(148,163,184,.3); border-radius: 6px; padding: 3px 9px;
+  background: rgba(148,163,184,.12); color: inherit; cursor: pointer; font-size: 12px;
+}
+.sv-stats { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; font-size: 12px; }
+.sv-list { display: flex; flex-direction: column; gap: 4px; max-height: 240px; overflow: auto; }
+.sv-item {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 5px 9px; border-radius: 6px; font-size: 12px;
+}
+.sv-item.is-ok { background: rgba(34,197,94,.14); color: #86efac; }
+.sv-item.is-no { background: rgba(148,163,184,.08); opacity: .72; }
+.sv-bumps { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 11.5px; opacity: .88; }
