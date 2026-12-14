@@ -1,0 +1,3 @@
+- insert:
+    - id: toml-config-lab
+      name: 'dsh-toml-config-lab'

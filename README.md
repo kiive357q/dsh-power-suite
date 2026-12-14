@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-**A curated 16-in-1 monorepo of zero-bloat, offline-first developer & productivity plugins for DeepSeek Harness (`0.2.2-rc.5+`).**
+**A curated 20-in-1 monorepo of zero-bloat, offline-first developer, AI & research plugins for DeepSeek Harness (`0.2.2-rc.5+`).**
 
 Every plugin under `packages/` ships with:
 - Native DSH `0.2.2-rc.5+` right-sidebar workbench + 28px conversation toolbar modal trigger
@@ -10,7 +10,7 @@ Every plugin under `packages/` ships with:
 - Prebuilt standalone `.tgz` tarball attached to [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases)
 - Automated Node `node:test` verification suite & zero external runtime dependencies
 
-## Included Plugins (16 Total)
+## Included Plugins (20 Total)
 
 | Plugin | Version | Highlights | Slash Commands |
 | --- | --- | --- | --- |
@@ -30,6 +30,10 @@ Every plugin under `packages/` ships with:
 | [`dsh-csv-table-lab`](packages/dsh-csv-table-lab) | `0.1.0` | RFC 4180 CSV/TSV table explorer with numeric column statistics (min/max/mean/sum) & Markdown/JSON export | `/csv-md`, `/csv-stats` |
 | [`dsh-text-diff-lab`](packages/dsh-text-diff-lab) | `0.1.0` | Zero-Git offline LCS text & file diff comparator with similarity score & unified patch export | `/text-diff` |
 | [`dsh-env-template-gen`](packages/dsh-env-template-gen) | `0.1.0` | Zero-leak `.env` structure auditor & safe typed `.env.example` template generator | `/gen-env-example`, `/env-keys` |
+| [`dsh-bibtex-cite-lab`](packages/dsh-bibtex-cite-lab) | `0.1.0` | Offline BibTeX parser, duplicate-key/missing-field linter & APA / IEEE / GB/T 7714 citation formatter | `/bib-check`, `/bib-cite` |
+| [`dsh-svg-icon-inspector`](packages/dsh-svg-icon-inspector) | `0.1.0` | Offline SVG XSS sanitizer, minifier, Data-URI encoder & React JSX component converter | `/svg-clean`, `/svg-jsx` |
+| [`dsh-unit-num-converter`](packages/dsh-unit-num-converter) | `0.1.0` | BigInt DEC/HEX/BIN/OCT radix converter, SI/IEC bytes & local LLM VRAM + KV-cache estimator | `/radix`, `/vram` |
+| [`dsh-toml-config-lab`](packages/dsh-toml-config-lab) | `0.1.0` | Zero-dependency TOML / INI <-> JSON bidirectional converter (`pyproject.toml`, `Cargo.toml`) | `/toml-json` |
 
 ## Quick Install
 
@@ -41,7 +45,7 @@ dsh plugin --profile desktop add ./dsh-json-schema-lab-0.1.0.tgz
 dsh plugin --profile desktop add ./dsh-log-tailer-0.1.0.tgz
 ```
 
-## Build, Test & Pack All 16 Plugins
+## Build, Test & Pack All 20 Plugins
 
 ```bash
 npm run build:all

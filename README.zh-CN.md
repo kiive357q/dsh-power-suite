@@ -1,10 +1,10 @@
-# dsh-power-suite · DeepSeek Harness 16 合 1 离线开发者效率插件套件
+# dsh-power-suite · DeepSeek Harness 20 合 1 离线开发者与科研效率插件套件
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-面向 **DeepSeek Harness (`0.2.2-rc.5+`)** 的 16 合 1 零依赖、离线优先开发者插件合集仓库。`packages/` 下每款插件均可独立安装，自带右侧栏工作台、28px 输入栏弹窗、零 Token 原生斜杠命令与自动化测试，并在 [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases) 附带独立预构建 `.tgz` 安装包。
+面向 **DeepSeek Harness (`0.2.2-rc.5+`)** 的 20 合 1 零依赖、离线优先开发者与科研插件合集仓库。`packages/` 下每款插件均可独立安装，自带右侧栏工作台、28px 输入栏弹窗、零 Token 原生斜杠命令与自动化测试，并在 [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases) 附带独立预构建 `.tgz` 安装包。
 
-## 内置插件一览（16 款）
+## 内置插件一览（20 款）
 
 | 插件包 | 版本 | 核心能力 | 斜杠命令 |
 | --- | --- | --- | --- |
@@ -24,6 +24,10 @@
 | [`dsh-csv-table-lab`](packages/dsh-csv-table-lab) | `0.1.0` | 离线 RFC 4180 CSV/TSV 表格浏览器、数值列统计（min/max/mean/sum）与 Markdown/JSON 导出 | `/csv-md`, `/csv-stats` |
 | [`dsh-text-diff-lab`](packages/dsh-text-diff-lab) | `0.1.0` | 无需 Git 的离线 LCS 双文本与双文件 Diff 对比器、相似度评分与 Unified Patch 导出 | `/text-diff` |
 | [`dsh-env-template-gen`](packages/dsh-env-template-gen) | `0.1.0` | 零秘密泄漏的 `.env` 结构审计器与安全 `.env.example` 模板生成器（检测重复键与自动脱敏） | `/gen-env-example`, `/env-keys` |
+| [`dsh-bibtex-cite-lab`](packages/dsh-bibtex-cite-lab) | `0.1.0` | 离线 BibTeX 解析、重复键/缺字段检查与 APA / IEEE / GB/T 7714 参考文献格式化工具 | `/bib-check`, `/bib-cite` |
+| [`dsh-svg-icon-inspector`](packages/dsh-svg-icon-inspector) | `0.1.0` | 离线 SVG XSS 清洗、体积压缩、Data-URI 与 React JSX 图标组件一键生成器 | `/svg-clean`, `/svg-jsx` |
+| [`dsh-unit-num-converter`](packages/dsh-unit-num-converter) | `0.1.0` | BigInt 进制互转、SI/IEC 字节换算与本地 LLM 参数量/量化/KV Cache 显存估算器 | `/radix`, `/vram` |
+| [`dsh-toml-config-lab`](packages/dsh-toml-config-lab) | `0.1.0` | 零依赖 TOML/INI 与 JSON 双向转换及配置文件解析台（适配 `pyproject.toml`/`Cargo.toml`） | `/toml-json` |
 
 ## 开源协议
 
