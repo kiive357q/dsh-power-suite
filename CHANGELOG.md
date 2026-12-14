@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.1.0 (2026-12-14)
+- Expanded `dsh-power-suite` from 50 to **55** prebuilt, tested DeepSeek Harness `0.2.2-rc.5+` plugins:
+  - **`dsh-json-lines-studio@0.1.0`**: Offline JSONL / NDJSON validator, LLM SFT chat dataset auditor & JSON Array converter (`/jsonl-check`, `/jsonl-sample`).
+  - **`dsh-ssh-config-studio@0.1.0`**: Offline OpenSSH config security auditor & keepalive SSH tunnel command builder (`/ssh-audit`, `/ssh-tunnel`).
+  - **`dsh-github-actions-linter@0.1.0`**: Offline GitHub Actions YAML supply-chain & security auditor (`/gha-audit`).
+  - **`dsh-sql-ddl-erd@0.1.0`**: Offline SQL `CREATE TABLE` DDL parser generating Mermaid `erDiagram` & TypeScript DTOs (`/ddl-erd`).
+  - **`dsh-markdown-table-lab@0.1.0`**: CJK-aligned GFM Markdown table formatter, numeric sorter & academic LaTeX `booktabs` exporter (`/md-table-fmt`, `/md-table-latex`).
+
 ## v1.0.0 (2026-12-14) — 50-in-1 Major Milestone
 - Reached **50** prebuilt, verified, zero-dependency DeepSeek Harness `0.2.2-rc.5+` plugins in `dsh-power-suite`:
   - **`dsh-case-string-lab@0.1.0`**: Acronym-aware identifier case converter & multiline trim/sort/dedupe tool (`/case`, `/dedupe-lines`).

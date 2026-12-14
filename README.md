@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-**A curated 50-in-1 monorepo of zero-bloat, offline-first developer, DevOps, AI & research plugins for DeepSeek Harness (`0.2.2-rc.5+`).**
+**A curated 55-in-1 monorepo of zero-bloat, offline-first developer, DevOps, AI & research plugins for DeepSeek Harness (`0.2.2-rc.5+`).**
 
 Every plugin under `packages/` ships with:
 - Native DSH `0.2.2-rc.5+` right-sidebar workbench + 28px conversation toolbar modal trigger
@@ -10,7 +10,7 @@ Every plugin under `packages/` ships with:
 - Prebuilt standalone `.tgz` tarball attached to [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases)
 - Automated Node `node:test` verification suite & zero external runtime dependencies
 
-## Included Plugins (50 Total)
+## Included Plugins (55 Total)
 
 | Plugin | Version | Highlights | Slash Commands |
 | --- | --- | --- | --- |
@@ -64,6 +64,11 @@ Every plugin under `packages/` ships with:
 | [`dsh-nginx-caddy-gen`](packages/dsh-nginx-caddy-gen) | `0.1.0` | Production Nginx & Caddy reverse-proxy generator with WebSocket, AI/LLM SSE unbuffered streaming & TLS headers | `/nginx-proxy`, `/caddy-proxy` |
 | [`dsh-license-header-gen`](packages/dsh-license-header-gen) | `0.1.0` | Offline SPDX Open-Source `LICENSE` text & multi-language source-file header generator (7 licenses) | `/spdx` |
 | [`dsh-prompt-eval-rubric`](packages/dsh-prompt-eval-rubric) | `0.1.0` | Deterministic zero-API LLM output evaluation rubric engine (JSON/regex/length/forbidden assertions) & Markdown scorecard | `/eval-output` |
+| [`dsh-json-lines-studio`](packages/dsh-json-lines-studio) | `0.1.0` | Offline JSONL / NDJSON validator, LLM SFT chat dataset auditor (role stats & ~tokens) & JSON Array converter | `/jsonl-check`, `/jsonl-sample` |
+| [`dsh-ssh-config-studio`](packages/dsh-ssh-config-studio) | `0.1.0` | Offline OpenSSH config security auditor (MITM/ForwardAgent/duplicate aliases) & keepalive SSH tunnel builder | `/ssh-audit`, `/ssh-tunnel` |
+| [`dsh-github-actions-linter`](packages/dsh-github-actions-linter) | `0.1.0` | Offline GitHub Actions YAML supply-chain auditor (script injection, pwn-request, SHA pinning, permissions, timeouts) | `/gha-audit` |
+| [`dsh-sql-ddl-erd`](packages/dsh-sql-ddl-erd) | `0.1.0` | Offline SQL `CREATE TABLE` DDL parser generating Mermaid `erDiagram` & nullable-aware TypeScript row DTOs | `/ddl-erd` |
+| [`dsh-markdown-table-lab`](packages/dsh-markdown-table-lab) | `0.1.0` | CJK-aligned GFM Markdown table formatter, numeric column sorter & LaTeX `booktabs` / JSON exporter | `/md-table-fmt`, `/md-table-latex` |
 
 ## Quick Install
 
@@ -75,7 +80,7 @@ dsh plugin --profile desktop add ./dsh-json-schema-lab-0.1.0.tgz
 dsh plugin --profile desktop add ./dsh-log-tailer-0.1.0.tgz
 ```
 
-## Build, Test & Pack All 50 Plugins
+## Build, Test & Pack All 55 Plugins
 
 ```bash
 npm run build:all

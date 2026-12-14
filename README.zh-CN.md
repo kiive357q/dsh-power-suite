@@ -1,10 +1,10 @@
-# dsh-power-suite · DeepSeek Harness 50 合 1 离线开发、运维与科研插件套件
+# dsh-power-suite · DeepSeek Harness 55 合 1 离线开发、运维与科研插件套件
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-面向 **DeepSeek Harness (`0.2.2-rc.5+`)** 的 50 合 1 零依赖、离线优先开发/运维/科研插件合集仓库。`packages/` 下每款插件均可独立安装，自带右侧栏工作台、28px 输入栏弹窗、零 Token 原生斜杠命令与自动化测试，并在 [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases) 附带独立预构建 `.tgz` 安装包。
+面向 **DeepSeek Harness (`0.2.2-rc.5+`)** 的 55 合 1 零依赖、离线优先开发/运维/科研插件合集仓库。`packages/` 下每款插件均可独立安装，自带右侧栏工作台、28px 输入栏弹窗、零 Token 原生斜杠命令与自动化测试，并在 [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases) 附带独立预构建 `.tgz` 安装包。
 
-## 内置插件一览（50 款）
+## 内置插件一览（55 款）
 
 | 插件包 | 版本 | 核心能力 | 斜杠命令 |
 | --- | --- | --- | --- |
@@ -58,6 +58,11 @@
 | [`dsh-nginx-caddy-gen`](packages/dsh-nginx-caddy-gen) | `0.1.0` | 离线生产级 Nginx 与 Caddy 反向代理配置生成器（内置 WebSocket、AI/LLM SSE 无缓冲流式输出与 TLS 加固） | `/nginx-proxy`, `/caddy-proxy` |
 | [`dsh-license-header-gen`](packages/dsh-license-header-gen) | `0.1.0` | 离线 SPDX 开源协议全文（MIT/Apache-2.0/BSD/ISC/MPL/GPL/Unlicense）与多语言源码协议头生成器 | `/spdx` |
 | [`dsh-prompt-eval-rubric`](packages/dsh-prompt-eval-rubric) | `0.1.0` | 零 API 确定性大模型输出评估工作台（JSON/键完整性/正则/禁词/字数加权断言 + Markdown 评分表） | `/eval-output` |
+| [`dsh-json-lines-studio`](packages/dsh-json-lines-studio) | `0.1.0` | 离线 JSONL/NDJSON 逐行校验器、LLM SFT 微调对话集角色与 Token 审计及 JSON Array 互转台 | `/jsonl-check`, `/jsonl-sample` |
+| [`dsh-ssh-config-studio`](packages/dsh-ssh-config-studio) | `0.1.0` | 离线 OpenSSH 配置安全审计器（拦截 MITM / 通配符 ForwardAgent）与保活端口转发隧道命令生成器 | `/ssh-audit`, `/ssh-tunnel` |
+| [`dsh-github-actions-linter`](packages/dsh-github-actions-linter) | `0.1.0` | 离线 GitHub Actions 供应链与安全静态审计器（拦截脚本注入、pwn-request、未锁 SHA、宽权限） | `/gha-audit` |
+| [`dsh-sql-ddl-erd`](packages/dsh-sql-ddl-erd) | `0.1.0` | 离线 SQL `CREATE TABLE` DDL 解析器，一键生成 Mermaid `erDiagram` 实体关系图与 TypeScript DTO | `/ddl-erd` |
+| [`dsh-markdown-table-lab`](packages/dsh-markdown-table-lab) | `0.1.0` | 适配 CJK 宽字符对齐的 GFM 表格格式化、列排序与学术 LaTeX `booktabs` / JSON 导出器 | `/md-table-fmt`, `/md-table-latex` |
 
 ## 开源协议
 

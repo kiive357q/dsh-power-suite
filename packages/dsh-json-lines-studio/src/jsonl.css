@@ -1,0 +1,38 @@
+.jnl-tbtn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 28px; height: 28px; border: 0; border-radius: 6px;
+  background: transparent; color: inherit; cursor: pointer;
+}
+.jnl-tbtn:hover { background: rgba(128,128,128,.16); }
+.jnl-mask {
+  position: fixed; inset: 0; z-index: 9999; display: flex; align-items: center; justify-content: center;
+  background: rgba(10,12,18,.56); backdrop-filter: blur(2px);
+}
+.jnl-modal {
+  width: min(740px, 94vw); max-height: 86vh; overflow: auto; border-radius: 12px;
+  background: var(--bg-primary, #14171f); color: var(--text-primary, #e7eaf0);
+  border: 1px solid rgba(148,163,184,.25); padding: 14px;
+}
+.jnl-panel { display: flex; flex-direction: column; gap: 10px; font-size: 12.5px; }
+.jnl-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.jnl-row { display: flex; align-items: center; gap: 6px; }
+.jnl-panel input, .jnl-panel textarea {
+  width: 100%; box-sizing: border-box; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px; padding: 7px 8px; border-radius: 6px; border: 1px solid rgba(148,163,184,.28);
+  background: rgba(15,23,42,.38); color: inherit;
+}
+.jnl-panel button {
+  border: 1px solid rgba(148,163,184,.3); border-radius: 6px; padding: 3px 9px;
+  background: rgba(148,163,184,.12); color: inherit; cursor: pointer; font-size: 12px;
+}
+.jnl-panel button.jnl-primary { background: #2563eb; border-color: #2563eb; color: #fff; }
+.jnl-stats { display: flex; flex-wrap: wrap; gap: 10px; font-size: 12px; }
+.jnl-ok { color: #22c55e; font-weight: 700; }
+.jnl-err { color: #f87171; font-weight: 700; }
+.jnl-errbox { padding: 6px 8px; border-radius: 6px; background: rgba(239,68,68,.14); color: #fca5a5; font-size: 11.5px; }
+.jnl-pre {
+  margin: 0; padding: 9px; border-radius: 8px; max-height: 220px; overflow: auto;
+  background: rgba(15,23,42,.5); border: 1px solid rgba(148,163,184,.2);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px;
+}
+.jnl-notice { font-size: 11.5px; color: #38bdf8; }
