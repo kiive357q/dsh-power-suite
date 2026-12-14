@@ -1,0 +1,3 @@
+- insert:
+    - id: sqlite-studio
+      name: 'dsh-sqlite-studio'

@@ -1,0 +1,6 @@
+url: https://github.com/kiive357q/dsh-sqlite-studio
+name: kiive357q/dsh-sqlite-studio
+category: data
+description:
+  en: Zero-dependency Node 22 node:sqlite read-only schema explorer, SQL query studio, and Markdown table exporter for DeepSeek Harness.
+  zh: 基于 Node 22 原生 node:sqlite 的零依赖本地只读 SQLite 浏览器、SQL 查询台与 Markdown 表格导出插件。

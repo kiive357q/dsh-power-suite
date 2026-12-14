@@ -1,0 +1,3 @@
+- insert:
+    - id: regex-cron-lab
+      name: 'dsh-regex-cron-lab'

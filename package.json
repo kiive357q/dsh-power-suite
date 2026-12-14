@@ -1,0 +1,22 @@
+{
+  "name": "dsh-power-suite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Curated multi-plugin developer & productivity suite for DeepSeek Harness (0.2.2-rc.5+): SQLite Studio, Regex/Cron/JWT Lab, Offline Mermaid Studio, Session Exporter, and more.",
+  "type": "module",
+  "scripts": {
+    "build:all": "node scripts/suite.mjs build",
+    "test:all": "node scripts/suite.mjs test",
+    "pack:all": "node scripts/suite.mjs pack",
+    "verify": "node scripts/suite.mjs all"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kiive357q/dsh-power-suite.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
+  }
+}

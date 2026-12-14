@@ -1,0 +1,22 @@
+.sq-panel { padding:12px; color:#e6edf8; font:12px/1.5 system-ui,-apple-system,sans-serif; }
+.sq-head { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:8px; }
+.sq-row { display:flex; align-items:center; gap:6px; }
+.sq-grow { flex:1; min-width:0; }
+.sq-panel input, .sq-panel textarea { background:#0e1524; color:#e6edf8; border:1px solid #ffffff28; border-radius:6px; padding:5px 8px; font:inherit; box-sizing:border-box; }
+.sq-sql { width:100%; font-family:ui-monospace,Consolas,monospace; font-size:11px; margin-bottom:6px; }
+.sq-panel button { padding:4px 9px; border-radius:6px; border:1px solid #ffffff24; background:#192338; color:#e6edf8; cursor:pointer; font-size:11px; }
+.sq-primary { background:#2563eb33!important; border-color:#60a5fa!important; color:#bfdbfe!important; }
+.sq-tables { display:flex; flex-wrap:wrap; gap:5px; margin-bottom:8px; max-height:100px; overflow-y:auto; }
+.sq-table-chip { background:#121a2a!important; }
+.sq-table-chip small { color:#93a6c8; }
+.sq-err { padding:7px 9px; border-radius:6px; background:#3b1820; color:#fecaca; margin-bottom:8px; }
+.sq-table-wrap { max-height:240px; overflow:auto; border:1px solid #ffffff1a; border-radius:6px; }
+.sq-table-wrap table { width:100%; border-collapse:collapse; font-size:11px; }
+.sq-table-wrap th, .sq-table-wrap td { padding:5px 7px; border-bottom:1px solid #1e293b; text-align:left; max-width:220px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.sq-table-wrap th { background:#121b2d; color:#9eb0cf; position:sticky; top:0; }
+.sq-muted { color:#93a6c8; font-size:11px; }
+.sq-notice { margin-top:8px; padding:6px 8px; border-radius:6px; background:#1c2940; color:#93c5fd; font-size:11px; }
+.sq-mask { position:fixed; inset:0; z-index:9998; background:#00000070; display:grid; place-items:center; padding:16px; }
+.sq-modal { width:min(680px,100%); background:#0f1624; border:1px solid #2b3a59; border-radius:12px; box-shadow:0 16px 48px #000a; }
+.sq-tbtn { width:28px; height:28px; display:inline-grid; place-items:center; border:0; border-radius:6px; background:transparent; color:inherit; cursor:pointer; }
+.sq-tbtn:hover { background:#ffffff14; }
