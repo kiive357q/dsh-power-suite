@@ -2,5 +2,8 @@
   "package": "dsh-crypto-codec-lab",
   "version": "0.1.0",
   "dsh": ">=0.2.2-rc.5 <0.3.0",
-  "built": "2026-12-14T13:09:55.693Z"
+  "serverBytes": 5211,
+  "clientBytes": 10759,
+  "minified": true,
+  "built": "2026-12-14T14:39:59.203Z"
 }

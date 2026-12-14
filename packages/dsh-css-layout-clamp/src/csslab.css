@@ -1,0 +1,38 @@
+.csl-tbtn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 28px; height: 28px; border: 0; border-radius: 6px;
+  background: transparent; color: inherit; cursor: pointer;
+}
+.csl-tbtn:hover { background: rgba(128,128,128,.16); }
+.csl-mask {
+  position: fixed; inset: 0; z-index: 9999; display: flex; align-items: center; justify-content: center;
+  background: rgba(10,12,18,.56); backdrop-filter: blur(2px);
+}
+.csl-modal {
+  width: min(700px, 94vw); max-height: 86vh; overflow: auto; border-radius: 12px;
+  background: var(--bg-primary, #14171f); color: var(--text-primary, #e7eaf0);
+  border: 1px solid rgba(148,163,184,.25); padding: 14px;
+}
+.csl-panel { display: flex; flex-direction: column; gap: 10px; font-size: 12.5px; }
+.csl-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.csl-row { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+.csl-grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.csl-grid4 label { display: flex; flex-direction: column; gap: 3px; font-size: 11px; }
+.csl-inline { display: inline-flex; align-items: center; gap: 4px; font-size: 11.5px; }
+.csl-panel input, .csl-panel select {
+  padding: 5px 7px; border-radius: 6px; border: 1px solid rgba(148,163,184,.28);
+  background: rgba(15,23,42,.38); color: inherit; font-size: 12px; width: 88px;
+}
+.csl-panel select { width: auto; }
+.csl-panel button {
+  border: 1px solid rgba(148,163,184,.3); border-radius: 6px; padding: 4px 10px;
+  background: rgba(148,163,184,.12); color: inherit; cursor: pointer; font-size: 12px;
+}
+.csl-panel button.csl-primary { background: #2563eb; border-color: #2563eb; color: #fff; }
+.csl-err { color: #f87171; padding: 6px 8px; border-radius: 6px; background: rgba(239,68,68,.14); }
+.csl-pre {
+  margin: 0; padding: 9px; border-radius: 8px;
+  background: rgba(15,23,42,.5); border: 1px solid rgba(148,163,184,.2);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px;
+}
+.csl-notice { font-size: 11.5px; color: #38bdf8; }

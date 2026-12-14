@@ -1,0 +1,3 @@
+- insert:
+    - id: oauth-pkce-oidclab
+      name: 'dsh-oauth-pkce-oidclab'

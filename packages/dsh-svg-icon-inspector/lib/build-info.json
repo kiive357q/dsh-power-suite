@@ -2,5 +2,8 @@
   "package": "dsh-svg-icon-inspector",
   "version": "0.1.0",
   "dsh": ">=0.2.2-rc.5 <0.3.0",
-  "built": "2026-12-14T13:10:49.115Z"
+  "serverBytes": 4515,
+  "clientBytes": 10905,
+  "minified": true,
+  "built": "2026-12-14T14:39:59.915Z"
 }

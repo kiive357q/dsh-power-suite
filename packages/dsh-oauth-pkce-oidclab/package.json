@@ -1,0 +1,36 @@
+{
+  "name": "dsh-oauth-pkce-oidclab",
+  "version": "0.1.0",
+  "description": "Offline OAuth 2.1 RFC 7636 PKCE S256 verifier/challenge generator, authorization URL builder & OIDC claims auditor (/pkce, /oauth-url) for DeepSeek Harness.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": ["lib", "cordis.patch.yml", "README.md", "LICENSE"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kiive357q/dsh-power-suite.git",
+    "directory": "packages/dsh-oauth-pkce-oidclab"
+  },
+  "license": "MIT",
+  "engines": { "node": ">=22", "dsh": ">=0.2.2-rc.5 <0.3.0" }
+}

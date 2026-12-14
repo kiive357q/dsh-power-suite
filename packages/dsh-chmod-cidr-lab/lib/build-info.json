@@ -2,5 +2,8 @@
   "package": "dsh-chmod-cidr-lab",
   "version": "0.1.0",
   "dsh": ">=0.2.2-rc.5 <0.3.0",
-  "built": "2026-12-14T13:09:51.816Z"
+  "serverBytes": 4557,
+  "clientBytes": 11571,
+  "minified": true,
+  "built": "2026-12-14T14:39:59.157Z"
 }

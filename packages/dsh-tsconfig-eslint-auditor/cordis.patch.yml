@@ -1,0 +1,3 @@
+- insert:
+    - id: tsconfig-eslint-auditor
+      name: 'dsh-tsconfig-eslint-auditor'

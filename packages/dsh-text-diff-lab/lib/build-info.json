@@ -2,5 +2,8 @@
   "package": "dsh-text-diff-lab",
   "version": "0.1.0",
   "dsh": ">=0.2.2-rc.5 <0.3.0",
-  "built": "2026-12-14T13:10:50.337Z"
+  "serverBytes": 4436,
+  "clientBytes": 10346,
+  "minified": true,
+  "built": "2026-12-14T14:39:59.915Z"
 }

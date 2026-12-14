@@ -1,0 +1,34 @@
+.ltx-tbtn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 28px; height: 28px; border: 0; border-radius: 6px;
+  background: transparent; color: inherit; cursor: pointer;
+}
+.ltx-tbtn:hover { background: rgba(128,128,128,.16); }
+.ltx-mask {
+  position: fixed; inset: 0; z-index: 9999; display: flex; align-items: center; justify-content: center;
+  background: rgba(10,12,18,.56); backdrop-filter: blur(2px);
+}
+.ltx-modal {
+  width: min(700px, 94vw); max-height: 86vh; overflow: auto; border-radius: 12px;
+  background: var(--bg-primary, #14171f); color: var(--text-primary, #e7eaf0);
+  border: 1px solid rgba(148,163,184,.25); padding: 14px;
+}
+.ltx-panel { display: flex; flex-direction: column; gap: 10px; font-size: 12.5px; }
+.ltx-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.ltx-row, .ltx-chips { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+.ltx-panel textarea {
+  width: 100%; box-sizing: border-box; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px; padding: 8px; border-radius: 6px; border: 1px solid rgba(148,163,184,.28);
+  background: rgba(15,23,42,.38); color: inherit;
+}
+.ltx-panel button {
+  border: 1px solid rgba(148,163,184,.3); border-radius: 6px; padding: 3px 9px;
+  background: rgba(148,163,184,.12); color: inherit; cursor: pointer; font-size: 12px;
+}
+.ltx-panel button.ltx-primary { background: #2563eb; border-color: #2563eb; color: #fff; }
+.ltx-ok { padding: 7px 9px; border-radius: 6px; background: rgba(34,197,94,.14); color: #86efac; }
+.ltx-list { display: flex; flex-direction: column; gap: 5px; }
+.ltx-item { display: flex; flex-wrap: wrap; gap: 6px; padding: 5px 8px; border-radius: 6px; background: rgba(148,163,184,.08); font-size: 12px; }
+.ltx-item.sev-error { border-left: 3px solid #ef4444; background: rgba(239,68,68,.12); }
+.ltx-item.sev-warn { border-left: 3px solid #f59e0b; background: rgba(245,158,11,.12); }
+.ltx-notice { font-size: 11.5px; color: #38bdf8; }

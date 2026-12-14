@@ -1,0 +1,3 @@
+- insert:
+    - id: har-waterfall-analyzer
+      name: 'dsh-har-waterfall-analyzer'

@@ -1,0 +1,3 @@
+- insert:
+    - id: plugin-scaffold-gen
+      name: 'dsh-plugin-scaffold-gen'

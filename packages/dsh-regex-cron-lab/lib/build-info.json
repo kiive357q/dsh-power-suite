@@ -2,5 +2,8 @@
   "package": "dsh-regex-cron-lab",
   "version": "0.1.0",
   "dsh": ">=0.2.2-rc.5 <0.3.0",
-  "built": "2026-12-14T13:10:36.466Z"
+  "serverBytes": 9113,
+  "clientBytes": 17559,
+  "minified": true,
+  "built": "2026-12-14T14:39:59.811Z"
 }

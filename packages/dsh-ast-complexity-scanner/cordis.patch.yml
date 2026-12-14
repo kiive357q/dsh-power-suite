@@ -1,0 +1,3 @@
+- insert:
+    - id: ast-complexity-scanner
+      name: 'dsh-ast-complexity-scanner'

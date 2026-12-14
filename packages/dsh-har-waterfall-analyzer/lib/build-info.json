@@ -1,0 +1,9 @@
+{
+  "package": "dsh-har-waterfall-analyzer",
+  "version": "0.1.0",
+  "dsh": ">=0.2.2-rc.5 <0.3.0",
+  "serverBytes": 4263,
+  "clientBytes": 10396,
+  "minified": true,
+  "built": "2026-12-14T14:39:59.468Z"
+}

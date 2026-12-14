@@ -1,0 +1,3 @@
+- insert:
+    - id: chem-molweight-calc
+      name: 'dsh-chem-molweight-calc'

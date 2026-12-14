@@ -139,7 +139,7 @@ export function apply(ctx) {
       kind: TAB_KIND,
       priority: 'extension',
       title: () => 'Changelog',
-      guide: [{ id: 'changelog-gen', order: 24, title: () => 'Changelog Generator', description: () => 'Conventional Commits parser, Semver bumper & release notes builder', icon: ReleaseIcon }],
+      guide: [{ id: 'changelog-gen', order: 96, title: () => 'Changelog Generator', description: () => 'Conventional Commits parser, Semver bumper & release notes builder', icon: ReleaseIcon }],
     });
   }, 'changelog-gen: right tab');
 
@@ -149,12 +149,12 @@ export function apply(ctx) {
   )), 'changelog-gen: tab body');
 
   ctx.effect(() => ctx.slots.inject('shell.overlay', () => ctx.slots.register(
-    { name: 'shell.overlay', id: 'changelog-gen-modal', order: 46, inject: () => ({ store }) },
+    { name: 'shell.overlay', id: 'changelog-gen-modal', order: 118, inject: () => ({ store }) },
     ModalHost,
   )), 'changelog-gen: modal');
 
   ctx.effect(() => ctx.slots.inject('conversation.input.right', () => ctx.slots.register(
-    { name: 'conversation.input.right', id: 'changelog-gen-trigger', order: 77, inject: () => ({ onOpen: store.toggle }) },
+    { name: 'conversation.input.right', id: 'changelog-gen-trigger', order: 5, inject: () => ({ onOpen: store.toggle }) },
     ToolbarBtn,
   )), 'changelog-gen: trigger');
 }

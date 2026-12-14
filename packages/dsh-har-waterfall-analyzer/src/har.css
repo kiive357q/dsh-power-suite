@@ -1,0 +1,36 @@
+.har-tbtn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 28px; height: 28px; border: 0; border-radius: 6px;
+  background: transparent; color: inherit; cursor: pointer;
+}
+.har-tbtn:hover { background: rgba(128,128,128,.16); }
+.har-mask {
+  position: fixed; inset: 0; z-index: 9999; display: flex; align-items: center; justify-content: center;
+  background: rgba(10,12,18,.56); backdrop-filter: blur(2px);
+}
+.har-modal {
+  width: min(740px, 94vw); max-height: 86vh; overflow: auto; border-radius: 12px;
+  background: var(--bg-primary, #14171f); color: var(--text-primary, #e7eaf0);
+  border: 1px solid rgba(148,163,184,.25); padding: 14px;
+}
+.har-panel { display: flex; flex-direction: column; gap: 10px; font-size: 12.5px; }
+.har-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.har-row { display: flex; align-items: center; gap: 6px; }
+.har-panel textarea {
+  width: 100%; box-sizing: border-box; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11.5px; padding: 8px; border-radius: 6px; border: 1px solid rgba(148,163,184,.28);
+  background: rgba(15,23,42,.38); color: inherit;
+}
+.har-panel button {
+  border: 1px solid rgba(148,163,184,.3); border-radius: 6px; padding: 3px 9px;
+  background: rgba(148,163,184,.12); color: inherit; cursor: pointer; font-size: 12px;
+}
+.har-panel button.har-primary { background: #2563eb; border-color: #2563eb; color: #fff; }
+.har-stats { display: flex; flex-wrap: wrap; gap: 10px; font-size: 12px; }
+.har-ok { color: #22c55e; }
+.har-warn { color: #f59e0b; font-weight: 700; }
+.har-err { color: #f87171; padding: 6px 8px; border-radius: 6px; background: rgba(239,68,68,.14); }
+.har-list { display: flex; flex-direction: column; gap: 4px; max-height: 220px; overflow: auto; }
+.har-item { display: flex; flex-wrap: wrap; gap: 8px; padding: 5px 8px; border-radius: 6px; background: rgba(148,163,184,.08); font-size: 11.5px; }
+.har-item small { word-break: break-all; opacity: .82; }
+.har-notice { font-size: 11.5px; color: #38bdf8; }

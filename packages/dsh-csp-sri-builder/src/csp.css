@@ -1,0 +1,41 @@
+.csp-tbtn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 28px; height: 28px; border: 0; border-radius: 6px;
+  background: transparent; color: inherit; cursor: pointer;
+}
+.csp-tbtn:hover { background: rgba(128,128,128,.16); }
+.csp-mask {
+  position: fixed; inset: 0; z-index: 9999; display: flex; align-items: center; justify-content: center;
+  background: rgba(10,12,18,.56); backdrop-filter: blur(2px);
+}
+.csp-modal {
+  width: min(720px, 94vw); max-height: 86vh; overflow: auto; border-radius: 12px;
+  background: var(--bg-primary, #14171f); color: var(--text-primary, #e7eaf0);
+  border: 1px solid rgba(148,163,184,.25); padding: 14px;
+}
+.csp-panel { display: flex; flex-direction: column; gap: 10px; font-size: 12.5px; }
+.csp-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.csp-row { display: flex; align-items: center; gap: 6px; }
+.csp-panel textarea {
+  width: 100%; box-sizing: border-box; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px; padding: 8px; border-radius: 6px; border: 1px solid rgba(148,163,184,.28);
+  background: rgba(15,23,42,.38); color: inherit;
+}
+.csp-panel button {
+  border: 1px solid rgba(148,163,184,.3); border-radius: 6px; padding: 3px 9px;
+  background: rgba(148,163,184,.12); color: inherit; cursor: pointer; font-size: 12px;
+}
+.csp-panel button.csp-primary { background: #2563eb; border-color: #2563eb; color: #fff; }
+.csp-meta { font-size: 12px; }
+.csp-list { display: flex; flex-direction: column; gap: 5px; }
+.csp-item { display: flex; flex-wrap: wrap; gap: 6px; padding: 5px 8px; border-radius: 6px; background: rgba(148,163,184,.08); font-size: 12px; }
+.csp-item.sev-error { border-left: 3px solid #ef4444; background: rgba(239,68,68,.12); }
+.csp-item.sev-warn { border-left: 3px solid #f59e0b; background: rgba(245,158,11,.12); }
+.csp-item.sev-info { border-left: 3px solid #38bdf8; }
+.csp-ok { padding: 7px 9px; border-radius: 6px; background: rgba(34,197,94,.14); color: #86efac; }
+.csp-pre {
+  margin: 0; padding: 9px; border-radius: 8px; overflow: auto;
+  background: rgba(15,23,42,.5); border: 1px solid rgba(148,163,184,.2);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px;
+  white-space: pre-wrap; word-break: break-all;
+}

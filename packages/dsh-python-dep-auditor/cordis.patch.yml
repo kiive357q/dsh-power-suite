@@ -1,0 +1,3 @@
+- insert:
+    - id: python-dep-auditor
+      name: 'dsh-python-dep-auditor'

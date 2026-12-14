@@ -1,0 +1,1939 @@
+{
+  "suite": "dsh-power-suite",
+  "version": "2.0.0",
+  "dshEngine": ">=0.2.2-rc.5 <0.3.0",
+  "generatedAt": "2026-12-14T14:45:45.154Z",
+  "totals": {
+    "plugins": 76,
+    "slashCommands": 127,
+    "httpRoutes": 77,
+    "domainEditions": 6,
+    "serverJsBytes": 426546,
+    "clientJsBytes": 859737,
+    "totalMinifiedJsBytes": 1286283,
+    "manifestErrors": 0,
+    "collisions": 0
+  },
+  "domains": {
+    "ai-llm": {
+      "title": "AI, Prompt, RAG, SFT & MCP Edition",
+      "titleZh": "AI 大模型、提示词、RAG 切片、微调语料与 MCP 专版",
+      "count": 7,
+      "packages": [
+        "dsh-prompt-eval-rubric",
+        "dsh-prompt-token-compactor",
+        "dsh-rag-chunking-lab",
+        "dsh-mcp-config-validator",
+        "dsh-json-lines-studio",
+        "dsh-session-exporter",
+        "dsh-unit-num-converter"
+      ]
+    },
+    "security-auth": {
+      "title": "Security, Cryptography, Zero-Trust & Compliance Edition",
+      "titleZh": "信息安全、密码学、零信任认证、DNS 与合规审计专版",
+      "count": 12,
+      "packages": [
+        "dsh-crypto-codec-lab",
+        "dsh-env-template-gen",
+        "dsh-dotenv-crypto-seal",
+        "dsh-ssl-pem-inspector",
+        "dsh-csp-sri-builder",
+        "dsh-oauth-pkce-oidclab",
+        "dsh-dns-spf-dmarc-lab",
+        "dsh-ssh-config-studio",
+        "dsh-chmod-cidr-lab",
+        "dsh-dep-license-audit",
+        "dsh-license-header-gen",
+        "dsh-unicode-i18n-lab"
+      ]
+    },
+    "devops-cloud": {
+      "title": "DevOps, Containers, K8s, CI/CD & SRE Edition",
+      "titleZh": "云原生运维、容器编排、CI/CD 与 SRE 可靠性专版",
+      "count": 15,
+      "packages": [
+        "dsh-dockerfile-auditor",
+        "dsh-docker-compose-auditor",
+        "dsh-yaml-k8s-linter",
+        "dsh-github-actions-linter",
+        "dsh-cron-systemd-gen",
+        "dsh-nginx-caddy-gen",
+        "dsh-makefile-task-runner",
+        "dsh-log-tailer",
+        "dsh-health-monitor",
+        "dsh-network-port-atlas",
+        "dsh-api-rate-backoff-sim",
+        "dsh-gitignore-studio",
+        "dsh-python-dep-auditor",
+        "dsh-semver-range-lab",
+        "dsh-toml-config-lab"
+      ]
+    },
+    "data-sql-schema": {
+      "title": "Data Engineering, SQL, Columnar Storage & Schema Edition",
+      "titleZh": "数据工程、SQL/ERD、Parquet/Arrow 列式存储与 Schema 专版",
+      "count": 14,
+      "packages": [
+        "dsh-sqlite-studio",
+        "dsh-sql-formatter-lab",
+        "dsh-sql-ddl-erd",
+        "dsh-csv-table-lab",
+        "dsh-json-schema-lab",
+        "dsh-json-diff-patch",
+        "dsh-parquet-arrow-sizer",
+        "dsh-protobuf-schema-lab",
+        "dsh-graphql-schema-lab",
+        "dsh-mock-data-gen",
+        "dsh-redis-resp-studio",
+        "dsh-xml-html-tree",
+        "dsh-markdown-table-lab",
+        "dsh-regex-cron-lab"
+      ]
+    },
+    "web-api-net": {
+      "title": "Web Frontend, HTTP Protocol, Accessibility & CLDR Edition",
+      "titleZh": "Web 前端工程、HTTP/HAR 协议分析、无障碍与 CLDR 国际化专版",
+      "count": 12,
+      "packages": [
+        "dsh-openapi-explorer",
+        "dsh-webhook-inspector",
+        "dsh-http-status-headers",
+        "dsh-url-query-studio",
+        "dsh-curl-code-converter",
+        "dsh-har-waterfall-analyzer",
+        "dsh-color-design-studio",
+        "dsh-svg-icon-inspector",
+        "dsh-css-layout-clamp",
+        "dsh-base-datauri-codec",
+        "dsh-i18n-plural-cldr",
+        "dsh-markdown-preview"
+      ]
+    },
+    "code-science-productivity": {
+      "title": "Code Quality, Git, Scientific Research & DSH SDK Edition",
+      "titleZh": "代码质量、Git 工作流、科研计算（数学/化学/LaTeX/BibTeX）与 DSH 脚手架专版",
+      "count": 16,
+      "packages": [
+        "dsh-tsconfig-eslint-auditor",
+        "dsh-ast-complexity-scanner",
+        "dsh-snippet-runner",
+        "dsh-case-string-lab",
+        "dsh-text-diff-lab",
+        "dsh-git-stats-heatmap",
+        "dsh-git-workflow-coach",
+        "dsh-changelog-gen",
+        "dsh-mermaid-studio",
+        "dsh-ascii-diagram-box",
+        "dsh-time-zone-planner",
+        "dsh-bibtex-cite-lab",
+        "dsh-math-matrix-stats",
+        "dsh-latex-formula-lab",
+        "dsh-chem-molweight-calc",
+        "dsh-plugin-scaffold-gen"
+      ]
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-api-rate-backoff-sim",
+      "version": "0.1.0",
+      "domain": "devops-cloud",
+      "cordisId": "api-rate-backoff-sim",
+      "commands": [
+        "/sla",
+        "/backoff"
+      ],
+      "httpRoutes": [
+        "/sre-calc-api"
+      ],
+      "slots": {
+        "guideOrder": 90,
+        "overlayOrder": 112,
+        "triggerOrder": 11
+      },
+      "bundleBytes": {
+        "server": 3898,
+        "client": 9475,
+        "total": 13373
+      },
+      "description": "Offline SRE reliability workbench: exponential backoff + full/equal jitter simulator, token-bucket burst planner & SLA error-budget downtime calculator (/sla, /backoff) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-ascii-diagram-box",
+      "version": "0.1.0",
+      "domain": "code-science-productivity",
+      "cordisId": "ascii-diagram-box",
+      "commands": [
+        "/ascii-box",
+        "/ascii-flow"
+      ],
+      "httpRoutes": [
+        "/ascii-box-api"
+      ],
+      "slots": {
+        "guideOrder": 54,
+        "overlayOrder": 76,
+        "triggerOrder": 47
+      },
+      "bundleBytes": {
+        "server": 6424,
+        "client": 12372,
+        "total": 18796
+      },
+      "description": "Offline CJK-aware Unicode/ASCII box banner, flow pipeline, directory tree & box-table diagram renderer for PRs and code comments (/ascii-box, /ascii-flow) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-ast-complexity-scanner",
+      "version": "0.1.0",
+      "domain": "code-science-productivity",
+      "cordisId": "ast-complexity-scanner",
+      "commands": [
+        "/code-health"
+      ],
+      "httpRoutes": [
+        "/code-health-api"
+      ],
+      "slots": {
+        "guideOrder": 89,
+        "overlayOrder": 111,
+        "triggerOrder": 12
+      },
+      "bundleBytes": {
+        "server": 4146,
+        "client": 10167,
+        "total": 14313
+      },
+      "description": "Offline multi-language (JS/TS/Python/Go/Rust) cyclomatic complexity, nesting depth, SLOC/comment ratio & TODO/FIXME debt scanner (/code-health) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-base-datauri-codec",
+      "version": "0.1.0",
+      "domain": "web-api-net",
+      "cordisId": "base-datauri-codec",
+      "commands": [
+        "/hexdump",
+        "/html-esc"
+      ],
+      "httpRoutes": [
+        "/codec-lab-api"
+      ],
+      "slots": {
+        "guideOrder": 65,
+        "overlayOrder": 87,
+        "triggerOrder": 36
+      },
+      "bundleBytes": {
+        "server": 4591,
+        "client": 10909,
+        "total": 15500
+      },
+      "description": "Offline xxd-style UTF-8 Hex Dump inspector, HTML entity encoder/decoder & Data-URI builder/decoder (/hexdump, /html-esc) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-bibtex-cite-lab",
+      "version": "0.1.0",
+      "domain": "code-science-productivity",
+      "cordisId": "bibtex-cite-lab",
+      "commands": [
+        "/bib-check",
+        "/bib-cite"
+      ],
+      "httpRoutes": [
+        "/bib-lab-api"
+      ],
+      "slots": {
+        "guideOrder": 36,
+        "overlayOrder": 58,
+        "triggerOrder": 65
+      },
+      "bundleBytes": {
+        "server": 5803,
+        "client": 11541,
+        "total": 17344
+      },
+      "description": "Offline BibTeX parser, duplicate-key & missing-field linter, and APA / IEEE / GB/T 7714 citation formatter for DeepSeek Harness (/bib-check, /bib-cite)."
+    },
+    {
+      "name": "dsh-case-string-lab",
+      "version": "0.1.0",
+      "domain": "code-science-productivity",
+      "cordisId": "case-string-lab",
+      "commands": [
+        "/case",
+        "/dedupe-lines"
+      ],
+      "httpRoutes": [
+        "/case-lab-api"
+      ],
+      "slots": {
+        "guideOrder": 64,
+        "overlayOrder": 86,
+        "triggerOrder": 37
+      },
+      "bundleBytes": {
+        "server": 3748,
+        "client": 10406,
+        "total": 14154
+      },
+      "description": "Offline identifier case converter (camel, Pascal, snake, SCREAMING_SNAKE, kebab, dot, Title, slug) & multiline sort/dedupe/trim workbench (/case, /dedupe-lines) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-changelog-gen",
+      "version": "0.1.0",
+      "domain": "code-science-productivity",
+      "cordisId": "changelog-gen",
+      "commands": [
+        "/changelog",
+        "/next-version"
+      ],
+      "httpRoutes": [
+        "/changelog-api"
+      ],
+      "slots": {
+        "guideOrder": 96,
+        "overlayOrder": 118,
+        "triggerOrder": 5
+      },
+      "bundleBytes": {
+        "server": 7975,
+        "client": 8742,
+        "total": 16717
+      },
+      "description": "Zero-dependency Conventional Commits parser, automatic Semver bumper, and Markdown / GitHub Release Notes generator for DeepSeek Harness (/changelog, /next-version)."
+    },
+    {
+      "name": "dsh-chem-molweight-calc",
+      "version": "0.1.0",
+      "domain": "code-science-productivity",
+      "cordisId": "chem-molweight-calc",
+      "commands": [
+        "/mol-mass",
+        "/molarity"
+      ],
+      "httpRoutes": [
+        "/chem-calc-api"
+      ],
+      "slots": {
+        "guideOrder": 93,
+        "overlayOrder": 115,
+        "triggerOrder": 8
+      },
+      "bundleBytes": {
+        "server": 6319,
+        "client": 11775,
+        "total": 18094
+      },
+      "description": "Offline scientific chemistry & buffer workbench: IUPAC molar mass, nested/hydrate formula stoichiometry, elemental mass-% composition & solution molarity/dilution calculator (/mol-mass, /molarity) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-chmod-cidr-lab",
+      "version": "0.1.0",
+      "domain": "security-auth",
+      "cordisId": "chmod-cidr-lab",
+      "commands": [
+        "/cidr",
+        "/chmod"
+      ],
+      "httpRoutes": [
+        "/netperm-api"
+      ],
+      "slots": {
+        "guideOrder": 42,
+        "overlayOrder": 64,
+        "triggerOrder": 59
+      },
+      "bundleBytes": {
+        "server": 4557,
+        "client": 11571,
+        "total": 16128
+      },
+      "description": "Offline IPv4 CIDR subnet calculator (network, broadcast, mask, usable hosts, IP membership) and interactive Unix chmod octal/symbolic calculator for DeepSeek Harness (/cidr, /chmod)."
+    },
+    {
+      "name": "dsh-color-design-studio",
+      "version": "0.1.0",
+      "domain": "web-api-net",
+      "cordisId": "color-design-studio",
+      "commands": [
+        "/contrast",
+        "/palette"
+      ],
+      "httpRoutes": [
+        "/color-studio-api"
+      ],
+      "slots": {
+        "guideOrder": 32,
+        "overlayOrder": 54,
+        "triggerOrder": 69
+      },
+      "bundleBytes": {
+        "server": 4621,
+        "client": 12274,
+        "total": 16895
+      },
+      "description": "Offline HEX/RGB/HSL color converter, WCAG 2.1 AA/AAA contrast checker, 10-step palette scale generator, and CSS/Tailwind token exporter for DeepSeek Harness (/contrast, /palette)."
+    },
+    {
+      "name": "dsh-cron-systemd-gen",
+      "version": "0.1.0",
+      "domain": "devops-cloud",
+      "cordisId": "cron-systemd-gen",
+      "commands": [
+        "/systemd-gen"
+      ],
+      "httpRoutes": [
+        "/systemd-gen-api"
+      ],
+      "slots": {
+        "guideOrder": 66,
+        "overlayOrder": 88,
+        "triggerOrder": 35
+      },
+      "bundleBytes": {
+        "server": 4488,
+        "client": 11523,
+        "total": 16011
+      },
+      "description": "Offline hardened Linux systemd .service/.timer unit generator & Windows PowerShell Register-ScheduledTask script builder (/systemd-gen) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-crypto-codec-lab",
+      "version": "0.1.0",
+      "domain": "security-auth",
+      "cordisId": "crypto-codec-lab",
+      "commands": [
+        "/hash",
+        "/gen-secret",
+        "/b64"
+      ],
+      "httpRoutes": [
+        "/crypto-lab-api"
+      ],
+      "slots": {
+        "guideOrder": 28,
+        "overlayOrder": 50,
+        "triggerOrder": 73
+      },
+      "bundleBytes": {
+        "server": 5211,
+        "client": 10759,
+        "total": 15970
+      },
+      "description": "Offline SHA-256/512, HMAC, Base64/Base64URL, Hex, URL codec, UUID v4 & CSPRNG password generator with entropy meter for DeepSeek Harness (/hash, /gen-secret, /b64)."
+    },
+    {
+      "name": "dsh-csp-sri-builder",
+      "version": "0.1.0",
+      "domain": "security-auth",
+      "cordisId": "csp-sri-builder",
+      "commands": [
+        "/sri",
+        "/csp-audit"
+      ],
+      "httpRoutes": [
+        "/csp-sri-api"
+      ],
+      "slots": {
+        "guideOrder": 82,
+        "overlayOrder": 104,
+        "triggerOrder": 19
+      },
+      "bundleBytes": {
+        "server": 5306,
+        "client": 10773,
+        "total": 16079
+      },
+      "description": "Offline Content-Security-Policy (CSP) directive builder/auditor & Subresource Integrity (SRI sha256/sha384/sha512) hash generator (/sri, /csp-audit) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-css-layout-clamp",
+      "version": "0.1.0",
+      "domain": "web-api-net",
+      "cordisId": "css-layout-clamp",
+      "commands": [
+        "/css-clamp",
+        "/px-rem"
+      ],
+      "httpRoutes": [
+        "/css-lab-api"
+      ],
+      "slots": {
+        "guideOrder": 77,
+        "overlayOrder": 99,
+        "triggerOrder": 24
+      },
+      "bundleBytes": {
+        "server": 4389,
+        "client": 11584,
+        "total": 15973
+      },
+      "description": "Offline CSS Flexbox/Grid interactive code + Tailwind generator & fluid clamp() viewport typography/spacing calculator (/css-clamp, /px-rem) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-csv-table-lab",
+      "version": "0.1.0",
+      "domain": "data-sql-schema",
+      "cordisId": "csv-table-lab",
+      "commands": [
+        "/csv-md",
+        "/csv-stats"
+      ],
+      "httpRoutes": [
+        "/csv-lab-api"
+      ],
+      "slots": {
+        "guideOrder": 33,
+        "overlayOrder": 55,
+        "triggerOrder": 68
+      },
+      "bundleBytes": {
+        "server": 4874,
+        "client": 12034,
+        "total": 16908
+      },
+      "description": "Offline RFC 4180 CSV/TSV explorer with column statistics (min/max/mean/sum), sorting, filtering, and Markdown/JSON export for DeepSeek Harness (/csv-md, /csv-stats)."
+    },
+    {
+      "name": "dsh-curl-code-converter",
+      "version": "0.1.0",
+      "domain": "web-api-net",
+      "cordisId": "curl-code-converter",
+      "commands": [
+        "/curl-fetch",
+        "/curl-py"
+      ],
+      "httpRoutes": [
+        "/curl-conv-api"
+      ],
+      "slots": {
+        "guideOrder": 60,
+        "overlayOrder": 82,
+        "triggerOrder": 41
+      },
+      "bundleBytes": {
+        "server": 6298,
+        "client": 11669,
+        "total": 17967
+      },
+      "description": "Offline cURL command parser & multi-language HTTP client generator for JS fetch(), Python httpx, Go net/http & PowerShell Invoke-RestMethod (/curl-fetch, /curl-py) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-dep-license-audit",
+      "version": "0.1.0",
+      "domain": "security-auth",
+      "cordisId": "dep-license-audit",
+      "commands": [
+        "/license-audit"
+      ],
+      "httpRoutes": [
+        "/license-audit-api"
+      ],
+      "slots": {
+        "guideOrder": 44,
+        "overlayOrder": 66,
+        "triggerOrder": 57
+      },
+      "bundleBytes": {
+        "server": 4044,
+        "client": 8221,
+        "total": 12265
+      },
+      "description": "Offline dependency & OSS license auditor (reads package.json/node_modules & pyproject.toml, classifies permissive vs copyleft licenses, exports Markdown SBOM, /license-audit) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-dns-spf-dmarc-lab",
+      "version": "0.1.0",
+      "domain": "security-auth",
+      "cordisId": "dns-spf-dmarc-lab",
+      "commands": [
+        "/spf-check",
+        "/dmarc-gen"
+      ],
+      "httpRoutes": [
+        "/dns-auth-api"
+      ],
+      "slots": {
+        "guideOrder": 91,
+        "overlayOrder": 113,
+        "triggerOrder": 10
+      },
+      "bundleBytes": {
+        "server": 4728,
+        "client": 10502,
+        "total": 15230
+      },
+      "description": "Offline DNS email & domain security studio: RFC 7208 SPF 10-lookup & +all auditor, DMARC TXT policy builder & CAA TLS record composer (/spf-check, /dmarc-gen) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-docker-compose-auditor",
+      "version": "0.1.0",
+      "domain": "devops-cloud",
+      "cordisId": "docker-compose-auditor",
+      "commands": [
+        "/compose-audit"
+      ],
+      "httpRoutes": [
+        "/compose-audit-api"
+      ],
+      "slots": {
+        "guideOrder": 63,
+        "overlayOrder": 85,
+        "triggerOrder": 38
+      },
+      "bundleBytes": {
+        "server": 6640,
+        "client": 12052,
+        "total": 18692
+      },
+      "description": "Offline docker-compose.yml / compose.yaml topology inspector, host port-collision & circular depends_on detector, and container security auditor (/compose-audit) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-dockerfile-auditor",
+      "version": "0.1.0",
+      "domain": "devops-cloud",
+      "cordisId": "dockerfile-auditor",
+      "commands": [
+        "/docker-audit"
+      ],
+      "httpRoutes": [
+        "/docker-audit-api"
+      ],
+      "slots": {
+        "guideOrder": 41,
+        "overlayOrder": 63,
+        "triggerOrder": 60
+      },
+      "bundleBytes": {
+        "server": 5026,
+        "client": 11400,
+        "total": 16426
+      },
+      "description": "Offline Dockerfile security & image-size best-practice static auditor (10 deterministic rules, 0-100 score, multi-stage & non-root checks, /docker-audit) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-dotenv-crypto-seal",
+      "version": "0.1.0",
+      "domain": "security-auth",
+      "cordisId": "dotenv-crypto-seal",
+      "commands": [
+        "/seal-file",
+        "/unseal-file"
+      ],
+      "httpRoutes": [
+        "/crypto-seal-api"
+      ],
+      "slots": {
+        "guideOrder": 88,
+        "overlayOrder": 110,
+        "triggerOrder": 13
+      },
+      "bundleBytes": {
+        "server": 4149,
+        "client": 8688,
+        "total": 12837
+      },
+      "description": "Offline WebCrypto PBKDF2-SHA256 (210k iter) + AES-256-GCM authenticated config/snippet sealer for safe encrypted team handoffs (/seal-file, /unseal-file) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-env-template-gen",
+      "version": "0.1.0",
+      "domain": "security-auth",
+      "cordisId": "env-template-gen",
+      "commands": [
+        "/gen-env-example",
+        "/env-keys"
+      ],
+      "httpRoutes": [
+        "/env-template-api"
+      ],
+      "slots": {
+        "guideOrder": 35,
+        "overlayOrder": 57,
+        "triggerOrder": 66
+      },
+      "bundleBytes": {
+        "server": 4946,
+        "client": 8089,
+        "total": 13035
+      },
+      "description": "Zero-leak .env structure auditor & safe .env.example template generator for DeepSeek Harness (detects duplicate/empty keys, masks secrets with typed placeholders, /gen-env-example, /env-keys)."
+    },
+    {
+      "name": "dsh-git-stats-heatmap",
+      "version": "0.1.0",
+      "domain": "code-science-productivity",
+      "cordisId": "git-stats-heatmap",
+      "commands": [
+        "/git-stats"
+      ],
+      "httpRoutes": [
+        "/git-stats-api"
+      ],
+      "slots": {
+        "guideOrder": 45,
+        "overlayOrder": 67,
+        "triggerOrder": 56
+      },
+      "bundleBytes": {
+        "server": 3519,
+        "client": 7803,
+        "total": 11322
+      },
+      "description": "Offline Git 12-week SVG contribution heatmap, top contributors, weekday cadence, and zero-token /git-stats analytics for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-git-workflow-coach",
+      "version": "0.1.0",
+      "domain": "code-science-productivity",
+      "cordisId": "git-workflow-coach",
+      "commands": [
+        "/branch-name",
+        "/commit-lint"
+      ],
+      "httpRoutes": [
+        "/git-coach-api"
+      ],
+      "slots": {
+        "guideOrder": 78,
+        "overlayOrder": 100,
+        "triggerOrder": 23
+      },
+      "bundleBytes": {
+        "server": 4610,
+        "client": 10431,
+        "total": 15041
+      },
+      "description": "Offline Git branch name generator, Conventional Commits 1.0.0 linter & Pull Request Markdown checklist builder (/branch-name, /commit-lint) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-github-actions-linter",
+      "version": "0.1.0",
+      "domain": "devops-cloud",
+      "cordisId": "github-actions-linter",
+      "commands": [
+        "/gha-audit"
+      ],
+      "httpRoutes": [
+        "/gha-lint-api"
+      ],
+      "slots": {
+        "guideOrder": 72,
+        "overlayOrder": 94,
+        "triggerOrder": 29
+      },
+      "bundleBytes": {
+        "server": 4867,
+        "client": 9980,
+        "total": 14847
+      },
+      "description": "Offline GitHub Actions workflow YAML security & reliability auditor (script injection, pwn-request, unpinned SHA actions, permissions, timeout-minutes, /gha-audit) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-gitignore-studio",
+      "version": "0.1.0",
+      "domain": "devops-cloud",
+      "cordisId": "gitignore-studio",
+      "commands": [
+        "/gi-compose",
+        "/gi-test"
+      ],
+      "httpRoutes": [
+        "/gitignore-api"
+      ],
+      "slots": {
+        "guideOrder": 52,
+        "overlayOrder": 74,
+        "triggerOrder": 49
+      },
+      "bundleBytes": {
+        "server": 5849,
+        "client": 10734,
+        "total": 16583
+      },
+      "description": "Offline .gitignore template composer (Node, Python, Rust, Go, Docker, AI/ML, OS/IDE) & pattern rule matcher with negation/globstar trace (/gi-compose, /gi-test) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-graphql-schema-lab",
+      "version": "0.1.0",
+      "domain": "data-sql-schema",
+      "cordisId": "graphql-schema-lab",
+      "commands": [
+        "/gql-types"
+      ],
+      "httpRoutes": [
+        "/gql-lab-api"
+      ],
+      "slots": {
+        "guideOrder": 49,
+        "overlayOrder": 71,
+        "triggerOrder": 52
+      },
+      "bundleBytes": {
+        "server": 8229,
+        "client": 13901,
+        "total": 22130
+      },
+      "description": "Offline GraphQL SDL parser, type/operation explorer, unresolved-type linter & runnable query/mutation skeleton generator (/gql-types) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-har-waterfall-analyzer",
+      "version": "0.1.0",
+      "domain": "web-api-net",
+      "cordisId": "har-waterfall-analyzer",
+      "commands": [
+        "/har-summary"
+      ],
+      "httpRoutes": [
+        "/har-lab-api"
+      ],
+      "slots": {
+        "guideOrder": 87,
+        "overlayOrder": 109,
+        "triggerOrder": 14
+      },
+      "bundleBytes": {
+        "server": 4263,
+        "client": 10396,
+        "total": 14659
+      },
+      "description": "Offline HTTP Archive (.har) slowest-request & payload analyzer + cookie/Authorization/token privacy sanitizer for safe bug-report sharing (/har-summary) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-health-monitor",
+      "version": "0.1.0",
+      "domain": "devops-cloud",
+      "cordisId": "health-monitor",
+      "commands": [
+        "/probe",
+        "/services-health"
+      ],
+      "httpRoutes": [
+        "/health-monitor-api"
+      ],
+      "slots": {
+        "guideOrder": 31,
+        "overlayOrder": 53,
+        "triggerOrder": 70
+      },
+      "bundleBytes": {
+        "server": 5454,
+        "client": 8349,
+        "total": 13803
+      },
+      "description": "Concurrent local dev-service & AI endpoint health monitor with latency tracking, SSRF guard, persistent target list, and /probe & /services-health commands for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-http-status-headers",
+      "version": "0.1.0",
+      "domain": "web-api-net",
+      "cordisId": "http-status-headers",
+      "commands": [
+        "/http-code",
+        "/cors-gen"
+      ],
+      "httpRoutes": [
+        "/http-ref-api"
+      ],
+      "slots": {
+        "guideOrder": 53,
+        "overlayOrder": 75,
+        "triggerOrder": 48
+      },
+      "bundleBytes": {
+        "server": 8868,
+        "client": 16504,
+        "total": 25372
+      },
+      "description": "Offline RFC HTTP status code reference, response security header auditor (0-100 grade) & CORS/Cache-Control builder (/http-code, /cors-gen) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-i18n-plural-cldr",
+      "version": "0.1.0",
+      "domain": "web-api-net",
+      "cordisId": "i18n-plural-cldr",
+      "commands": [
+        "/intl-fmt",
+        "/cldr-plural"
+      ],
+      "httpRoutes": [
+        "/cldr-intl-api"
+      ],
+      "slots": {
+        "guideOrder": 94,
+        "overlayOrder": 116,
+        "triggerOrder": 7
+      },
+      "bundleBytes": {
+        "server": 5340,
+        "client": 10785,
+        "total": 16125
+      },
+      "description": "Offline CLDR & Intl localization workbench: multi-locale currency/compact formatter, 6-category PluralRules explorer & ICU MessageFormat plural completeness auditor (/intl-fmt, /cldr-plural) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-json-diff-patch",
+      "version": "0.1.0",
+      "domain": "data-sql-schema",
+      "cordisId": "json-diff-patch",
+      "commands": [
+        "/json-diff"
+      ],
+      "httpRoutes": [
+        "/json-diff-api"
+      ],
+      "slots": {
+        "guideOrder": 46,
+        "overlayOrder": 68,
+        "triggerOrder": 55
+      },
+      "bundleBytes": {
+        "server": 3625,
+        "client": 9369,
+        "total": 12994
+      },
+      "description": "Semantic deep JSON diff and RFC 6902 JSON Patch generator (order-independent object diff, JSON Pointer escaping, /json-diff) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-json-lines-studio",
+      "version": "0.1.0",
+      "domain": "ai-llm",
+      "cordisId": "json-lines-studio",
+      "commands": [
+        "/jsonl-check",
+        "/jsonl-sample"
+      ],
+      "httpRoutes": [
+        "/jsonl-api"
+      ],
+      "slots": {
+        "guideOrder": 70,
+        "overlayOrder": 92,
+        "triggerOrder": 31
+      },
+      "bundleBytes": {
+        "server": 4500,
+        "client": 9398,
+        "total": 13898
+      },
+      "description": "Offline JSONL / NDJSON validator, LLM SFT chat-dataset auditor (role stats & token estimates), field extractor & JSONL <-> JSON Array converter (/jsonl-check, /jsonl-sample) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-json-schema-lab",
+      "version": "0.1.0",
+      "domain": "data-sql-schema",
+      "cordisId": "json-schema-lab",
+      "commands": [
+        "/json-fmt",
+        "/json-ts",
+        "/json-path"
+      ],
+      "httpRoutes": [
+        "/json-lab-api"
+      ],
+      "slots": {
+        "guideOrder": 97,
+        "overlayOrder": 119,
+        "triggerOrder": 4
+      },
+      "bundleBytes": {
+        "server": 9982,
+        "client": 14930,
+        "total": 24912
+      },
+      "description": "Offline JSON formatter/key-sorter, safe JSONPath query engine, TypeScript interface & JSON Schema generator, and JSON-to-YAML converter for DeepSeek Harness (/json-fmt, /json-ts, /json-path)."
+    },
+    {
+      "name": "dsh-latex-formula-lab",
+      "version": "0.1.0",
+      "domain": "code-science-productivity",
+      "cordisId": "latex-formula-lab",
+      "commands": [
+        "/latex-lint"
+      ],
+      "httpRoutes": [
+        "/latex-lab-api"
+      ],
+      "slots": {
+        "guideOrder": 80,
+        "overlayOrder": 102,
+        "triggerOrder": 21
+      },
+      "bundleBytes": {
+        "server": 4274,
+        "client": 9815,
+        "total": 14089
+      },
+      "description": "Offline LaTeX & Markdown-math delimiter/environment/brace/left-right balance linter & scientific macro cheat workbench (/latex-lint) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-license-header-gen",
+      "version": "0.1.0",
+      "domain": "security-auth",
+      "cordisId": "license-header-gen",
+      "commands": [
+        "/spdx"
+      ],
+      "httpRoutes": [
+        "/spdx-gen-api"
+      ],
+      "slots": {
+        "guideOrder": 68,
+        "overlayOrder": 90,
+        "triggerOrder": 33
+      },
+      "bundleBytes": {
+        "server": 7850,
+        "client": 14289,
+        "total": 22139
+      },
+      "description": "Offline SPDX Open-Source LICENSE text & multi-language source-file SPDX header generator (MIT, Apache-2.0, BSD-3-Clause, ISC, MPL-2.0, GPL-3.0, Unlicense, /spdx) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-log-tailer",
+      "version": "0.1.0",
+      "domain": "devops-cloud",
+      "cordisId": "log-tailer",
+      "commands": [
+        "/tail-log"
+      ],
+      "httpRoutes": [
+        "/log-tailer-api"
+      ],
+      "slots": {
+        "guideOrder": 29,
+        "overlayOrder": 51,
+        "triggerOrder": 72
+      },
+      "bundleBytes": {
+        "server": 4188,
+        "client": 8456,
+        "total": 12644
+      },
+      "description": "Fast O(1) tail-seek local log & JSONL viewer with ERROR/WARN/INFO filtering, live auto-refresh, secret redaction, and zero-token /tail-log command for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-makefile-task-runner",
+      "version": "0.1.0",
+      "domain": "devops-cloud",
+      "cordisId": "makefile-task-runner",
+      "commands": [
+        "/tasks"
+      ],
+      "httpRoutes": [
+        "/tasks-api"
+      ],
+      "slots": {
+        "guideOrder": 58,
+        "overlayOrder": 80,
+        "triggerOrder": 43
+      },
+      "bundleBytes": {
+        "server": 4676,
+        "client": 8721,
+        "total": 13397
+      },
+      "description": "Offline read-only project task & script catalog for package.json, Makefile, justfile & pyproject.toml with dependency trace and copyable commands (/tasks) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-markdown-preview",
+      "version": "0.1.0",
+      "domain": "web-api-net",
+      "cordisId": "markdown-preview",
+      "commands": [
+        "/md-toc",
+        "/md-stats"
+      ],
+      "httpRoutes": [
+        "/md-preview-api"
+      ],
+      "slots": {
+        "guideOrder": 30,
+        "overlayOrder": 52,
+        "triggerOrder": 71
+      },
+      "bundleBytes": {
+        "server": 6889,
+        "client": 13811,
+        "total": 20700
+      },
+      "description": "Zero-CDN XSS-safe offline Markdown previewer, automatic TOC outline extractor, reading-time estimator, and standalone HTML exporter for DeepSeek Harness (/md-toc, /md-stats)."
+    },
+    {
+      "name": "dsh-markdown-table-lab",
+      "version": "0.1.0",
+      "domain": "data-sql-schema",
+      "cordisId": "markdown-table-lab",
+      "commands": [
+        "/md-table-fmt",
+        "/md-table-latex"
+      ],
+      "httpRoutes": [
+        "/md-table-api"
+      ],
+      "slots": {
+        "guideOrder": 74,
+        "overlayOrder": 96,
+        "triggerOrder": 27
+      },
+      "bundleBytes": {
+        "server": 5070,
+        "client": 10815,
+        "total": 15885
+      },
+      "description": "Offline CJK-aligned GFM Markdown table formatter, column sorter, transposer & Markdown -> LaTeX booktabs / JSON / CSV converter (/md-table-fmt, /md-table-latex) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-math-matrix-stats",
+      "version": "0.1.0",
+      "domain": "code-science-productivity",
+      "cordisId": "math-matrix-stats",
+      "commands": [
+        "/calc",
+        "/stats"
+      ],
+      "httpRoutes": [
+        "/math-stats-api"
+      ],
+      "slots": {
+        "guideOrder": 59,
+        "overlayOrder": 81,
+        "triggerOrder": 42
+      },
+      "bundleBytes": {
+        "server": 8354,
+        "client": 14807,
+        "total": 23161
+      },
+      "description": "Offline safe recursive-descent scientific calculator (zero eval), descriptive statistics (mean/median/stdDev/IQR/P95/P99) & matrix transpose/determinant workbench (/calc, /stats) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-mcp-config-validator",
+      "version": "0.1.0",
+      "domain": "ai-llm",
+      "cordisId": "mcp-config-validator",
+      "commands": [
+        "/mcp-lint"
+      ],
+      "httpRoutes": [
+        "/mcp-lint-api"
+      ],
+      "slots": {
+        "guideOrder": 85,
+        "overlayOrder": 107,
+        "triggerOrder": 16
+      },
+      "bundleBytes": {
+        "server": 4402,
+        "client": 10290,
+        "total": 14692
+      },
+      "description": "Offline Model Context Protocol (mcpServers) JSON config validator, hardcoded-secret guard, Windows cmd /c npx checker & sanitized template exporter (/mcp-lint) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-mermaid-studio",
+      "version": "0.1.0",
+      "domain": "code-science-productivity",
+      "cordisId": "mermaid-studio",
+      "commands": [
+        "/mermaid-check"
+      ],
+      "httpRoutes": [
+        "/mermaid-studio-api"
+      ],
+      "slots": {
+        "guideOrder": 24,
+        "overlayOrder": 46,
+        "triggerOrder": 77
+      },
+      "bundleBytes": {
+        "server": 9845,
+        "client": 14811,
+        "total": 24656
+      },
+      "description": "Offline Mermaid syntax linter, zero-CDN pure-SVG flowchart & sequence previewer, 8 engineering diagram templates, and /mermaid-check command for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-mock-data-gen",
+      "version": "0.1.0",
+      "domain": "data-sql-schema",
+      "cordisId": "mock-data-gen",
+      "commands": [
+        "/mock-json",
+        "/mock-csv",
+        "/mock-sql"
+      ],
+      "httpRoutes": [
+        "/mock-data-api"
+      ],
+      "slots": {
+        "guideOrder": 48,
+        "overlayOrder": 70,
+        "triggerOrder": 53
+      },
+      "bundleBytes": {
+        "server": 6529,
+        "client": 12331,
+        "total": 18860
+      },
+      "description": "Deterministic seeded offline mock dataset generator with JSON, RFC 4180 CSV & SQL INSERT exports (/mock-json, /mock-csv, /mock-sql) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-network-port-atlas",
+      "version": "0.1.0",
+      "domain": "devops-cloud",
+      "cordisId": "network-port-atlas",
+      "commands": [
+        "/port-info",
+        "/fw-rule"
+      ],
+      "httpRoutes": [
+        "/port-atlas-api"
+      ],
+      "slots": {
+        "guideOrder": 86,
+        "overlayOrder": 108,
+        "triggerOrder": 15
+      },
+      "bundleBytes": {
+        "server": 6700,
+        "client": 11478,
+        "total": 18178
+      },
+      "description": "Offline developer, database, observability & local AI port atlas (Ollama, vLLM, Qdrant, Postgres, Redis, Vite, Prometheus) + cross-OS firewall rule builder (/port-info, /fw-rule) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-nginx-caddy-gen",
+      "version": "0.1.0",
+      "domain": "devops-cloud",
+      "cordisId": "nginx-caddy-gen",
+      "commands": [
+        "/nginx-proxy",
+        "/caddy-proxy"
+      ],
+      "httpRoutes": [
+        "/proxy-gen-api"
+      ],
+      "slots": {
+        "guideOrder": 67,
+        "overlayOrder": 89,
+        "triggerOrder": 34
+      },
+      "bundleBytes": {
+        "server": 4724,
+        "client": 10970,
+        "total": 15694
+      },
+      "description": "Offline production Nginx & Caddy reverse-proxy config generator with WebSocket, AI/LLM SSE unbuffered streaming & TLS security presets (/nginx-proxy, /caddy-proxy) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-oauth-pkce-oidclab",
+      "version": "0.1.0",
+      "domain": "security-auth",
+      "cordisId": "oauth-pkce-oidclab",
+      "commands": [
+        "/pkce",
+        "/oauth-url"
+      ],
+      "httpRoutes": [
+        "/oauth-lab-api"
+      ],
+      "slots": {
+        "guideOrder": 83,
+        "overlayOrder": 105,
+        "triggerOrder": 18
+      },
+      "bundleBytes": {
+        "server": 3776,
+        "client": 9470,
+        "total": 13246
+      },
+      "description": "Offline OAuth 2.1 RFC 7636 PKCE S256 verifier/challenge generator, authorization URL builder & OIDC claims auditor (/pkce, /oauth-url) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-openapi-explorer",
+      "version": "0.1.0",
+      "domain": "web-api-net",
+      "cordisId": "openapi-explorer",
+      "commands": [
+        "/openapi-list"
+      ],
+      "httpRoutes": [
+        "/openapi-api"
+      ],
+      "slots": {
+        "guideOrder": 43,
+        "overlayOrder": 65,
+        "triggerOrder": 58
+      },
+      "bundleBytes": {
+        "server": 4021,
+        "client": 12450,
+        "total": 16471
+      },
+      "description": "Offline OpenAPI 3.x & Swagger 2.0 JSON spec explorer with endpoint search, parameter inspector, and one-click cURL / fetch snippet generator for DeepSeek Harness (/openapi-list)."
+    },
+    {
+      "name": "dsh-parquet-arrow-sizer",
+      "version": "0.1.0",
+      "domain": "data-sql-schema",
+      "cordisId": "parquet-arrow-sizer",
+      "commands": [
+        "/storage-est",
+        "/warehouse-cost"
+      ],
+      "httpRoutes": [
+        "/storage-est-api"
+      ],
+      "slots": {
+        "guideOrder": 92,
+        "overlayOrder": 114,
+        "triggerOrder": 9
+      },
+      "bundleBytes": {
+        "server": 9023,
+        "client": 13777,
+        "total": 22800
+      },
+      "description": "Offline Data Engineering storage & warehouse scan-cost estimator: Apache Arrow RAM, Parquet (Zstd/Snappy), CSV/JSONL footprint & BigQuery/Athena column-pruned cost calculator (/storage-est, /warehouse-cost) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-plugin-scaffold-gen",
+      "version": "0.1.0",
+      "domain": "code-science-productivity",
+      "cordisId": "plugin-scaffold-gen",
+      "commands": [
+        "/dsh-init",
+        "/dsh-manifest-lint"
+      ],
+      "httpRoutes": [
+        "/dsh-scaffold-api"
+      ],
+      "slots": {
+        "guideOrder": 95,
+        "overlayOrder": 117,
+        "triggerOrder": 6
+      },
+      "bundleBytes": {
+        "server": 7966,
+        "client": 12613,
+        "total": 20579
+      },
+      "description": "Offline DeepSeek Harness (0.2.2-rc.5+) plugin scaffold generator & manifest auditor: generates Cordis patch, Node ESM + CJS __ModuleLoader__ React bundles, slash commands & package.json validator (/dsh-init, /dsh-manifest-lint)."
+    },
+    {
+      "name": "dsh-prompt-eval-rubric",
+      "version": "0.1.0",
+      "domain": "ai-llm",
+      "cordisId": "prompt-eval-rubric",
+      "commands": [
+        "/eval-output"
+      ],
+      "httpRoutes": [
+        "/eval-rubric-api"
+      ],
+      "slots": {
+        "guideOrder": 69,
+        "overlayOrder": 91,
+        "triggerOrder": 32
+      },
+      "bundleBytes": {
+        "server": 5207,
+        "client": 11696,
+        "total": 16903
+      },
+      "description": "Offline deterministic LLM prompt & output evaluation workbench with weighted rubric assertions (contains, forbidden, regex, valid_json, json_keys, length, code blocks) & Markdown scorecard (/eval-output) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-prompt-token-compactor",
+      "version": "0.1.0",
+      "domain": "ai-llm",
+      "cordisId": "prompt-token-compactor",
+      "commands": [
+        "/compact-json"
+      ],
+      "httpRoutes": [
+        "/token-compact-api"
+      ],
+      "slots": {
+        "guideOrder": 79,
+        "overlayOrder": 101,
+        "triggerOrder": 22
+      },
+      "bundleBytes": {
+        "server": 3447,
+        "client": 9524,
+        "total": 12971
+      },
+      "description": "Offline LLM prompt token compactor that converts repetitive JSON object arrays into schema-once TOON/TSV notation & strips null/empty fields with exact token savings (/compact-json) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-protobuf-schema-lab",
+      "version": "0.1.0",
+      "domain": "data-sql-schema",
+      "cordisId": "protobuf-schema-lab",
+      "commands": [
+        "/proto-inspect"
+      ],
+      "httpRoutes": [
+        "/proto-lab-api"
+      ],
+      "slots": {
+        "guideOrder": 61,
+        "overlayOrder": 83,
+        "triggerOrder": 40
+      },
+      "bundleBytes": {
+        "server": 6091,
+        "client": 11731,
+        "total": 17822
+      },
+      "description": "Offline Protocol Buffers (.proto) parser, field-tag conflict & reserved-range linter, gRPC service explorer & TypeScript interface generator (/proto-inspect) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-python-dep-auditor",
+      "version": "0.1.0",
+      "domain": "devops-cloud",
+      "cordisId": "python-dep-auditor",
+      "commands": [
+        "/py-deps"
+      ],
+      "httpRoutes": [
+        "/py-deps-api"
+      ],
+      "slots": {
+        "guideOrder": 76,
+        "overlayOrder": 98,
+        "triggerOrder": 25
+      },
+      "bundleBytes": {
+        "server": 5415,
+        "client": 11113,
+        "total": 16528
+      },
+      "description": "Offline Python requirements.txt & pyproject.toml PEP 508 dependency pinning, PEP 503 duplicate, extra-index-url supply-chain auditor & uv migration generator (/py-deps) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-rag-chunking-lab",
+      "version": "0.1.0",
+      "domain": "ai-llm",
+      "cordisId": "rag-chunking-lab",
+      "commands": [
+        "/rag-chunks"
+      ],
+      "httpRoutes": [
+        "/rag-chunk-api"
+      ],
+      "slots": {
+        "guideOrder": 84,
+        "overlayOrder": 106,
+        "triggerOrder": 17
+      },
+      "bundleBytes": {
+        "server": 3859,
+        "client": 10515,
+        "total": 14374
+      },
+      "description": "Offline RAG document chunking & overlap simulator (fixed-window, sentence-boundary & Markdown-heading splitters, token stats & JSONL export, /rag-chunks) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-redis-resp-studio",
+      "version": "0.1.0",
+      "domain": "data-sql-schema",
+      "cordisId": "redis-resp-studio",
+      "commands": [
+        "/redis-resp",
+        "/redis-mem"
+      ],
+      "httpRoutes": [
+        "/redis-lab-api"
+      ],
+      "slots": {
+        "guideOrder": 81,
+        "overlayOrder": 103,
+        "triggerOrder": 20
+      },
+      "bundleBytes": {
+        "server": 4154,
+        "client": 9673,
+        "total": 13827
+      },
+      "description": "Offline Redis RESP2/RESP3 wire-protocol encoder/decoder, production command safety linter & keyspace RAM overhead estimator (/redis-resp, /redis-mem) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-regex-cron-lab",
+      "version": "0.1.0",
+      "domain": "data-sql-schema",
+      "cordisId": "regex-cron-lab",
+      "commands": [
+        "/cron",
+        "/regex",
+        "/jwt"
+      ],
+      "httpRoutes": [
+        "/dev-lab-api"
+      ],
+      "slots": {
+        "guideOrder": 23,
+        "overlayOrder": 45,
+        "triggerOrder": 78
+      },
+      "bundleBytes": {
+        "server": 9113,
+        "client": 17559,
+        "total": 26672
+      },
+      "description": "100% offline developer Swiss-Army lab for DeepSeek Harness: Regex debugger with capture groups, 5-field Cron next-10-runs evaluator, offline JWT decoder, Epoch/Base64/JSON tools, and /cron, /regex, /jwt commands."
+    },
+    {
+      "name": "dsh-semver-range-lab",
+      "version": "0.1.0",
+      "domain": "devops-cloud",
+      "cordisId": "semver-range-lab",
+      "commands": [
+        "/semver-check",
+        "/semver-sort"
+      ],
+      "httpRoutes": [
+        "/semver-lab-api"
+      ],
+      "slots": {
+        "guideOrder": 51,
+        "overlayOrder": 73,
+        "triggerOrder": 50
+      },
+      "bundleBytes": {
+        "server": 8271,
+        "client": 13459,
+        "total": 21730
+      },
+      "description": "Offline SemVer 2.0.0 parser, comparator, ^/~/hyphen/OR range evaluator, version sorter & bump calculator (/semver-check, /semver-sort) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-session-exporter",
+      "version": "0.1.0",
+      "domain": "ai-llm",
+      "cordisId": "session-exporter",
+      "commands": [
+        "/export-dir"
+      ],
+      "httpRoutes": [
+        "/session-exporter-api"
+      ],
+      "slots": {
+        "guideOrder": 25,
+        "overlayOrder": 47,
+        "triggerOrder": 76
+      },
+      "bundleBytes": {
+        "server": 6549,
+        "client": 14104,
+        "total": 20653
+      },
+      "description": "Export DeepSeek Harness conversations to publication-ready Markdown (with YAML frontmatter), standalone HTML, or structured JSON with automatic secret redaction."
+    },
+    {
+      "name": "dsh-snippet-runner",
+      "version": "0.1.0",
+      "domain": "code-science-productivity",
+      "cordisId": "snippet-runner",
+      "commands": [
+        "/eval-js",
+        "/snippets"
+      ],
+      "httpRoutes": [
+        "/snippet-runner-api"
+      ],
+      "slots": {
+        "guideOrder": 27,
+        "overlayOrder": 49,
+        "triggerOrder": 74
+      },
+      "bundleBytes": {
+        "server": 6929,
+        "client": 8963,
+        "total": 15892
+      },
+      "description": "Isolated Node VM JavaScript scratchpad & reusable snippet runner with strict timeout, console capture, and zero-token /eval-js command for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-sql-ddl-erd",
+      "version": "0.1.0",
+      "domain": "data-sql-schema",
+      "cordisId": "sql-ddl-erd",
+      "commands": [
+        "/ddl-erd"
+      ],
+      "httpRoutes": [
+        "/ddl-erd-api"
+      ],
+      "slots": {
+        "guideOrder": 73,
+        "overlayOrder": 95,
+        "triggerOrder": 28
+      },
+      "bundleBytes": {
+        "server": 6042,
+        "client": 11396,
+        "total": 17438
+      },
+      "description": "Offline SQL CREATE TABLE DDL parser that generates Mermaid erDiagram code & TypeScript DTO interfaces with PK/FK relation detection (/ddl-erd) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-sql-formatter-lab",
+      "version": "0.1.0",
+      "domain": "data-sql-schema",
+      "cordisId": "sql-formatter-lab",
+      "commands": [
+        "/sql-fmt",
+        "/sql-lint"
+      ],
+      "httpRoutes": [
+        "/sql-fmt-api"
+      ],
+      "slots": {
+        "guideOrder": 40,
+        "overlayOrder": 62,
+        "triggerOrder": 61
+      },
+      "bundleBytes": {
+        "server": 5330,
+        "client": 11090,
+        "total": 16420
+      },
+      "description": "Offline SQL pretty-formatter, minifier, and destructive-query safety linter (flags missing WHERE on UPDATE/DELETE, DROP/TRUNCATE, SELECT *) for DeepSeek Harness (/sql-fmt, /sql-lint)."
+    },
+    {
+      "name": "dsh-sqlite-studio",
+      "version": "0.1.0",
+      "domain": "data-sql-schema",
+      "cordisId": "sqlite-studio",
+      "commands": [
+        "/sqlite-schema",
+        "/sql"
+      ],
+      "httpRoutes": [
+        "/sqlite-studio-api"
+      ],
+      "slots": {
+        "guideOrder": 22,
+        "overlayOrder": 44,
+        "triggerOrder": 79
+      },
+      "bundleBytes": {
+        "server": 6536,
+        "client": 9567,
+        "total": 16103
+      },
+      "description": "Zero-dependency local SQLite explorer, schema inspector, and read-only SQL query studio for DeepSeek Harness powered by Node 22 native node:sqlite (/sql & /sqlite-schema)."
+    },
+    {
+      "name": "dsh-ssh-config-studio",
+      "version": "0.1.0",
+      "domain": "security-auth",
+      "cordisId": "ssh-config-studio",
+      "commands": [
+        "/ssh-audit",
+        "/ssh-tunnel"
+      ],
+      "httpRoutes": [
+        "/ssh-studio-api"
+      ],
+      "slots": {
+        "guideOrder": 71,
+        "overlayOrder": 93,
+        "triggerOrder": 30
+      },
+      "bundleBytes": {
+        "server": 4860,
+        "client": 10860,
+        "total": 15720
+      },
+      "description": "Offline OpenSSH config parser, MITM/ForwardAgent security auditor & SSH port-forwarding tunnel command builder (/ssh-audit, /ssh-tunnel) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-ssl-pem-inspector",
+      "version": "0.1.0",
+      "domain": "security-auth",
+      "cordisId": "ssl-pem-inspector",
+      "commands": [
+        "/cert-info"
+      ],
+      "httpRoutes": [
+        "/ssl-pem-api"
+      ],
+      "slots": {
+        "guideOrder": 62,
+        "overlayOrder": 84,
+        "triggerOrder": 39
+      },
+      "bundleBytes": {
+        "server": 4578,
+        "client": 9679,
+        "total": 14257
+      },
+      "description": "Offline PEM & X.509 TLS certificate inspector (subject, issuer, expiry countdown, SANs, SHA-256 fingerprint, public key details & private-key leak guard, /cert-info) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-svg-icon-inspector",
+      "version": "0.1.0",
+      "domain": "web-api-net",
+      "cordisId": "svg-icon-inspector",
+      "commands": [
+        "/svg-clean",
+        "/svg-jsx"
+      ],
+      "httpRoutes": [
+        "/svg-lab-api"
+      ],
+      "slots": {
+        "guideOrder": 37,
+        "overlayOrder": 59,
+        "triggerOrder": 64
+      },
+      "bundleBytes": {
+        "server": 4515,
+        "client": 10905,
+        "total": 15420
+      },
+      "description": "Offline SVG XSS sanitizer, size optimizer, Base64 Data-URI encoder, and React JSX component converter for DeepSeek Harness (/svg-jsx, /svg-clean)."
+    },
+    {
+      "name": "dsh-text-diff-lab",
+      "version": "0.1.0",
+      "domain": "code-science-productivity",
+      "cordisId": "text-diff-lab",
+      "commands": [
+        "/text-diff"
+      ],
+      "httpRoutes": [
+        "/text-diff-api"
+      ],
+      "slots": {
+        "guideOrder": 34,
+        "overlayOrder": 56,
+        "triggerOrder": 67
+      },
+      "bundleBytes": {
+        "server": 4436,
+        "client": 10346,
+        "total": 14782
+      },
+      "description": "Zero-Git offline LCS text & file diff comparator with similarity score, whitespace-ignore toggle, unified patch export, and /text-diff command for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-time-zone-planner",
+      "version": "0.1.0",
+      "domain": "code-science-productivity",
+      "cordisId": "time-zone-planner",
+      "commands": [
+        "/tz",
+        "/tz-overlap"
+      ],
+      "httpRoutes": [
+        "/tz-planner-api"
+      ],
+      "slots": {
+        "guideOrder": 55,
+        "overlayOrder": 77,
+        "triggerOrder": 46
+      },
+      "bundleBytes": {
+        "server": 5050,
+        "client": 11861,
+        "total": 16911
+      },
+      "description": "Offline IANA multi-timezone world clock, Unix epoch/ISO-8601/RFC-2822 converter & 24h cross-region meeting overlap planner (/tz, /tz-overlap) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-toml-config-lab",
+      "version": "0.1.0",
+      "domain": "devops-cloud",
+      "cordisId": "toml-config-lab",
+      "commands": [
+        "/toml-json"
+      ],
+      "httpRoutes": [
+        "/toml-lab-api"
+      ],
+      "slots": {
+        "guideOrder": 39,
+        "overlayOrder": 61,
+        "triggerOrder": 62
+      },
+      "bundleBytes": {
+        "server": 5766,
+        "client": 11688,
+        "total": 17454
+      },
+      "description": "Offline zero-dependency TOML / INI to JSON bidirectional converter and config linter (pyproject.toml, Cargo.toml, wrangler.toml) for DeepSeek Harness (/toml-json)."
+    },
+    {
+      "name": "dsh-tsconfig-eslint-auditor",
+      "version": "0.1.0",
+      "domain": "code-science-productivity",
+      "cordisId": "tsconfig-eslint-auditor",
+      "commands": [
+        "/ts-audit"
+      ],
+      "httpRoutes": [
+        "/ts-audit-api"
+      ],
+      "slots": {
+        "guideOrder": 75,
+        "overlayOrder": 97,
+        "triggerOrder": 26
+      },
+      "bundleBytes": {
+        "server": 4991,
+        "client": 10955,
+        "total": 15946
+      },
+      "description": "Offline JSONC-tolerant tsconfig.json strictness, ESM moduleResolution & modern TypeScript compilerOptions auditor (0-100 score, /ts-audit) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-unicode-i18n-lab",
+      "version": "0.1.0",
+      "domain": "security-auth",
+      "cordisId": "unicode-i18n-lab",
+      "commands": [
+        "/unicode-inspect",
+        "/i18n-diff"
+      ],
+      "httpRoutes": [
+        "/unicode-i18n-api"
+      ],
+      "slots": {
+        "guideOrder": 47,
+        "overlayOrder": 69,
+        "triggerOrder": 54
+      },
+      "bundleBytes": {
+        "server": 7932,
+        "client": 15230,
+        "total": 23162
+      },
+      "description": "Offline Unicode codepoint/Trojan-Source/invisible-char inspector and i18n JSON locale key & placeholder diff workbench (/unicode-inspect, /i18n-diff) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-unit-num-converter",
+      "version": "0.1.0",
+      "domain": "ai-llm",
+      "cordisId": "unit-num-converter",
+      "commands": [
+        "/radix",
+        "/vram"
+      ],
+      "httpRoutes": [
+        "/unit-calc-api"
+      ],
+      "slots": {
+        "guideOrder": 38,
+        "overlayOrder": 60,
+        "triggerOrder": 63
+      },
+      "bundleBytes": {
+        "server": 4924,
+        "client": 13642,
+        "total": 18566
+      },
+      "description": "Offline developer number base (BigInt DEC/HEX/BIN/OCT), storage unit (SI & IEC), and LLM VRAM + KV-cache memory estimator for DeepSeek Harness (/radix, /vram)."
+    },
+    {
+      "name": "dsh-url-query-studio",
+      "version": "0.1.0",
+      "domain": "web-api-net",
+      "cordisId": "url-query-studio",
+      "commands": [
+        "/url-parse",
+        "/url-clean"
+      ],
+      "httpRoutes": [
+        "/url-studio-api"
+      ],
+      "slots": {
+        "guideOrder": 57,
+        "overlayOrder": 79,
+        "triggerOrder": 44
+      },
+      "bundleBytes": {
+        "server": 3849,
+        "client": 10296,
+        "total": 14145
+      },
+      "description": "Offline RFC 3986 URL breakdown inspector, query param editor/sorter, tracker/UTM stripper & punycode/credential guard (/url-parse, /url-clean) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-webhook-inspector",
+      "version": "0.1.0",
+      "domain": "web-api-net",
+      "cordisId": "webhook-inspector",
+      "commands": [
+        "/webhook-url",
+        "/webhook-recent"
+      ],
+      "httpRoutes": [
+        "/webhook-inbox",
+        "/webhook-inspector-api"
+      ],
+      "slots": {
+        "guideOrder": 26,
+        "overlayOrder": 48,
+        "triggerOrder": 75
+      },
+      "bundleBytes": {
+        "server": 5604,
+        "client": 12067,
+        "total": 17671
+      },
+      "description": "Local ephemeral HTTP webhook receiver, payload/header inspector, HMAC-SHA256 signature verifier, and cURL replay generator built into DeepSeek Harness (/webhook-url, /webhook-recent)."
+    },
+    {
+      "name": "dsh-xml-html-tree",
+      "version": "0.1.0",
+      "domain": "data-sql-schema",
+      "cordisId": "xml-html-tree",
+      "commands": [
+        "/xml-fmt",
+        "/xml-stats"
+      ],
+      "httpRoutes": [
+        "/xml-tree-api"
+      ],
+      "slots": {
+        "guideOrder": 50,
+        "overlayOrder": 72,
+        "triggerOrder": 51
+      },
+      "bundleBytes": {
+        "server": 6657,
+        "client": 11395,
+        "total": 18052
+      },
+      "description": "Offline XML/HTML well-formedness linter, pretty-printer, tag/depth analyzer & XML-to-JSON tree converter (/xml-fmt, /xml-stats) for DeepSeek Harness."
+    },
+    {
+      "name": "dsh-yaml-k8s-linter",
+      "version": "0.1.0",
+      "domain": "devops-cloud",
+      "cordisId": "yaml-k8s-linter",
+      "commands": [
+        "/k8s-audit"
+      ],
+      "httpRoutes": [
+        "/k8s-lint-api"
+      ],
+      "slots": {
+        "guideOrder": 56,
+        "overlayOrder": 78,
+        "triggerOrder": 45
+      },
+      "bundleBytes": {
+        "server": 6867,
+        "client": 12413,
+        "total": 19280
+      },
+      "description": "Offline YAML syntax/tab/duplicate-key linter & Kubernetes manifest security/reliability auditor (0-100 hardening score, /k8s-audit) for DeepSeek Harness."
+    }
+  ]
+}

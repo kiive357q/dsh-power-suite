@@ -159,7 +159,7 @@ export function apply(ctx) {
       kind: TAB_KIND,
       priority: 'extension',
       title: () => 'JSON Lab',
-      guide: [{ id: 'json-schema-lab', order: 25, title: () => 'JSON & Schema Lab', description: () => 'JSONPath, TypeScript interface & JSON Schema generator + YAML converter', icon: BracesIcon }],
+      guide: [{ id: 'json-schema-lab', order: 97, title: () => 'JSON & Schema Lab', description: () => 'JSONPath, TypeScript interface & JSON Schema generator + YAML converter', icon: BracesIcon }],
     });
   }, 'json-schema-lab: right tab');
 
@@ -169,12 +169,12 @@ export function apply(ctx) {
   )), 'json-schema-lab: tab body');
 
   ctx.effect(() => ctx.slots.inject('shell.overlay', () => ctx.slots.register(
-    { name: 'shell.overlay', id: 'json-schema-lab-modal', order: 47, inject: () => ({ store }) },
+    { name: 'shell.overlay', id: 'json-schema-lab-modal', order: 119, inject: () => ({ store }) },
     ModalHost,
   )), 'json-schema-lab: modal');
 
   ctx.effect(() => ctx.slots.inject('conversation.input.right', () => ctx.slots.register(
-    { name: 'conversation.input.right', id: 'json-schema-lab-trigger', order: 76, inject: () => ({ onOpen: store.toggle }) },
+    { name: 'conversation.input.right', id: 'json-schema-lab-trigger', order: 4, inject: () => ({ onOpen: store.toggle }) },
     ToolbarBtn,
   )), 'json-schema-lab: trigger');
 }

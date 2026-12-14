@@ -2,5 +2,8 @@
   "package": "dsh-curl-code-converter",
   "version": "0.1.0",
   "dsh": ">=0.2.2-rc.5 <0.3.0",
-  "built": "2026-12-14T13:09:58.391Z"
+  "serverBytes": 6298,
+  "clientBytes": 11669,
+  "minified": true,
+  "built": "2026-12-14T14:39:59.318Z"
 }

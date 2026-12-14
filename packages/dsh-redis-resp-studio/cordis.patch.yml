@@ -1,0 +1,3 @@
+- insert:
+    - id: redis-resp-studio
+      name: 'dsh-redis-resp-studio'

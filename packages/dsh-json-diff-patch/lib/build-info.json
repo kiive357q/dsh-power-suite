@@ -2,5 +2,8 @@
   "package": "dsh-json-diff-patch",
   "version": "0.1.0",
   "dsh": ">=0.2.2-rc.5 <0.3.0",
-  "built": "2026-12-14T13:10:14.667Z"
+  "serverBytes": 3625,
+  "clientBytes": 9369,
+  "minified": true,
+  "built": "2026-12-14T14:39:59.529Z"
 }

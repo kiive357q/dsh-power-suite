@@ -1,0 +1,3 @@
+- insert:
+    - id: parquet-arrow-sizer
+      name: 'dsh-parquet-arrow-sizer'
