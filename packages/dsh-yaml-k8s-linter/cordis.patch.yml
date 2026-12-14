@@ -1,0 +1,3 @@
+- insert:
+    - id: yaml-k8s-linter
+      name: 'dsh-yaml-k8s-linter'

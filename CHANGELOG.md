@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.8.0 (2026-12-14)
+- Expanded `dsh-power-suite` from 36 to **40** prebuilt, tested DeepSeek Harness `0.2.2-rc.5+` plugins:
+  - **`dsh-yaml-k8s-linter@0.1.0`**: Offline YAML syntax/tab/duplicate-key linter & Kubernetes manifest hardening auditor (`/k8s-audit`).
+  - **`dsh-url-query-studio@0.1.0`**: Offline RFC 3986 URL breakdown inspector, UTM/tracker stripper & IDN/credential guard (`/url-parse`, `/url-clean`).
+  - **`dsh-makefile-task-runner@0.1.0`**: Read-only workspace task & script catalog for `package.json`, `Makefile`, `justfile` & `pyproject.toml` (`/tasks`).
+  - **`dsh-math-matrix-stats@0.1.0`**: Zero-`eval` scientific expression evaluator, descriptive stats (IQR/P95/P99) & matrix transpose/det analyzer (`/calc`, `/stats`).
+
 ## v0.7.0 (2026-12-14)
 - Expanded `dsh-power-suite` from 32 to **36** prebuilt, tested DeepSeek Harness `0.2.2-rc.5+` plugins:
   - **`dsh-gitignore-studio@0.1.0`**: Multi-stack `.gitignore` composer & negation/globstar rule matcher (`/gi-compose`, `/gi-test`).

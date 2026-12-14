@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-**A curated 36-in-1 monorepo of zero-bloat, offline-first developer, DevOps, AI & research plugins for DeepSeek Harness (`0.2.2-rc.5+`).**
+**A curated 40-in-1 monorepo of zero-bloat, offline-first developer, DevOps, AI & research plugins for DeepSeek Harness (`0.2.2-rc.5+`).**
 
 Every plugin under `packages/` ships with:
 - Native DSH `0.2.2-rc.5+` right-sidebar workbench + 28px conversation toolbar modal trigger
@@ -10,7 +10,7 @@ Every plugin under `packages/` ships with:
 - Prebuilt standalone `.tgz` tarball attached to [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases)
 - Automated Node `node:test` verification suite & zero external runtime dependencies
 
-## Included Plugins (36 Total)
+## Included Plugins (40 Total)
 
 | Plugin | Version | Highlights | Slash Commands |
 | --- | --- | --- | --- |
@@ -50,6 +50,10 @@ Every plugin under `packages/` ships with:
 | [`dsh-http-status-headers`](packages/dsh-http-status-headers) | `0.1.0` | Offline RFC HTTP status lookup, response security header auditor (0–100 grade) & CORS header builder | `/http-code`, `/cors-gen` |
 | [`dsh-ascii-diagram-box`](packages/dsh-ascii-diagram-box) | `0.1.0` | CJK-aware Unicode/ASCII box banner, horizontal/vertical flow pipeline, directory path tree & box-table renderer | `/ascii-box`, `/ascii-flow` |
 | [`dsh-time-zone-planner`](packages/dsh-time-zone-planner) | `0.1.0` | Offline IANA multi-timezone world clock, Unix epoch/ISO-8601 converter & 24h meeting overlap finder | `/tz`, `/tz-overlap` |
+| [`dsh-yaml-k8s-linter`](packages/dsh-yaml-k8s-linter) | `0.1.0` | Offline YAML syntax/tab/duplicate-key linter & Kubernetes manifest hardening auditor (0–100 score) | `/k8s-audit` |
+| [`dsh-url-query-studio`](packages/dsh-url-query-studio) | `0.1.0` | Offline RFC 3986 URL breakdown inspector, UTM/tracker stripper & IDN punycode/credential guard | `/url-parse`, `/url-clean` |
+| [`dsh-makefile-task-runner`](packages/dsh-makefile-task-runner) | `0.1.0` | Read-only workspace task & script catalog for `package.json`, `Makefile`, `justfile` & `pyproject.toml` | `/tasks` |
+| [`dsh-math-matrix-stats`](packages/dsh-math-matrix-stats) | `0.1.0` | Zero-`eval` scientific expression evaluator, descriptive stats (IQR/P95/P99) & matrix transpose/det analyzer | `/calc`, `/stats` |
 
 ## Quick Install
 
@@ -61,7 +65,7 @@ dsh plugin --profile desktop add ./dsh-json-schema-lab-0.1.0.tgz
 dsh plugin --profile desktop add ./dsh-log-tailer-0.1.0.tgz
 ```
 
-## Build, Test & Pack All 36 Plugins
+## Build, Test & Pack All 40 Plugins
 
 ```bash
 npm run build:all
