@@ -1,0 +1,20 @@
+.jdp-panel { padding:12px; color:#e6edf8; font:12px/1.5 system-ui,-apple-system,sans-serif; }
+.jdp-head { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:8px; }
+.jdp-row { display:flex; align-items:center; gap:6px; }
+.jdp-grid2 { display:grid; grid-template-columns:1fr 1fr; gap:6px; margin-bottom:8px; }
+.jdp-panel textarea { width:100%; background:#0e1524; color:#e6edf8; border:1px solid #ffffff28; border-radius:6px; padding:6px 8px; font:11px/1.45 ui-monospace,Consolas,monospace; box-sizing:border-box; resize:vertical; }
+.jdp-panel button { padding:4px 8px; border-radius:6px; border:1px solid #ffffff24; background:#192338; color:#e6edf8; cursor:pointer; font-size:11px; }
+.jdp-primary { background:#2563eb33!important; border-color:#60a5fa88!important; color:#bfdbfe!important; }
+.jdp-list { display:flex; flex-direction:column; gap:4px; margin-bottom:8px; max-height:130px; overflow-y:auto; }
+.jdp-op { padding:4px 7px; border-radius:6px; font-size:11px; display:flex; gap:6px; flex-wrap:wrap; background:#121928; border:1px solid #ffffff16; }
+.jdp-op.op-add { border-color:#34d39955; color:#86efac; }
+.jdp-op.op-remove { border-color:#f8717166; color:#fecaca; }
+.jdp-op.op-replace { border-color:#fbbf2466; color:#fde68a; }
+.jdp-ok { padding:8px; border-radius:6px; background:#122b22; color:#86efac; }
+.jdp-err { padding:8px; border-radius:6px; background:#35161e; color:#fecaca; }
+.jdp-pre { background:#0a0f1a; border:1px solid #ffffff1c; border-radius:8px; padding:8px; margin:0; max-height:160px; overflow:auto; font:11px/1.45 ui-monospace,Consolas,monospace; }
+.jdp-notice { margin-top:8px; padding:6px 8px; border-radius:6px; background:#1c2940; color:#93c5fd; font-size:11px; }
+.jdp-mask { position:fixed; inset:0; z-index:9998; background:#00000070; display:grid; place-items:center; padding:16px; }
+.jdp-modal { width:min(720px,100%); background:#0f1624; border:1px solid #2b3a59; border-radius:12px; box-shadow:0 16px 48px #000a; }
+.jdp-tbtn { width:28px; height:28px; display:inline-grid; place-items:center; border:0; border-radius:6px; background:transparent; color:inherit; cursor:pointer; }
+.jdp-tbtn:hover { background:#ffffff14; }

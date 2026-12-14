@@ -1,10 +1,10 @@
-# dsh-power-suite · DeepSeek Harness 24 合 1 离线开发、运维与科研插件套件
+# dsh-power-suite · DeepSeek Harness 28 合 1 离线开发、运维与科研插件套件
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-面向 **DeepSeek Harness (`0.2.2-rc.5+`)** 的 24 合 1 零依赖、离线优先开发/运维/科研插件合集仓库。`packages/` 下每款插件均可独立安装，自带右侧栏工作台、28px 输入栏弹窗、零 Token 原生斜杠命令与自动化测试，并在 [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases) 附带独立预构建 `.tgz` 安装包。
+面向 **DeepSeek Harness (`0.2.2-rc.5+`)** 的 28 合 1 零依赖、离线优先开发/运维/科研插件合集仓库。`packages/` 下每款插件均可独立安装，自带右侧栏工作台、28px 输入栏弹窗、零 Token 原生斜杠命令与自动化测试，并在 [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases) 附带独立预构建 `.tgz` 安装包。
 
-## 内置插件一览（24 款）
+## 内置插件一览（28 款）
 
 | 插件包 | 版本 | 核心能力 | 斜杠命令 |
 | --- | --- | --- | --- |
@@ -32,6 +32,10 @@
 | [`dsh-dockerfile-auditor`](packages/dsh-dockerfile-auditor) | `0.1.0` | 离线 Dockerfile 安全与镜像体积静态审查（12 条规则、0–100 评分、非 root 与密钥泄漏检测） | `/docker-audit` |
 | [`dsh-chmod-cidr-lab`](packages/dsh-chmod-cidr-lab) | `0.1.0` | 离线 IPv4 CIDR 子网掩码/范围/归属计算器 + Unix `chmod` 八进制/符号交互权限矩阵 | `/cidr`, `/chmod` |
 | [`dsh-openapi-explorer`](packages/dsh-openapi-explorer) | `0.1.0` | 离线 OpenAPI 3.x / Swagger 2.0 JSON 接口浏览器与一键 `cURL`/`fetch()` 代码生成器 | `/openapi-list` |
+| [`dsh-dep-license-audit`](packages/dsh-dep-license-audit) | `0.1.0` | 离线依赖与 SPDX 协议风险审计器（解析 `package.json`/`node_modules` 及 `pyproject.toml`）+ Markdown SBOM | `/license-audit` |
+| [`dsh-git-stats-heatmap`](packages/dsh-git-stats-heatmap) | `0.1.0` | 离线 Git 12 周贡献热力图 SVG、周分布节奏与核心贡献者统计面板 | `/git-stats` |
+| [`dsh-json-diff-patch`](packages/dsh-json-diff-patch) | `0.1.0` | 忽略键顺序的语义化深度 JSON Diff 与 RFC 6902 JSON Patch 生成器 | `/json-diff` |
+| [`dsh-unicode-i18n-lab`](packages/dsh-unicode-i18n-lab) | `0.1.0` | 离线 Unicode 码点 / BiDi 木马 / 零宽隐藏字符 / 同形字检测与 i18n JSON 多语言键值/占位符核对台 | `/unicode-inspect`, `/i18n-diff` |
 
 ## 开源协议
 

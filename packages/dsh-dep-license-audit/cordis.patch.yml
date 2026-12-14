@@ -1,0 +1,3 @@
+- insert:
+    - id: dep-license-audit
+      name: 'dsh-dep-license-audit'

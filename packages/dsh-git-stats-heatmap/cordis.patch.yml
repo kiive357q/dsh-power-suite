@@ -1,0 +1,3 @@
+- insert:
+    - id: git-stats-heatmap
+      name: 'dsh-git-stats-heatmap'

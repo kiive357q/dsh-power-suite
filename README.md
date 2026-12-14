@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-**A curated 24-in-1 monorepo of zero-bloat, offline-first developer, DevOps, AI & research plugins for DeepSeek Harness (`0.2.2-rc.5+`).**
+**A curated 28-in-1 monorepo of zero-bloat, offline-first developer, DevOps, AI & research plugins for DeepSeek Harness (`0.2.2-rc.5+`).**
 
 Every plugin under `packages/` ships with:
 - Native DSH `0.2.2-rc.5+` right-sidebar workbench + 28px conversation toolbar modal trigger
@@ -10,7 +10,7 @@ Every plugin under `packages/` ships with:
 - Prebuilt standalone `.tgz` tarball attached to [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases)
 - Automated Node `node:test` verification suite & zero external runtime dependencies
 
-## Included Plugins (24 Total)
+## Included Plugins (28 Total)
 
 | Plugin | Version | Highlights | Slash Commands |
 | --- | --- | --- | --- |
@@ -38,6 +38,10 @@ Every plugin under `packages/` ships with:
 | [`dsh-dockerfile-auditor`](packages/dsh-dockerfile-auditor) | `0.1.0` | Offline Dockerfile security & image-size static auditor (12 rules, 0–100 score, non-root & secret checks) | `/docker-audit` |
 | [`dsh-chmod-cidr-lab`](packages/dsh-chmod-cidr-lab) | `0.1.0` | IPv4 CIDR subnet calculator (mask, range, hosts, IP membership) & interactive Unix `chmod` matrix | `/cidr`, `/chmod` |
 | [`dsh-openapi-explorer`](packages/dsh-openapi-explorer) | `0.1.0` | Offline OpenAPI 3.x / Swagger 2.0 JSON endpoint browser & one-click `cURL`/`fetch()` snippet generator | `/openapi-list` |
+| [`dsh-dep-license-audit`](packages/dsh-dep-license-audit) | `0.1.0` | Offline dependency & SPDX license risk auditor (`package.json`/`node_modules` & `pyproject.toml`) + Markdown SBOM | `/license-audit` |
+| [`dsh-git-stats-heatmap`](packages/dsh-git-stats-heatmap) | `0.1.0` | Offline Git 12-week SVG contribution heatmap, weekday cadence & top contributors analytics | `/git-stats` |
+| [`dsh-json-diff-patch`](packages/dsh-json-diff-patch) | `0.1.0` | Order-independent semantic JSON deep diff & RFC 6902 JSON Patch generator | `/json-diff` |
+| [`dsh-unicode-i18n-lab`](packages/dsh-unicode-i18n-lab) | `0.1.0` | Unicode codepoint / BiDi Trojan-Source / invisible / homoglyph inspector & i18n JSON key/placeholder comparator | `/unicode-inspect`, `/i18n-diff` |
 
 ## Quick Install
 
@@ -49,7 +53,7 @@ dsh plugin --profile desktop add ./dsh-json-schema-lab-0.1.0.tgz
 dsh plugin --profile desktop add ./dsh-log-tailer-0.1.0.tgz
 ```
 
-## Build, Test & Pack All 24 Plugins
+## Build, Test & Pack All 28 Plugins
 
 ```bash
 npm run build:all

@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.5.0 (2026-12-14)
+- Expanded `dsh-power-suite` from 24 to **28** prebuilt, tested DeepSeek Harness `0.2.2-rc.5+` plugins:
+  - **`dsh-dep-license-audit@0.1.0`**: Offline dependency & SPDX license risk auditor (`package.json`/`node_modules` & `pyproject.toml`) + Markdown SBOM export (`/license-audit`).
+  - **`dsh-git-stats-heatmap@0.1.0`**: Offline Git 12-week SVG contribution heatmap, weekday cadence & top contributors analytics (`/git-stats`).
+  - **`dsh-json-diff-patch@0.1.0`**: Order-independent semantic deep JSON diff & RFC 6902 JSON Patch generator (`/json-diff`).
+  - **`dsh-unicode-i18n-lab@0.1.0`**: Offline Unicode codepoint / BiDi Trojan-Source / invisible-char / homoglyph inspector & i18n JSON locale comparator (`/unicode-inspect`, `/i18n-diff`).
+
 ## v0.4.0 (2026-12-14)
 - Expanded `dsh-power-suite` from 20 to **24** prebuilt, tested DeepSeek Harness `0.2.2-rc.5+` plugins:
   - **`dsh-sql-formatter-lab@0.1.0`**: Offline SQL pretty-formatter, minifier, and destructive-query linter (`/sql-fmt`, `/sql-lint`).
