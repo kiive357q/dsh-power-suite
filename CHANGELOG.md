@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.7.0 (2026-12-14)
+- Expanded `dsh-power-suite` from 32 to **36** prebuilt, tested DeepSeek Harness `0.2.2-rc.5+` plugins:
+  - **`dsh-gitignore-studio@0.1.0`**: Multi-stack `.gitignore` composer & negation/globstar rule matcher (`/gi-compose`, `/gi-test`).
+  - **`dsh-http-status-headers@0.1.0`**: Offline RFC HTTP status lookup, response security header auditor & CORS builder (`/http-code`, `/cors-gen`).
+  - **`dsh-ascii-diagram-box@0.1.0`**: CJK-aware Unicode/ASCII box banner, flow pipeline, path tree & box-table renderer (`/ascii-box`, `/ascii-flow`).
+  - **`dsh-time-zone-planner@0.1.0`**: Offline IANA multi-timezone world clock, epoch/ISO converter & 24h overlap finder (`/tz`, `/tz-overlap`).
+
 ## v0.6.0 (2026-12-14)
 - Expanded `dsh-power-suite` from 28 to **32** prebuilt, tested DeepSeek Harness `0.2.2-rc.5+` plugins:
   - **`dsh-mock-data-gen@0.1.0`**: Deterministic seeded Mulberry32 mock dataset generator with JSON, RFC 4180 CSV & SQL `INSERT` exports (`/mock-json`, `/mock-csv`, `/mock-sql`).

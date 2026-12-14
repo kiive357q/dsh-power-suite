@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-**A curated 32-in-1 monorepo of zero-bloat, offline-first developer, DevOps, AI & research plugins for DeepSeek Harness (`0.2.2-rc.5+`).**
+**A curated 36-in-1 monorepo of zero-bloat, offline-first developer, DevOps, AI & research plugins for DeepSeek Harness (`0.2.2-rc.5+`).**
 
 Every plugin under `packages/` ships with:
 - Native DSH `0.2.2-rc.5+` right-sidebar workbench + 28px conversation toolbar modal trigger
@@ -10,7 +10,7 @@ Every plugin under `packages/` ships with:
 - Prebuilt standalone `.tgz` tarball attached to [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases)
 - Automated Node `node:test` verification suite & zero external runtime dependencies
 
-## Included Plugins (32 Total)
+## Included Plugins (36 Total)
 
 | Plugin | Version | Highlights | Slash Commands |
 | --- | --- | --- | --- |
@@ -46,6 +46,10 @@ Every plugin under `packages/` ships with:
 | [`dsh-graphql-schema-lab`](packages/dsh-graphql-schema-lab) | `0.1.0` | Offline GraphQL SDL parser, unresolved-type linter & cycle-safe runnable query/mutation + `$variables` generator | `/gql-types` |
 | [`dsh-xml-html-tree`](packages/dsh-xml-html-tree) | `0.1.0` | Offline XML/HTML well-formedness linter, pretty-printer, minifier, depth stats & XML-to-JSON tree converter | `/xml-fmt`, `/xml-stats` |
 | [`dsh-semver-range-lab`](packages/dsh-semver-range-lab) | `0.1.0` | Offline SemVer 2.0.0 comparator, `^`/`~`/hyphen/`||` range evaluator, version sorter & bump previewer | `/semver-check`, `/semver-sort` |
+| [`dsh-gitignore-studio`](packages/dsh-gitignore-studio) | `0.1.0` | Multi-stack `.gitignore` composer (`node`, `python`, `rust`, `go`, `docker`, `ai-ml`) & negation/globstar rule tester | `/gi-compose`, `/gi-test` |
+| [`dsh-http-status-headers`](packages/dsh-http-status-headers) | `0.1.0` | Offline RFC HTTP status lookup, response security header auditor (0–100 grade) & CORS header builder | `/http-code`, `/cors-gen` |
+| [`dsh-ascii-diagram-box`](packages/dsh-ascii-diagram-box) | `0.1.0` | CJK-aware Unicode/ASCII box banner, horizontal/vertical flow pipeline, directory path tree & box-table renderer | `/ascii-box`, `/ascii-flow` |
+| [`dsh-time-zone-planner`](packages/dsh-time-zone-planner) | `0.1.0` | Offline IANA multi-timezone world clock, Unix epoch/ISO-8601 converter & 24h meeting overlap finder | `/tz`, `/tz-overlap` |
 
 ## Quick Install
 
@@ -57,7 +61,7 @@ dsh plugin --profile desktop add ./dsh-json-schema-lab-0.1.0.tgz
 dsh plugin --profile desktop add ./dsh-log-tailer-0.1.0.tgz
 ```
 
-## Build, Test & Pack All 32 Plugins
+## Build, Test & Pack All 36 Plugins
 
 ```bash
 npm run build:all

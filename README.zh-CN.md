@@ -1,10 +1,10 @@
-# dsh-power-suite · DeepSeek Harness 32 合 1 离线开发、运维与科研插件套件
+# dsh-power-suite · DeepSeek Harness 36 合 1 离线开发、运维与科研插件套件
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-面向 **DeepSeek Harness (`0.2.2-rc.5+`)** 的 32 合 1 零依赖、离线优先开发/运维/科研插件合集仓库。`packages/` 下每款插件均可独立安装，自带右侧栏工作台、28px 输入栏弹窗、零 Token 原生斜杠命令与自动化测试，并在 [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases) 附带独立预构建 `.tgz` 安装包。
+面向 **DeepSeek Harness (`0.2.2-rc.5+`)** 的 36 合 1 零依赖、离线优先开发/运维/科研插件合集仓库。`packages/` 下每款插件均可独立安装，自带右侧栏工作台、28px 输入栏弹窗、零 Token 原生斜杠命令与自动化测试，并在 [GitHub Releases](https://github.com/kiive357q/dsh-power-suite/releases) 附带独立预构建 `.tgz` 安装包。
 
-## 内置插件一览（32 款）
+## 内置插件一览（36 款）
 
 | 插件包 | 版本 | 核心能力 | 斜杠命令 |
 | --- | --- | --- | --- |
@@ -40,6 +40,10 @@
 | [`dsh-graphql-schema-lab`](packages/dsh-graphql-schema-lab) | `0.1.0` | 离线 GraphQL SDL 解析器、未知类型静态审查与防环路 Query/Mutation 骨架及 `$variables` 生成器 | `/gql-types` |
 | [`dsh-xml-html-tree`](packages/dsh-xml-html-tree) | `0.1.0` | 离线 XML/HTML 良构性校验器、格式化/压缩器、嵌套深度统计与 XML 转 JSON 树转换台 | `/xml-fmt`, `/xml-stats` |
 | [`dsh-semver-range-lab`](packages/dsh-semver-range-lab) | `0.1.0` | 离线 SemVer 2.0.0 版本比较、`^`/`~`/连字符/`||` 区间求值、版本降序排序与下一版本推演工具 | `/semver-check`, `/semver-sort` |
+| [`dsh-gitignore-studio`](packages/dsh-gitignore-studio) | `0.1.0` | 离线多技术栈 `.gitignore` 组合去重器（Node/Python/Rust/Go/Docker/AI-ML）与 `!`/`**` 规则匹配追踪器 | `/gi-compose`, `/gi-test` |
+| [`dsh-http-status-headers`](packages/dsh-http-status-headers) | `0.1.0` | 离线 RFC HTTP 状态码速查、响应安全头审计评分（0–100 / A+–F）与 CORS 响应头生成器 | `/http-code`, `/cors-gen` |
+| [`dsh-ascii-diagram-box`](packages/dsh-ascii-diagram-box) | `0.1.0` | 适配 CJK 宽字符对齐的 Unicode/ASCII 盒框、流程图、目录树与框线表格生成器 | `/ascii-box`, `/ascii-flow` |
+| [`dsh-time-zone-planner`](packages/dsh-time-zone-planner) | `0.1.0` | 离线 IANA 多时区转换器（Unix Epoch / ISO-8601）与跨时区 24 小时会议重叠时段规划台 | `/tz`, `/tz-overlap` |
 
 ## 开源协议
 
