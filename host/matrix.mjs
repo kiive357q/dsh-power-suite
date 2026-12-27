@@ -1,3 +1,4 @@
+import { mergeUI } from './ui-report.mjs';
 import {
   cpSync,
   mkdtempSync,
@@ -199,9 +200,22 @@ try {
   };
   if (process.argv.includes('--browser')) {
     step('browser');
-    report.rows.find((r) => r.name === 'dsh-api-rate-backoff-sim').ui = false;
-    run(join(here, 'browser.mjs'), [], 60000);
-    report.rows.find((r) => r.name === 'dsh-api-rate-backoff-sim').ui = true;
+    try {
+      run(join(here, 'browser.mjs'), [], 300000);
+    } finally {
+      const result = join(work, 'ui.json');
+      report.browser = mergeUI(
+        report.rows,
+        existsSync(result) ? json(result) : [],
+      );
+    }
+    assert.equal(
+      report.browser.failed + report.browser.skipped,
+      0,
+      'incomplete browser checks',
+    );
+    assert.equal(Object.keys(report.browser.domains).length, 6);
+    assert(Object.values(report.browser.domains).every((d) => d.local > 0));
   }
 } catch (error) {
   report.failure = { phase, code: error.code || 'check' };
@@ -223,14 +237,21 @@ try {
       '# DSH ' + version + ' • ' + (process.exitCode ? 'FAIL' : 'PASS'),
       JSON.stringify(report.ms),
       report.failure?.phase || '',
-      '|Plugin|Archive|CLI add|DSH services|Browser fixture|',
-      '|---|---|---|---|---|',
+      '|Plugin|Archive|CLI add|DSH services|Mount|Modal|Interaction|Errors|',
+      '|---|---|---|---|---|---|---|---|',
       ...report.rows.map(
         (r) =>
           '|' +
-          [r.name, r.archive, r.cli ?? '—', r.load ?? '—', r.ui ?? '—'].join(
-            '|',
-          ) +
+          [
+            r.name,
+            r.archive,
+            r.cli ?? '—',
+            r.load ?? '—',
+            r.browser?.mount ?? '—',
+            r.browser?.modal ?? '—',
+            r.reason ?? r.browser?.kind ?? '—',
+            r.browser?.errors ?? '—',
+          ].join('|') +
           '|',
       ),
     ].join('\n'),
