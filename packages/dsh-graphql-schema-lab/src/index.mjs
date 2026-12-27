@@ -71,7 +71,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'gql-types',
       description: 'Inspect a local GraphQL SDL schema (.graphql/.gql) for types, operations & lint issues (zero tokens)',
-      input: '<schema.graphql>',
+      input: { hint: '<schema.graphql>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /gql-types <schema.graphql>' };

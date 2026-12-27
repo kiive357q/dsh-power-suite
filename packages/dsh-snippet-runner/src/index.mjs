@@ -121,7 +121,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'eval-js',
       description: 'Run a JavaScript expression in an isolated Node VM sandbox (no fs/process, 1.2s timeout, zero tokens)',
-      input: '<js expression>',
+      input: { hint: '<js expression>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         if (!raw) return { kind: 'error', text: 'Usage: /eval-js 2 ** 16' };

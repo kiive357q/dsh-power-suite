@@ -57,7 +57,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'ssh-audit',
       description: 'Audit a local OpenSSH config file for MITM, ForwardAgent & duplicate alias issues (zero tokens)',
-      input: '<ssh-config-file>',
+      input: { hint: '<ssh-config-file>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /ssh-audit <path-to-ssh-config>' };
@@ -78,7 +78,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'ssh-tunnel',
       description: 'Generate a safe keepalive SSH local port-forwarding command offline (zero tokens)',
-      input: '<localPort> <targetHost:port> <jumpHost>',
+      input: { hint: '<localPort> <targetHost:port> <jumpHost>' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (parts.length < 3) return { kind: 'error', text: 'Usage: /ssh-tunnel 15432 127.0.0.1:5432 prod-bastion' };

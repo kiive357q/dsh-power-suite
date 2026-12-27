@@ -38,7 +38,6 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'pkce',
       description: 'Generate CSPRNG RFC 7636 OAuth 2.1 PKCE S256 code_verifier, code_challenge, state & nonce (zero tokens)',
-      input: '',
       handler: async () => {
         const b = await generatePkceBundle();
         return {
@@ -56,7 +55,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'oauth-url',
       description: 'Build an OAuth 2.1 + PKCE S256 authorization URL offline (zero tokens)',
-      input: '<authorizeEndpoint> <clientId> <redirectUri> [scopes]',
+      input: { hint: '<authorizeEndpoint> <clientId> <redirectUri> [scopes]' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (parts.length < 3) return { kind: 'error', text: 'Usage: /oauth-url https://idp.example.com/authorize client123 http://127.0.0.1:3000/cb openid' };

@@ -61,7 +61,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'hexdump',
       description: 'Generate an xxd-style UTF-8 hex + ASCII dump of text offline (zero tokens)',
-      input: '<text>',
+      input: { hint: '<text>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '');
         if (!raw) return { kind: 'error', text: 'Usage: /hexdump Hello 世界' };
@@ -73,7 +73,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'html-esc',
       description: 'Escape or unescape HTML entities offline (zero tokens)',
-      input: '<html-or-entities>',
+      input: { hint: '<html-or-entities>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '');
         if (!raw) return { kind: 'error', text: 'Usage: /html-esc <div class="a">&</div>' };

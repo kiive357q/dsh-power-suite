@@ -57,7 +57,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'systemd-gen',
       description: 'Generate a hardened Linux systemd .service unit offline (zero tokens)',
-      input: '<service-name> <exec-start-cmd>',
+      input: { hint: '<service-name> <exec-start-cmd>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         const sp = raw.search(/\s/);

@@ -143,7 +143,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'webhook-url',
       description: 'Print local webhook capture path & sample curl command for a channel (zero tokens)',
-      input: '[channel]',
+      input: { hint: '[channel]' },
       handler: async (inv) => {
         const ch = sanitizeChannel(inv?.rawInput || 'default');
         const path = `/webhook-inbox/${ch}`;
@@ -161,7 +161,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'webhook-recent',
       description: 'List recent captured webhook requests (zero tokens)',
-      input: '[channel]',
+      input: { hint: '[channel]' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         const list = raw ? events.filter((e) => e.channel === sanitizeChannel(raw)) : events;

@@ -43,7 +43,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'cidr',
       description: 'Calculate IPv4 CIDR subnet mask, range, hosts & optional IP membership: /cidr 10.0.0.0/24 [ip]',
-      input: '<ip/prefix> [test-ip]',
+      input: { hint: '<ip/prefix> [test-ip]' },
       handler: async (inv) => {
         const [cidr, ip = ''] = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (!cidr) return { kind: 'error', text: 'Usage: /cidr <192.168.1.0/24> [test-ip]' };
@@ -63,7 +63,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'chmod',
       description: 'Convert Unix chmod between octal (755) and symbolic (rwxr-xr-x) offline (zero tokens)',
-      input: '<755|rwxr-xr-x>',
+      input: { hint: '<755|rwxr-xr-x>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         if (!raw) return { kind: 'error', text: 'Usage: /chmod <755 | rwxr-xr-x>' };

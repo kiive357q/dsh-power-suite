@@ -73,7 +73,7 @@ export async function apply(ctx) {
       cmdCtx.effect(() => commands.register({
         name: cmdName,
         description: desc,
-        input: '[preset=users|orders|events|products] [count=5] [seed=42]',
+        input: { hint: '[preset=users|orders|events|products] [count=5] [seed=42]' },
         handler: async (inv) => {
           const args = parseCmdArgs(inv?.rawInput);
           const res = formatMockOutput({ ...args, format });

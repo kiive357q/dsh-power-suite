@@ -73,7 +73,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'xml-fmt',
       description: 'Validate and pretty-format a local XML or HTML file offline (zero tokens)',
-      input: '<file.xml|file.html>',
+      input: { hint: '<file.xml|file.html>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /xml-fmt <file.xml>' };
@@ -94,7 +94,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'xml-stats',
       description: 'Inspect local XML/HTML node count, nesting depth, well-formedness & top tags (zero tokens)',
-      input: '<file.xml|file.html>',
+      input: { hint: '<file.xml|file.html>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /xml-stats <file.xml>' };

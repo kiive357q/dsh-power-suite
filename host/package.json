@@ -1,0 +1,17 @@
+{
+  "name": "suite-host-validation",
+  "private": true,
+  "dependencies": {
+    "@deepseek-ai/cordis": "4.1.0",
+    "@deepseek-ai/dsh": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-commands": "0.2.2-rc.5",
+    "@deepseek-ai/dsh-host-webserver": "0.2.2-rc.5",
+    "esbuild": "0.27.4",
+    "playwright-core": "1.58.2",
+    "pnpm": "10.32.1",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "semver": "7.7.4",
+    "tar": "7.5.13"
+  }
+}

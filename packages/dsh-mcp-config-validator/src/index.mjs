@@ -57,7 +57,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'mcp-lint',
       description: 'Validate a local MCP config JSON file without echoing raw secrets (zero tokens)',
-      input: '<mcp_config.json>',
+      input: { hint: '<mcp_config.json>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /mcp-lint <mcp_config.json>' };

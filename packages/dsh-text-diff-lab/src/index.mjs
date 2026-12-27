@@ -69,7 +69,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'text-diff',
       description: 'Compare any two local text files without Git: /text-diff <fileA> <fileB> (zero tokens)',
-      input: '<fileA> <fileB>',
+      input: { hint: '<fileA> <fileB>' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (parts.length < 2) return { kind: 'error', text: 'Usage: /text-diff <fileA> <fileB>' };

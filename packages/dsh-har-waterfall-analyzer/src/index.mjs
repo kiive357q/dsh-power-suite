@@ -62,7 +62,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'har-summary',
       description: 'Analyze a local .har capture for slowest requests, error statuses & leaked auth headers (zero tokens)',
-      input: '<capture.har>',
+      input: { hint: '<capture.har>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /har-summary <capture.har>' };

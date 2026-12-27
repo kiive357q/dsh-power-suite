@@ -48,7 +48,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'svg-clean',
       description: 'Sanitize and minify a local .svg file (strips scripts/event handlers, zero tokens)',
-      input: '<file.svg>',
+      input: { hint: '<file.svg>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /svg-clean <path-to-file.svg>' };
@@ -67,7 +67,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'svg-jsx',
       description: 'Convert a local .svg file to a sanitized React JSX icon component (zero tokens)',
-      input: '<file.svg> [ComponentName]',
+      input: { hint: '<file.svg> [ComponentName]' },
       handler: async (inv) => {
         const [file, comp = 'CustomIcon'] = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (!file) return { kind: 'error', text: 'Usage: /svg-jsx <file.svg> [ComponentName]' };

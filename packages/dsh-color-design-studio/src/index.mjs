@@ -47,7 +47,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'contrast',
       description: 'Check WCAG 2.1 AA/AAA color contrast ratio offline: /contrast #ffffff #1e293b',
-      input: '<#fg> <#bg>',
+      input: { hint: '<#fg> <#bg>' },
       handler: async (inv) => {
         const [fg, bg] = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (!fg || !bg) return { kind: 'error', text: 'Usage: /contrast <#fg-hex> <#bg-hex>' };
@@ -66,7 +66,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'palette',
       description: 'Generate an 11-step CSS variable tonal scale from a HEX color: /palette #3b82f6 [prefix]',
-      input: '<#hex> [prefix]',
+      input: { hint: '<#hex> [prefix]' },
       handler: async (inv) => {
         const [hex, prefix = 'brand'] = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (!hex) return { kind: 'error', text: 'Usage: /palette <#hex> [prefix]' };

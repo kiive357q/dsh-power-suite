@@ -59,7 +59,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'md-toc',
       description: 'Extract Table of Contents outline from a local Markdown file (zero tokens)',
-      input: '<file.md>',
+      input: { hint: '<file.md>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /md-toc <path-to-markdown-file>' };
@@ -78,7 +78,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'md-stats',
       description: 'Show word count, CJK count, headings & reading time of a Markdown file (zero tokens)',
-      input: '<file.md>',
+      input: { hint: '<file.md>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /md-stats <path-to-markdown-file>' };

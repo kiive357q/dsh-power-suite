@@ -63,7 +63,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'md-table-fmt',
       description: 'Format & CJK-align a Markdown table from a local file offline (zero tokens)',
-      input: '<file.md>',
+      input: { hint: '<file.md>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /md-table-fmt <file.md>' };
@@ -80,7 +80,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'md-table-latex',
       description: 'Convert a local Markdown table into an academic LaTeX booktabs tabular environment (zero tokens)',
-      input: '<file.md>',
+      input: { hint: '<file.md>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /md-table-latex <file.md>' };

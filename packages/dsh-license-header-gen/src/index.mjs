@@ -43,7 +43,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'spdx',
       description: 'Generate SPDX source header & LICENSE text offline (MIT, Apache-2.0, BSD-3-Clause, ISC, MPL-2.0, GPL-3.0-only, zero tokens)',
-      input: '<spdx-id> [holder] [year]',
+      input: { hint: '<spdx-id> [holder] [year]' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         const id = parts[0] || 'MIT';

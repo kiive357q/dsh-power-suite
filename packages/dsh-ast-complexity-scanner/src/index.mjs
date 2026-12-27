@@ -57,7 +57,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'code-health',
       description: 'Scan a local source file for cyclomatic complexity, nesting depth, SLOC & TODO/FIXME debt (zero tokens)',
-      input: '<source-file>',
+      input: { hint: '<source-file>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /code-health <src/app.ts>' };

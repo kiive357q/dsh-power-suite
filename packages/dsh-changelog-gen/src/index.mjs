@@ -80,7 +80,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'changelog',
       description: 'Generate grouped Conventional Commits Markdown changelog since last tag (zero tokens)',
-      input: '[since-tag]',
+      input: { hint: '[since-tag]' },
       handler: async (inv) => {
         const since = String(inv?.rawInput ?? '').trim();
         try {

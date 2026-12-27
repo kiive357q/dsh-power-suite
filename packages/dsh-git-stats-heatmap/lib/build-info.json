@@ -2,8 +2,8 @@
   "package": "dsh-git-stats-heatmap",
   "version": "0.1.0",
   "dsh": ">=0.2.2-rc.5 <0.3.0",
-  "serverBytes": 3519,
+  "serverBytes": 3526,
   "clientBytes": 7803,
   "minified": true,
-  "built": "2026-12-14T14:39:59.364Z"
+  "built": "2026-12-27T07:37:33.635Z"
 }

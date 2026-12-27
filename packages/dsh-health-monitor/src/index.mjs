@@ -98,7 +98,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'probe',
       description: 'Probe a single HTTP/HTTPS endpoint for status code & latency (zero tokens)',
-      input: '<url>',
+      input: { hint: '<url>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         if (!raw) return { kind: 'error', text: 'Usage: /probe http://127.0.0.1:4000/sys/health' };

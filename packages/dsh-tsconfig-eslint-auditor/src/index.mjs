@@ -57,7 +57,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'ts-audit',
       description: 'Audit a local tsconfig.json (JSONC supported) for strictness & ESM moduleResolution hygiene (zero tokens)',
-      input: '[tsconfig.json]',
+      input: { hint: '[tsconfig.json]' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim() || 'tsconfig.json';
         try {

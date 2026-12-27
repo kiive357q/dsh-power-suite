@@ -71,7 +71,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'cron',
       description: 'Explain a 5-field cron expression & show next 5 run times (zero tokens)',
-      input: '<min hour dom month dow>',
+      input: { hint: '<min hour dom month dow>' },
       handler: async (inv) => {
         const expr = String(inv?.rawInput ?? '').trim();
         if (!expr) return { kind: 'error', text: 'Usage: /cron */15 9-18 * * 1-5' };
@@ -87,7 +87,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'regex',
       description: 'Test a regex locally: /regex <pattern> :: <sample text> (zero tokens)',
-      input: '<pattern> :: <sample>',
+      input: { hint: '<pattern> :: <sample>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         const m = /^([\s\S]+?)\s*::\s*([\s\S]+)$/.exec(raw);
@@ -103,7 +103,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'jwt',
       description: 'Decode a JWT header & payload 100% offline (zero network, zero LLM tokens)',
-      input: '<jwt-token>',
+      input: { hint: '<jwt-token>' },
       handler: async (inv) => {
         const token = String(inv?.rawInput ?? '').trim();
         if (!token) return { kind: 'error', text: 'Usage: /jwt <header.payload.signature>' };

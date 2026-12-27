@@ -78,7 +78,7 @@ if (mode === 'test' || mode === 'all') {
     const testFiles = (await readdir(testsDir))
       .filter((f) => f.endsWith('.test.mjs'))
       .map((f) => join('tests', f));
-    await execCmd('node', ['--test', ...testFiles], pkgDir);
+    await execCmd(process.execPath, ['--test', ...testFiles], pkgDir);
   });
   console.log(`[TEST]  Verified all ${dirs.length} plugin test suites (${CONCURRENCY} parallel workers) in ${((performance.now() - tStart) / 1000).toFixed(2)}s`);
 }
@@ -89,7 +89,9 @@ if (mode === 'pack' || mode === 'all') {
   const npmBin = process.platform === 'win32' ? 'npm.cmd' : 'npm';
   await runPool(dirs, CONCURRENCY, async (name) => {
     const pkgDir = join(packagesDir, name);
-    await execCmd(npmBin, ['pack', '--pack-destination', distDir], pkgDir);
+    const args = ['pack', '--ignore-scripts', '--pack-destination', distDir];
+    if (process.env.npm_execpath) await execCmd(process.execPath, [process.env.npm_execpath, ...args], pkgDir);
+    else await execCmd(npmBin, args, pkgDir);
   });
   console.log(`[PACK]  Packed ${dirs.length} .tgz archives into .cache/packs in ${((performance.now() - pStart) / 1000).toFixed(2)}s`);
 }

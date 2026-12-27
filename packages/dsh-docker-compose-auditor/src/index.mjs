@@ -57,7 +57,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'compose-audit',
       description: 'Audit a local docker-compose.yml for port collisions, depends_on cycles & security risks (zero tokens)',
-      input: '<docker-compose.yml>',
+      input: { hint: '<docker-compose.yml>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim() || 'docker-compose.yml';
         try {

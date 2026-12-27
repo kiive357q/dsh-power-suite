@@ -66,7 +66,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'unicode-inspect',
       description: 'Inspect Unicode codepoints, UTF-8 bytes & Trojan-Source / invisible / homoglyph anomalies (zero tokens)',
-      input: '<text>',
+      input: { hint: '<text>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '');
         if (!raw) return { kind: 'error', text: 'Usage: /unicode-inspect <text>' };
@@ -90,7 +90,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'i18n-diff',
       description: 'Compare two local i18n JSON locale files for missing/extra/empty keys & placeholder mismatches (zero tokens)',
-      input: '<base.json> <target.json>',
+      input: { hint: '<base.json> <target.json>' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (parts.length < 2) return { kind: 'error', text: 'Usage: /i18n-diff <base.json> <target.json>' };

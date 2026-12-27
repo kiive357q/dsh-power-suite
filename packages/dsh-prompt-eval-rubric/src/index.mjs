@@ -58,7 +58,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'eval-output',
       description: 'Score an LLM output file against a deterministic JSON rubric offline (zero tokens)',
-      input: '<rubric.json> <output.txt>',
+      input: { hint: '<rubric.json> <output.txt>' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (parts.length < 2) return { kind: 'error', text: 'Usage: /eval-output <rubric.json> <output.txt>' };

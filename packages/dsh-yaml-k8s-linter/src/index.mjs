@@ -57,7 +57,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'k8s-audit',
       description: 'Audit a local YAML / Kubernetes manifest offline for syntax, security & reliability issues (zero tokens)',
-      input: '<manifest.yaml>',
+      input: { hint: '<manifest.yaml>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /k8s-audit <manifest.yaml>' };

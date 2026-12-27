@@ -65,7 +65,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'calc',
       description: 'Evaluate a safe scientific math expression offline (zero eval, zero tokens)',
-      input: '<expression>',
+      input: { hint: '<expression>' },
       handler: async (inv) => {
         const expr = String(inv?.rawInput ?? '').trim();
         if (!expr) return { kind: 'error', text: 'Usage: /calc (2^10 + sqrt(144)) / 4' };
@@ -81,7 +81,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'stats',
       description: 'Compute mean, median, stdDev, IQR, P95, P99 & min/max for numeric samples offline (zero tokens)',
-      input: '<n1, n2, n3, ...>',
+      input: { hint: '<n1, n2, n3, ...>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         if (!raw) return { kind: 'error', text: 'Usage: /stats 12 18 22 25 40 95' };

@@ -39,7 +39,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'redis-resp',
       description: 'Encode a Redis command into RESP wire protocol & check O(N)/TTL production safety (zero tokens)',
-      input: '<redis-command>',
+      input: { hint: '<redis-command>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         if (!raw) return { kind: 'error', text: 'Usage: /redis-resp SET session:42 "ok" EX 3600' };
@@ -56,7 +56,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'redis-mem',
       description: 'Estimate 64-bit Redis RAM footprint for N keys offline (zero tokens)',
-      input: '<type=string|hash|zset|stream> <keyCount> [avgValBytes=128]',
+      input: { hint: '<type=string|hash|zset|stream> <keyCount> [avgValBytes=128]' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (parts.length < 2) return { kind: 'error', text: 'Usage: /redis-mem string 1000000 256' };

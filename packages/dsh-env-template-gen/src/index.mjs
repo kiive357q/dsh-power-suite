@@ -75,7 +75,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'gen-env-example',
       description: 'Generate a zero-leak .env.example preview from a workspace .env file (zero tokens)',
-      input: '[workspace-dir]',
+      input: { hint: '[workspace-dir]' },
       handler: async (inv) => {
         const dir = resolve(String(inv?.rawInput ?? '').trim() || defaultCwd());
         try {
@@ -93,7 +93,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'env-keys',
       description: 'List .env key names, inferred types & duplicate warnings without revealing values (zero tokens)',
-      input: '[workspace-dir]',
+      input: { hint: '[workspace-dir]' },
       handler: async (inv) => {
         const dir = resolve(String(inv?.rawInput ?? '').trim() || defaultCwd());
         try {

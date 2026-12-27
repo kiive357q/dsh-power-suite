@@ -48,7 +48,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'bib-check',
       description: 'Lint a local .bib file for duplicate keys & missing required fields (zero tokens)',
-      input: '<file.bib>',
+      input: { hint: '<file.bib>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /bib-check <path-to-file.bib>' };
@@ -70,7 +70,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'bib-cite',
       description: 'Format citations from a .bib file: /bib-cite <file.bib> [apa|ieee|gbt] (zero tokens)',
-      input: '<file.bib> [apa|ieee|gbt]',
+      input: { hint: '<file.bib> [apa|ieee|gbt]' },
       handler: async (inv) => {
         const [file, style = 'apa'] = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (!file) return { kind: 'error', text: 'Usage: /bib-cite <file.bib> [apa|ieee|gbt]' };

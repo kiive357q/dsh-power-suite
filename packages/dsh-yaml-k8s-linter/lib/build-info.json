@@ -2,8 +2,8 @@
   "package": "dsh-yaml-k8s-linter",
   "version": "0.1.0",
   "dsh": ">=0.2.2-rc.5 <0.3.0",
-  "serverBytes": 6867,
+  "serverBytes": 6874,
   "clientBytes": 12413,
   "minified": true,
-  "built": "2026-12-14T14:39:59.959Z"
+  "built": "2026-12-27T07:37:33.822Z"
 }

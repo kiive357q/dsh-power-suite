@@ -57,7 +57,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'latex-lint',
       description: 'Lint a local .tex or .md file for unbalanced braces, LaTeX environments, \\left/\\right & $ currency collisions (zero tokens)',
-      input: '<file.tex|file.md>',
+      input: { hint: '<file.tex|file.md>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /latex-lint <paper.tex|notes.md>' };

@@ -51,7 +51,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'css-clamp',
       description: 'Calculate a responsive CSS clamp() fluid sizing expression offline (zero tokens)',
-      input: '<minPx> <maxPx> [minVw=375] [maxVw=1440]',
+      input: { hint: '<minPx> <maxPx> [minVw=375] [maxVw=1440]' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (parts.length < 2) return { kind: 'error', text: 'Usage: /css-clamp <minPx> <maxPx> [minVw=375] [maxVw=1440]' };
@@ -72,7 +72,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'px-rem',
       description: 'Convert px to rem/em and Tailwind spacing utility offline (zero tokens)',
-      input: '<px> [rootPx=16]',
+      input: { hint: '<px> [rootPx=16]' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (!parts.length) return { kind: 'error', text: 'Usage: /px-rem 24 [16]' };

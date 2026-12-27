@@ -58,7 +58,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'semver-check',
       description: 'Check if a SemVer 2.0.0 version satisfies a range expression offline (zero tokens)',
-      input: '<version> <range>',
+      input: { hint: '<version> <range>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         const sp = raw.search(/\s/);
@@ -79,7 +79,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'semver-sort',
       description: 'Sort a space/comma-separated list of SemVer 2.0.0 versions descending (zero tokens)',
-      input: '<v1> <v2> [v3 ...]',
+      input: { hint: '<v1> <v2> [v3 ...]' },
       handler: async (inv) => {
         const list = String(inv?.rawInput ?? '').split(/[\s,]+/).filter(Boolean);
         if (!list.length) return { kind: 'error', text: 'Usage: /semver-sort 1.0.0-rc.1 1.0.0 0.9.5' };

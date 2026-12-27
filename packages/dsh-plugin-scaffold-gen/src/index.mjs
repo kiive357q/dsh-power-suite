@@ -46,7 +46,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'dsh-init',
       description: 'Generate a DeepSeek Harness (0.2.2-rc.5+) Cordis + React plugin scaffold offline (zero tokens)',
-      input: '<plugin-slug> [slash-cmd]',
+      input: { hint: '<plugin-slug> [slash-cmd]' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (!parts.length) return { kind: 'error', text: 'Usage: /dsh-init my-widget my-cmd' };
@@ -70,7 +70,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'dsh-manifest-lint',
       description: 'Validate a DSH plugin package.json manifest against 0.2.2-rc.5+ bundle requirements offline',
-      input: '<packageJson>',
+      input: { hint: '<packageJson>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         if (!raw) return { kind: 'error', text: 'Usage: /dsh-manifest-lint {"name":"dsh-demo",...}' };

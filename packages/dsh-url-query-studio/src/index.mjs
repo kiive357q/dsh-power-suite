@@ -44,7 +44,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'url-parse',
       description: 'Inspect URL components, query params, trackers & IDN/credential warnings offline (zero tokens)',
-      input: '<url>',
+      input: { hint: '<url>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         if (!raw) return { kind: 'error', text: 'Usage: /url-parse <https://...>' };
@@ -66,7 +66,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'url-clean',
       description: 'Strip UTM/fbclid/gclid/spm/si tracking query parameters from a URL offline (zero tokens)',
-      input: '<url>',
+      input: { hint: '<url>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         if (!raw) return { kind: 'error', text: 'Usage: /url-clean <https://...>' };

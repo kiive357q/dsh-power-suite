@@ -61,7 +61,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'ascii-box',
       description: 'Wrap text in a CJK-aware rounded Unicode box for PRs & comments (zero tokens)',
-      input: '<text>',
+      input: { hint: '<text>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         if (!raw) return { kind: 'error', text: 'Usage: /ascii-box <text>' };
@@ -72,7 +72,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'ascii-flow',
       description: 'Render an inline box flow diagram from "A -> B -> C" (zero tokens)',
-      input: '<Step1 -> Step2 -> Step3>',
+      input: { hint: '<Step1 -> Step2 -> Step3>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         if (!raw) return { kind: 'error', text: 'Usage: /ascii-flow Client -> Gateway -> Worker' };

@@ -50,7 +50,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'mol-mass',
       description: 'Compute IUPAC molar mass (g/mol), Hill formula & elemental mass-% composition offline (zero tokens)',
-      input: '<formula>',
+      input: { hint: '<formula>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         if (!raw) return { kind: 'error', text: 'Usage: /mol-mass CuSO4.5H2O' };
@@ -70,7 +70,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'molarity',
       description: 'Compute solution molarity (M / mM / uM) from mass (mg), formula/MW, and volume (mL) offline',
-      input: '<massMg> <formulaOrMw> <volumeMl>',
+      input: { hint: '<massMg> <formulaOrMw> <volumeMl>' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (parts.length < 3) return { kind: 'error', text: 'Usage: /molarity 292.2 NaCl 50' };

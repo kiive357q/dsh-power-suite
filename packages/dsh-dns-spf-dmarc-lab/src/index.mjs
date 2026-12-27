@@ -39,7 +39,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'spf-check',
       description: 'Validate an SPF DNS TXT record against RFC 7208 10-lookup & +all rules offline (zero tokens)',
-      input: '<v=spf1 ...>',
+      input: { hint: '<v=spf1 ...>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         if (!raw) return { kind: 'error', text: 'Usage: /spf-check v=spf1 include:_spf.google.com ~all' };
@@ -55,7 +55,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'dmarc-gen',
       description: 'Generate DMARC & CAA DNS zone records offline (zero tokens)',
-      input: '<domain> <ruaEmail> [policy=quarantine|reject|none]',
+      input: { hint: '<domain> <ruaEmail> [policy=quarantine|reject|none]' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (parts.length < 2) return { kind: 'error', text: 'Usage: /dmarc-gen example.com dmarc@example.com reject' };

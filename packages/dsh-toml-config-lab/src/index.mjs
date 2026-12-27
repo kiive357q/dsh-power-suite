@@ -48,7 +48,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'toml-json',
       description: 'Parse a local .toml / .ini file (pyproject.toml, Cargo.toml) into formatted JSON (zero tokens)',
-      input: '<file.toml>',
+      input: { hint: '<file.toml>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /toml-json <path-to-file.toml>' };

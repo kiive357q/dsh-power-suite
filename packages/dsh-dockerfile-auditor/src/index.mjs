@@ -43,7 +43,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'docker-audit',
       description: 'Audit a local Dockerfile for security & size best practices (zero tokens)',
-      input: '[path-to-Dockerfile]',
+      input: { hint: '[path-to-Dockerfile]' },
       handler: async (inv) => {
         const file = resolve(String(inv?.rawInput ?? '').trim() || join(process.cwd(), 'Dockerfile'));
         try {

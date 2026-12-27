@@ -48,7 +48,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'tz',
       description: 'Convert ISO-8601, RFC-2822, Unix epoch, or "now" across global IANA timezones (zero tokens)',
-      input: '[iso|epoch|now]',
+      input: { hint: '[iso|epoch|now]' },
       handler: async (inv) => {
         try {
           const raw = String(inv?.rawInput ?? '').trim() || 'now';
@@ -67,7 +67,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'tz-overlap',
       description: 'Find overlapping work (09-18) and awake (07-22) meeting hours across IANA timezones (zero tokens)',
-      input: '<tz1,tz2,...>',
+      input: { hint: '<tz1,tz2,...>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         const zones = raw ? raw.split(/[,\s]+/).filter(Boolean) : ['Asia/Shanghai', 'Europe/London', 'America/New_York'];

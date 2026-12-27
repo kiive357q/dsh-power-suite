@@ -77,7 +77,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'tasks',
       description: 'Discover scripts & targets from package.json, Makefile, justfile & pyproject.toml (read-only, zero tokens)',
-      input: '[workspace-dir]',
+      input: { hint: '[workspace-dir]' },
       handler: async (inv) => {
         const dir = String(inv?.rawInput ?? '').trim() || defaultCwd();
         const r = await discoverWorkspaceTasks(dir);

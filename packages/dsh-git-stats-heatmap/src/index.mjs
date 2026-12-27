@@ -43,7 +43,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'git-stats',
       description: 'Show Git commit activity, active days & top contributors over last N days (zero tokens)',
-      input: '[days=84]',
+      input: { hint: '[days=84]' },
       handler: async (inv) => {
         const days = Number(String(inv?.rawInput ?? '').trim()) || 84;
         try {

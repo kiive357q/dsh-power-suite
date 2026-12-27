@@ -93,7 +93,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'json-fmt',
       description: 'Pretty-print and validate a JSON string offline (zero tokens)',
-      input: '<json>',
+      input: { hint: '<json>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         if (!raw) return { kind: 'error', text: 'Usage: /json-fmt {"a":1}' };
@@ -108,7 +108,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'json-ts',
       description: 'Infer TypeScript interfaces from a JSON payload offline (zero tokens)',
-      input: '<json>',
+      input: { hint: '<json>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         if (!raw) return { kind: 'error', text: 'Usage: /json-ts {"id":1,"name":"demo"}' };
@@ -123,7 +123,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'json-path',
       description: 'Run a JSONPath query offline: /json-path $.items[*].name {"items":[...]}',
-      input: '<$.path> <json>',
+      input: { hint: '<$.path> <json>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         const sp = raw.indexOf(' ');

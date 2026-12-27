@@ -42,7 +42,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'storage-est',
       description: 'Estimate Apache Arrow RAM, Parquet (Zstd/Snappy), CSV/JSONL size & $5/TB scan savings offline (zero tokens)',
-      input: '<rows> <col:type,...> [codec=zstd]',
+      input: { hint: '<rows> <col:type,...> [codec=zstd]' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (parts.length < 2) {
@@ -69,7 +69,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'warehouse-cost',
       description: 'Calculate daily & monthly BigQuery/Athena query scan budget offline (zero tokens)',
-      input: '<tbPerQuery> [queriesPerDay=100] [ratePerTbUsd=5]',
+      input: { hint: '<tbPerQuery> [queriesPerDay=100] [ratePerTbUsd=5]' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (!parts.length) return { kind: 'error', text: 'Usage: /warehouse-cost 0.25 200 5' };

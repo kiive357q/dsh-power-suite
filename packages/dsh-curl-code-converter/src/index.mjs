@@ -58,7 +58,7 @@ export async function apply(ctx) {
       cmdCtx.effect(() => commands.register({
         name: cmdName,
         description: desc,
-        input: '<curl command>',
+        input: { hint: '<curl command>' },
         handler: async (inv) => {
           const raw = String(inv?.rawInput ?? '').trim();
           if (!raw) return { kind: 'error', text: `Usage: /${cmdName} curl -X POST https://api.example.com -d '{"ok":true}'` };

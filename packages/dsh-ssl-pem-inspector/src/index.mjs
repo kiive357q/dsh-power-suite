@@ -58,7 +58,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'cert-info',
       description: 'Inspect a local X.509 PEM certificate or public key offline (subject, expiry, SANs, SHA-256, zero tokens)',
-      input: '<cert.pem>',
+      input: { hint: '<cert.pem>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /cert-info <cert.pem>' };

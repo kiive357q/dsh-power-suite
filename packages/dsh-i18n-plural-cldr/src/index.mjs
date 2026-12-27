@@ -55,7 +55,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'intl-fmt',
       description: 'Compare CLDR currency, compact number & plural category across 8 global locales offline (zero tokens)',
-      input: '<number> [currency=CNY]',
+      input: { hint: '<number> [currency=CNY]' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (!parts.length) return { kind: 'error', text: 'Usage: /intl-fmt 128500.5 CNY' };
@@ -73,7 +73,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'cldr-plural',
       description: 'Inspect required CLDR cardinal & ordinal plural categories for a locale offline (zero tokens)',
-      input: '<locale> [samples=0,1,2,3,5,11,21,100]',
+      input: { hint: '<locale> [samples=0,1,2,3,5,11,21,100]' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (!parts.length) return { kind: 'error', text: 'Usage: /cldr-plural ar-SA 0,1,2,3,11,100' };

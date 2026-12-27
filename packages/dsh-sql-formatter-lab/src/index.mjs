@@ -61,7 +61,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'sql-fmt',
       description: 'Format a SQL query cleanly offline (zero tokens)',
-      input: '<sql>',
+      input: { hint: '<sql>' },
       handler: async (inv) => {
         const sql = String(inv?.rawInput ?? '').trim();
         if (!sql) return { kind: 'error', text: 'Usage: /sql-fmt select id, name from users where active = 1' };
@@ -72,7 +72,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'sql-lint',
       description: 'Audit a SQL query for destructive DDL or missing WHERE clauses (zero tokens)',
-      input: '<sql>',
+      input: { hint: '<sql>' },
       handler: async (inv) => {
         const sql = String(inv?.rawInput ?? '').trim();
         if (!sql) return { kind: 'error', text: 'Usage: /sql-lint <sql>' };

@@ -64,7 +64,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'gi-compose',
       description: 'Generate a deduplicated .gitignore from presets (node,python,rust,go,docker,ai-ml,macos,windows,ide) (zero tokens)',
-      input: '<preset1,preset2,...>',
+      input: { hint: '<preset1,preset2,...>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         const presets = raw ? raw.split(/[,\s]+/).filter(Boolean) : ['node', 'python', 'macos', 'windows'];
@@ -77,7 +77,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'gi-test',
       description: 'Test if a path matches a .gitignore pattern or local .gitignore file (zero tokens)',
-      input: '<pattern-or-gitignore-file> <target-path>',
+      input: { hint: '<pattern-or-gitignore-file> <target-path>' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (parts.length < 2) return { kind: 'error', text: 'Usage: /gi-test <pattern-or-.gitignore> <path>' };

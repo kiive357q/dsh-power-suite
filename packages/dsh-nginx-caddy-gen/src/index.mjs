@@ -55,7 +55,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'nginx-proxy',
       description: 'Generate a TLS + WebSocket + SSE-ready Nginx reverse proxy config offline (zero tokens)',
-      input: '<domain> <upstream-url>',
+      input: { hint: '<domain> <upstream-url>' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (parts.length < 2) return { kind: 'error', text: 'Usage: /nginx-proxy api.example.com http://127.0.0.1:4000' };
@@ -66,7 +66,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'caddy-proxy',
       description: 'Generate a hardened Caddyfile reverse proxy with SSE unbuffered flush offline (zero tokens)',
-      input: '<domain> <upstream-host-port>',
+      input: { hint: '<domain> <upstream-host-port>' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (parts.length < 2) return { kind: 'error', text: 'Usage: /caddy-proxy api.example.com 127.0.0.1:4000' };

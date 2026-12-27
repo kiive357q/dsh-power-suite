@@ -49,7 +49,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'tail-log',
       description: 'Read last N redacted lines of a local log/JSONL file: /tail-log <path> [lines] [error|warn|info]',
-      input: '<file-path> [lines] [level]',
+      input: { hint: '<file-path> [lines] [level]' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (!parts.length) return { kind: 'error', text: 'Usage: /tail-log <file-path> [lines] [error|warn|info]' };

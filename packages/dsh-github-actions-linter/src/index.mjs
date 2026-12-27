@@ -57,7 +57,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'gha-audit',
       description: 'Audit a local GitHub Actions workflow YAML file for supply-chain & injection risks (zero tokens)',
-      input: '<workflow.yml>',
+      input: { hint: '<workflow.yml>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /gha-audit <path-to-workflow.yml>' };

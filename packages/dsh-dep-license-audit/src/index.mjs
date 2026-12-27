@@ -42,7 +42,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'license-audit',
       description: 'Audit direct package.json dependencies & SPDX licenses offline (zero tokens)',
-      input: '[workspace-dir]',
+      input: { hint: '[workspace-dir]' },
       handler: async (inv) => {
         const dir = String(inv?.rawInput ?? '').trim() || defaultCwd();
         try {

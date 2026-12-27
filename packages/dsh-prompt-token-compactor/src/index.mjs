@@ -57,7 +57,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'compact-json',
       description: 'Compact a local JSON payload into LLM token-saving TOON/TSV schema-once notation offline (zero tokens)',
-      input: '<file.json>',
+      input: { hint: '<file.json>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /compact-json <data.json>' };

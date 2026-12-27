@@ -68,7 +68,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'jsonl-check',
       description: 'Validate a local .jsonl / .ndjson dataset file & audit SFT chat message stats offline (zero tokens)',
-      input: '<dataset.jsonl>',
+      input: { hint: '<dataset.jsonl>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /jsonl-check <dataset.jsonl>' };
@@ -95,7 +95,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'jsonl-sample',
       description: 'Pretty-print the first N records of a local .jsonl file offline (zero tokens)',
-      input: '<dataset.jsonl> [n=3]',
+      input: { hint: '<dataset.jsonl> [n=3]' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (!parts.length) return { kind: 'error', text: 'Usage: /jsonl-sample <dataset.jsonl> [n=3]' };

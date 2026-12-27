@@ -47,7 +47,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'openapi-list',
       description: 'List all endpoints in a local OpenAPI / Swagger JSON file (zero tokens)',
-      input: '<openapi.json>',
+      input: { hint: '<openapi.json>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /openapi-list <path-to-openapi.json>' };

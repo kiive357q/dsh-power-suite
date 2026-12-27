@@ -1,8 +1,10 @@
 # dsh-power-suite (v2.0.0 · 76-in-1)
 
+[Host validation matrix and scope](HANDOFF.md) · DSH 0.2.2-rc.5 · Node 24.9+ for the CLI · `npm run host:matrix`
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [全景矩阵报告](MATRIX_REPORT.zh-CN.md) · [CATALOG.json](CATALOG.json)
 
-**A consolidated 76-in-1 monorepo of zero-bloat, offline-first AI, security, DevOps, data engineering, web & scientific plugins for DeepSeek Harness (`0.2.2-rc.5+`).**
+**A consolidated 76-in-1 monorepo of zero-bloat, offline-first AI, security, DevOps, data engineering, web & scientific plugins for DeepSeek Harness (`>=0.2.2-rc.5 <0.3.0`).**
 
 ### v2.0.0 Architecture Highlights
 - **76 Verified Plugins · 127 Zero-Token Slash Commands · 77 Local HTTP Endpoints**
@@ -100,7 +102,7 @@
 | 73 | [`dsh-parquet-arrow-sizer`](packages/dsh-parquet-arrow-sizer) | `data-sql-schema` | Apache Arrow RAM, Parquet Zstd/Snappy & `$5/TB` column-pruned cost estimator | `/storage-est`, `/warehouse-cost` |
 | 74 | [`dsh-chem-molweight-calc`](packages/dsh-chem-molweight-calc) | `code-science-productivity` | IUPAC molar mass (nested/hydrate formulas), mass-% & buffer molarity calc | `/mol-mass`, `/molarity` |
 | 75 | [`dsh-i18n-plural-cldr`](packages/dsh-i18n-plural-cldr) | `web-api-net` | 8-locale CLDR `Intl` matrix, 6-form PluralRules & ICU plural auditor | `/intl-fmt`, `/cldr-plural` |
-| 76 | [`dsh-plugin-scaffold-gen`](packages/dsh-plugin-scaffold-gen) | `code-science-productivity` | DeepSeek Harness `0.2.2-rc.5+` Cordis + React plugin scaffold & manifest linter | `/dsh-init`, `/dsh-manifest-lint` |
+| 76 | [`dsh-plugin-scaffold-gen`](packages/dsh-plugin-scaffold-gen) | `code-science-productivity` | DeepSeek Harness `>=0.2.2-rc.5 <0.3.0` Cordis + React plugin scaffold & manifest linter | `/dsh-init`, `/dsh-manifest-lint` |
 
 ## Install Single Plugin or Consolidated Domain Edition
 

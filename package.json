@@ -10,7 +10,8 @@
     "pack:all": "node scripts/suite.mjs pack",
     "audit": "node scripts/audit-matrix.mjs",
     "domain": "node scripts/install-domain.mjs",
-    "verify": "node scripts/suite.mjs all && node scripts/audit-matrix.mjs"
+    "verify": "node scripts/suite.mjs all && node scripts/audit-matrix.mjs",
+    "host:matrix": "node host/matrix.mjs"
   },
   "repository": {
     "type": "git",

@@ -60,7 +60,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'case',
       description: 'Convert an identifier into camelCase, PascalCase, snake_case, SCREAMING_SNAKE, kebab-case & dot.case (zero tokens)',
-      input: '<identifier>',
+      input: { hint: '<identifier>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         if (!raw) return { kind: 'error', text: 'Usage: /case HTTPResponseParser' };
@@ -75,7 +75,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'dedupe-lines',
       description: 'Trim, deduplicate & sort a comma/newline separated list offline (zero tokens)',
-      input: '<items>',
+      input: { hint: '<items>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').replace(/,/g, '\n');
         if (!raw.trim()) return { kind: 'error', text: 'Usage: /dedupe-lines b, a, b, c' };

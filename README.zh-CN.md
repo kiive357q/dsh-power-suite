@@ -1,8 +1,10 @@
 # dsh-power-suite v2.0.0 · DeepSeek Harness 76 合 1 离线开发、安全、运维、数据与科研插件矩阵
 
+[宿主验收矩阵与覆盖边界](HANDOFF.md) · DSH 0.2.2-rc.5 · CLI 需要 Node 24.9+ · `npm run host:matrix`
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [87 款全景生态矩阵报告](MATRIX_REPORT.zh-CN.md) · [机器可读目录 CATALOG.json](CATALOG.json)
 
-面向 **DeepSeek Harness (`0.2.2-rc.5+`)** 的 **76 合 1** 零外部运行时依赖、离线优先插件合集。与同账号下 11 个独立专项插件仓库协同构成 **87 款 DSH 插件开源全景矩阵**。
+面向 **DeepSeek Harness (`>=0.2.2-rc.5 <0.3.0`)** 的 **76 合 1** 零外部运行时依赖、离线优先插件合集。与同账号下 11 个独立专项插件仓库协同构成 **87 款 DSH 插件开源全景矩阵**。
 
 ## v2.0.0 合并与优化核心指标
 - **规模与覆盖**：单仓集成 **76 款独立可安装插件**、**127 条零 Token 原生斜杠命令**、**77 个本地 HTTP 服务端前缀接口**。

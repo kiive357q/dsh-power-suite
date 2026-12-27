@@ -60,7 +60,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'csv-md',
       description: 'Convert a local CSV/TSV file (first 30 rows) into a Markdown table (zero tokens)',
-      input: '<file.csv>',
+      input: { hint: '<file.csv>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /csv-md <path-to-csv>' };
@@ -76,7 +76,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'csv-stats',
       description: 'Compute column types, nulls, min/max/mean/sum of a local CSV/TSV file (zero tokens)',
-      input: '<file.csv>',
+      input: { hint: '<file.csv>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /csv-stats <path-to-csv>' };

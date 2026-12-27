@@ -57,7 +57,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'py-deps',
       description: 'Audit a local requirements.txt or pyproject.toml for pinning, PEP 503 duplicates & index risks (zero tokens)',
-      input: '<requirements.txt|pyproject.toml>',
+      input: { hint: '<requirements.txt|pyproject.toml>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim() || 'requirements.txt';
         try {

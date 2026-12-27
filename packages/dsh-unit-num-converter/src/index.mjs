@@ -54,7 +54,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'radix',
       description: 'Convert an integer across DEC / HEX / BIN / OCT: /radix 0xFF (zero tokens)',
-      input: '<dec|0xhex|0bbin|0ooct>',
+      input: { hint: '<dec|0xhex|0bbin|0ooct>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         if (!raw) return { kind: 'error', text: 'Usage: /radix <255 | 0xFF | 0b11111111>' };
@@ -70,7 +70,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'vram',
       description: 'Estimate local LLM VRAM & KV cache: /vram <paramsB> [quantBits=4.5] [ctxK=8] (zero tokens)',
-      input: '<paramsB> [bits] [ctxK]',
+      input: { hint: '<paramsB> [bits] [ctxK]' },
       handler: async (inv) => {
         const [p, b = '4.5', c = '8'] = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (!p) return { kind: 'error', text: 'Usage: /vram <paramsB> [quantBits=4.5] [ctxK=8]' };

@@ -50,7 +50,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'sla',
       description: 'Calculate daily, weekly, monthly & yearly SLA downtime error budget offline (zero tokens)',
-      input: '<uptime-pct>',
+      input: { hint: '<uptime-pct>' },
       handler: async (inv) => {
         try {
           const b = computeSlaBudget(inv?.rawInput || '99.9');
@@ -67,7 +67,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'backoff',
       description: 'Simulate exponential backoff + full/equal jitter retry delays offline (zero tokens)',
-      input: '[baseMs=200] [maxMs=10000] [attempts=6]',
+      input: { hint: '[baseMs=200] [maxMs=10000] [attempts=6]' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         const r = simulateBackoff({ baseMs: parts[0] || 200, maxMs: parts[1] || 10000, attempts: parts[2] || 6 });

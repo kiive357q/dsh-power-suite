@@ -2,8 +2,8 @@
   "package": "dsh-sql-ddl-erd",
   "version": "0.1.0",
   "dsh": ">=0.2.2-rc.5 <0.3.0",
-  "serverBytes": 6042,
+  "serverBytes": 6049,
   "clientBytes": 11396,
   "minified": true,
-  "built": "2026-12-14T14:39:59.790Z"
+  "built": "2026-12-27T07:37:33.792Z"
 }

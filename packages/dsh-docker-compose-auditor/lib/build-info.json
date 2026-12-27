@@ -2,8 +2,8 @@
   "package": "dsh-docker-compose-auditor",
   "version": "0.1.0",
   "dsh": ">=0.2.2-rc.5 <0.3.0",
-  "serverBytes": 6640,
+  "serverBytes": 6647,
   "clientBytes": 12052,
   "minified": true,
-  "built": "2026-12-14T14:39:59.318Z"
+  "built": "2026-12-27T07:37:33.635Z"
 }

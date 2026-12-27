@@ -39,7 +39,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'port-info',
       description: 'Lookup standard developer, database, cloud & local AI ports offline (zero tokens)',
-      input: '<port-or-keyword>',
+      input: { hint: '<port-or-keyword>' },
       handler: async (inv) => {
         const q = String(inv?.rawInput ?? '').trim();
         const hits = searchPorts(q);
@@ -52,7 +52,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'fw-rule',
       description: 'Generate Linux UFW, Windows PowerShell firewall & port-owner diagnostic commands (zero tokens)',
-      input: '<port> [proto=tcp] [sourceCidr=0.0.0.0/0]',
+      input: { hint: '<port> [proto=tcp] [sourceCidr=0.0.0.0/0]' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (!parts.length) return { kind: 'error', text: 'Usage: /fw-rule 8000 tcp 192.168.1.0/24' };

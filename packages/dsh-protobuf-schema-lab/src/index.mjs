@@ -58,7 +58,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'proto-inspect',
       description: 'Inspect a local .proto schema for messages, gRPC RPCs, tag collisions & TypeScript interfaces (zero tokens)',
-      input: '<schema.proto>',
+      input: { hint: '<schema.proto>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /proto-inspect <schema.proto>' };

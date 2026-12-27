@@ -57,7 +57,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'rag-chunks',
       description: 'Simulate RAG chunking on a local Markdown/text file offline (zero tokens)',
-      input: '<file.md> [chunkChars=500] [overlap=60]',
+      input: { hint: '<file.md> [chunkChars=500] [overlap=60]' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (!parts.length) return { kind: 'error', text: 'Usage: /rag-chunks <doc.md> [chunkChars=500] [overlap=60]' };

@@ -2,8 +2,8 @@
   "package": "dsh-snippet-runner",
   "version": "0.1.0",
   "dsh": ">=0.2.2-rc.5 <0.3.0",
-  "serverBytes": 6929,
+  "serverBytes": 6936,
   "clientBytes": 8963,
   "minified": true,
-  "built": "2026-12-14T14:39:59.810Z"
+  "built": "2026-12-27T07:37:33.786Z"
 }

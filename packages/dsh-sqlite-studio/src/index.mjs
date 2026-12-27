@@ -70,7 +70,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'sqlite-schema',
       description: 'Inspect tables, row counts, and columns of a local SQLite DB (zero tokens)',
-      input: '<db-path>',
+      input: { hint: '<db-path>' },
       handler: async (inv) => {
         const db = String(inv?.rawInput ?? '').trim() || process.env.DSH_SQLITE_DEFAULT_DB || '';
         if (!db) return { kind: 'error', text: 'Usage: /sqlite-schema <path/to/file.db>' };
@@ -87,7 +87,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'sql',
       description: 'Run a read-only SQL query: /sql <db-path> :: <SELECT ...>',
-      input: '<db-path> :: <SELECT ...>',
+      input: { hint: '<db-path> :: <SELECT ...>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         const m = /^(.+?)\s*::\s*([\s\S]+)$/.exec(raw);

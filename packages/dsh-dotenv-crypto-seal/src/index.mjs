@@ -31,7 +31,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'seal-file',
       description: 'Encrypt a local config file with AES-256-GCM into a .seal envelope (zero echo, zero tokens)',
-      input: '<input-file> <output.seal> <passphrase>',
+      input: { hint: '<input-file> <output.seal> <passphrase>' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (parts.length < 3) return { kind: 'error', text: 'Usage: /seal-file <.env> <.env.seal> <passphrase(>=8chars)>' };
@@ -50,7 +50,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'unseal-file',
       description: 'Decrypt a .seal AES-256-GCM envelope directly to a local file without echoing secrets to chat (zero tokens)',
-      input: '<input.seal> <output-file> <passphrase>',
+      input: { hint: '<input.seal> <output-file> <passphrase>' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (parts.length < 3) return { kind: 'error', text: 'Usage: /unseal-file <.env.seal> <.env.restored> <passphrase>' };

@@ -65,7 +65,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'hash',
       description: 'Compute SHA-256 and SHA-512 digests offline (zero tokens)',
-      input: '<text>',
+      input: { hint: '<text>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '');
         if (!raw) return { kind: 'error', text: 'Usage: /hash <text>' };
@@ -77,7 +77,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'gen-secret',
       description: 'Generate a CSPRNG secret: /gen-secret [password|uuid|hex|base64url] [length]',
-      input: '[password|uuid|hex|base64url] [length]',
+      input: { hint: '[password|uuid|hex|base64url] [length]' },
       handler: async (inv) => {
         const [kind = 'password', lenRaw] = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         const s = generateSecret({ kind, length: lenRaw ? Number(lenRaw) : undefined });
@@ -88,7 +88,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'b64',
       description: 'Base64 encode/decode offline: /b64 <enc|dec> <text>',
-      input: '<enc|dec> <text>',
+      input: { hint: '<enc|dec> <text>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         const sp = raw.indexOf(' ');

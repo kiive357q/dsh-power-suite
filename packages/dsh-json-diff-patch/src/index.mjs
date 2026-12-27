@@ -60,7 +60,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'json-diff',
       description: 'Semantic JSON diff of two local JSON files (outputs RFC 6902 Patch, zero tokens)',
-      input: '<fileA.json> <fileB.json>',
+      input: { hint: '<fileA.json> <fileB.json>' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         if (parts.length < 2) return { kind: 'error', text: 'Usage: /json-diff <fileA.json> <fileB.json>' };

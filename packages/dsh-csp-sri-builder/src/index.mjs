@@ -62,7 +62,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'sri',
       description: 'Compute Subresource Integrity (sha256/sha384/sha512) hashes for a local file or text (zero tokens)',
-      input: '<file-or-text>',
+      input: { hint: '<file-or-text>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         if (!raw) return { kind: 'error', text: 'Usage: /sri <asset.js|inline-content>' };
@@ -83,7 +83,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'csp-audit',
       description: 'Audit a Content-Security-Policy header string for XSS bypasses offline (zero tokens)',
-      input: '<csp-policy>',
+      input: { hint: '<csp-policy>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         if (!raw) return { kind: 'error', text: "Usage: /csp-audit default-src 'self'; object-src 'none'" };

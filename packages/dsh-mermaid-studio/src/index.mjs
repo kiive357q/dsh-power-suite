@@ -67,7 +67,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'mermaid-check',
       description: 'Validate Mermaid diagram syntax & catch unquoted labels or unbalanced subgraphs (zero tokens)',
-      input: '<mermaid-code>',
+      input: { hint: '<mermaid-code>' },
       handler: async (inv) => {
         const code = String(inv?.rawInput ?? '').trim();
         if (!code) return { kind: 'error', text: 'Usage: /mermaid-check flowchart LR\\nA --> B' };

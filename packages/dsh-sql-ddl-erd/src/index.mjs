@@ -63,7 +63,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'ddl-erd',
       description: 'Generate a Mermaid erDiagram & TypeScript DTOs from a local SQL schema file offline (zero tokens)',
-      input: '<schema.sql>',
+      input: { hint: '<schema.sql>' },
       handler: async (inv) => {
         const file = String(inv?.rawInput ?? '').trim();
         if (!file) return { kind: 'error', text: 'Usage: /ddl-erd <schema.sql>' };

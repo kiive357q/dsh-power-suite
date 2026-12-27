@@ -60,7 +60,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'branch-name',
       description: 'Generate a clean Conventional Git branch name & git switch command offline (zero tokens)',
-      input: '<type> <title>',
+      input: { hint: '<type> <title>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         const sp = raw.search(/\s/);
@@ -75,7 +75,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'commit-lint',
       description: 'Validate a commit message against Conventional Commits 1.0.0 rules offline (zero tokens)',
-      input: '<commit-message>',
+      input: { hint: '<commit-message>' },
       handler: async (inv) => {
         const raw = String(inv?.rawInput ?? '').trim();
         if (!raw) return { kind: 'error', text: 'Usage: /commit-lint feat(router): add retry jitter' };

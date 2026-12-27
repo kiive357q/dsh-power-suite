@@ -61,7 +61,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'http-code',
       description: 'Lookup RFC HTTP status codes by number or keyword offline (zero tokens)',
-      input: '<code-or-keyword>',
+      input: { hint: '<code-or-keyword>' },
       handler: async (inv) => {
         const q = String(inv?.rawInput ?? '').trim();
         const matches = lookupHttpStatus(q);
@@ -76,7 +76,7 @@ export async function apply(ctx) {
     cmdCtx.effect(() => commands.register({
       name: 'cors-gen',
       description: 'Generate RFC-compliant CORS response headers with credentials validation (zero tokens)',
-      input: '<origin> [methods=GET,POST,OPTIONS]',
+      input: { hint: '<origin> [methods=GET,POST,OPTIONS]' },
       handler: async (inv) => {
         const parts = String(inv?.rawInput ?? '').trim().split(/\s+/).filter(Boolean);
         const origin = parts[0] || 'https://app.example.com';

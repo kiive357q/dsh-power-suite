@@ -2,15 +2,15 @@
   "suite": "dsh-power-suite",
   "version": "2.0.0",
   "dshEngine": ">=0.2.2-rc.5 <0.3.0",
-  "generatedAt": "2026-12-14T14:45:45.154Z",
+  "generatedAt": "2026-12-27T07:37:33.958Z",
   "totals": {
     "plugins": 76,
     "slashCommands": 127,
     "httpRoutes": 77,
     "domainEditions": 6,
-    "serverJsBytes": 426546,
+    "serverJsBytes": 427370,
     "clientJsBytes": 859737,
-    "totalMinifiedJsBytes": 1286283,
+    "totalMinifiedJsBytes": 1287107,
     "manifestErrors": 0,
     "collisions": 0
   },
@@ -153,9 +153,9 @@
         "triggerOrder": 11
       },
       "bundleBytes": {
-        "server": 3898,
+        "server": 3912,
         "client": 9475,
-        "total": 13373
+        "total": 13387
       },
       "description": "Offline SRE reliability workbench: exponential backoff + full/equal jitter simulator, token-bucket burst planner & SLA error-budget downtime calculator (/sla, /backoff) for DeepSeek Harness."
     },
@@ -177,9 +177,9 @@
         "triggerOrder": 47
       },
       "bundleBytes": {
-        "server": 6424,
+        "server": 6438,
         "client": 12372,
-        "total": 18796
+        "total": 18810
       },
       "description": "Offline CJK-aware Unicode/ASCII box banner, flow pipeline, directory tree & box-table diagram renderer for PRs and code comments (/ascii-box, /ascii-flow) for DeepSeek Harness."
     },
@@ -200,9 +200,9 @@
         "triggerOrder": 12
       },
       "bundleBytes": {
-        "server": 4146,
+        "server": 4153,
         "client": 10167,
-        "total": 14313
+        "total": 14320
       },
       "description": "Offline multi-language (JS/TS/Python/Go/Rust) cyclomatic complexity, nesting depth, SLOC/comment ratio & TODO/FIXME debt scanner (/code-health) for DeepSeek Harness."
     },
@@ -224,9 +224,9 @@
         "triggerOrder": 36
       },
       "bundleBytes": {
-        "server": 4591,
+        "server": 4605,
         "client": 10909,
-        "total": 15500
+        "total": 15514
       },
       "description": "Offline xxd-style UTF-8 Hex Dump inspector, HTML entity encoder/decoder & Data-URI builder/decoder (/hexdump, /html-esc) for DeepSeek Harness."
     },
@@ -248,9 +248,9 @@
         "triggerOrder": 65
       },
       "bundleBytes": {
-        "server": 5803,
+        "server": 5817,
         "client": 11541,
-        "total": 17344
+        "total": 17358
       },
       "description": "Offline BibTeX parser, duplicate-key & missing-field linter, and APA / IEEE / GB/T 7714 citation formatter for DeepSeek Harness (/bib-check, /bib-cite)."
     },
@@ -272,9 +272,9 @@
         "triggerOrder": 37
       },
       "bundleBytes": {
-        "server": 3748,
+        "server": 3762,
         "client": 10406,
-        "total": 14154
+        "total": 14168
       },
       "description": "Offline identifier case converter (camel, Pascal, snake, SCREAMING_SNAKE, kebab, dot, Title, slug) & multiline sort/dedupe/trim workbench (/case, /dedupe-lines) for DeepSeek Harness."
     },
@@ -296,9 +296,9 @@
         "triggerOrder": 5
       },
       "bundleBytes": {
-        "server": 7975,
+        "server": 7982,
         "client": 8742,
-        "total": 16717
+        "total": 16724
       },
       "description": "Zero-dependency Conventional Commits parser, automatic Semver bumper, and Markdown / GitHub Release Notes generator for DeepSeek Harness (/changelog, /next-version)."
     },
@@ -320,9 +320,9 @@
         "triggerOrder": 8
       },
       "bundleBytes": {
-        "server": 6319,
+        "server": 6333,
         "client": 11775,
-        "total": 18094
+        "total": 18108
       },
       "description": "Offline scientific chemistry & buffer workbench: IUPAC molar mass, nested/hydrate formula stoichiometry, elemental mass-% composition & solution molarity/dilution calculator (/mol-mass, /molarity) for DeepSeek Harness."
     },
@@ -344,9 +344,9 @@
         "triggerOrder": 59
       },
       "bundleBytes": {
-        "server": 4557,
+        "server": 4571,
         "client": 11571,
-        "total": 16128
+        "total": 16142
       },
       "description": "Offline IPv4 CIDR subnet calculator (network, broadcast, mask, usable hosts, IP membership) and interactive Unix chmod octal/symbolic calculator for DeepSeek Harness (/cidr, /chmod)."
     },
@@ -368,9 +368,9 @@
         "triggerOrder": 69
       },
       "bundleBytes": {
-        "server": 4621,
+        "server": 4635,
         "client": 12274,
-        "total": 16895
+        "total": 16909
       },
       "description": "Offline HEX/RGB/HSL color converter, WCAG 2.1 AA/AAA contrast checker, 10-step palette scale generator, and CSS/Tailwind token exporter for DeepSeek Harness (/contrast, /palette)."
     },
@@ -391,9 +391,9 @@
         "triggerOrder": 35
       },
       "bundleBytes": {
-        "server": 4488,
+        "server": 4495,
         "client": 11523,
-        "total": 16011
+        "total": 16018
       },
       "description": "Offline hardened Linux systemd .service/.timer unit generator & Windows PowerShell Register-ScheduledTask script builder (/systemd-gen) for DeepSeek Harness."
     },
@@ -416,9 +416,9 @@
         "triggerOrder": 73
       },
       "bundleBytes": {
-        "server": 5211,
+        "server": 5232,
         "client": 10759,
-        "total": 15970
+        "total": 15991
       },
       "description": "Offline SHA-256/512, HMAC, Base64/Base64URL, Hex, URL codec, UUID v4 & CSPRNG password generator with entropy meter for DeepSeek Harness (/hash, /gen-secret, /b64)."
     },
@@ -440,9 +440,9 @@
         "triggerOrder": 19
       },
       "bundleBytes": {
-        "server": 5306,
+        "server": 5320,
         "client": 10773,
-        "total": 16079
+        "total": 16093
       },
       "description": "Offline Content-Security-Policy (CSP) directive builder/auditor & Subresource Integrity (SRI sha256/sha384/sha512) hash generator (/sri, /csp-audit) for DeepSeek Harness."
     },
@@ -464,9 +464,9 @@
         "triggerOrder": 24
       },
       "bundleBytes": {
-        "server": 4389,
+        "server": 4403,
         "client": 11584,
-        "total": 15973
+        "total": 15987
       },
       "description": "Offline CSS Flexbox/Grid interactive code + Tailwind generator & fluid clamp() viewport typography/spacing calculator (/css-clamp, /px-rem) for DeepSeek Harness."
     },
@@ -488,9 +488,9 @@
         "triggerOrder": 68
       },
       "bundleBytes": {
-        "server": 4874,
+        "server": 4888,
         "client": 12034,
-        "total": 16908
+        "total": 16922
       },
       "description": "Offline RFC 4180 CSV/TSV explorer with column statistics (min/max/mean/sum), sorting, filtering, and Markdown/JSON export for DeepSeek Harness (/csv-md, /csv-stats)."
     },
@@ -512,9 +512,9 @@
         "triggerOrder": 41
       },
       "bundleBytes": {
-        "server": 6298,
+        "server": 6305,
         "client": 11669,
-        "total": 17967
+        "total": 17974
       },
       "description": "Offline cURL command parser & multi-language HTTP client generator for JS fetch(), Python httpx, Go net/http & PowerShell Invoke-RestMethod (/curl-fetch, /curl-py) for DeepSeek Harness."
     },
@@ -535,9 +535,9 @@
         "triggerOrder": 57
       },
       "bundleBytes": {
-        "server": 4044,
+        "server": 4051,
         "client": 8221,
-        "total": 12265
+        "total": 12272
       },
       "description": "Offline dependency & OSS license auditor (reads package.json/node_modules & pyproject.toml, classifies permissive vs copyleft licenses, exports Markdown SBOM, /license-audit) for DeepSeek Harness."
     },
@@ -559,9 +559,9 @@
         "triggerOrder": 10
       },
       "bundleBytes": {
-        "server": 4728,
+        "server": 4742,
         "client": 10502,
-        "total": 15230
+        "total": 15244
       },
       "description": "Offline DNS email & domain security studio: RFC 7208 SPF 10-lookup & +all auditor, DMARC TXT policy builder & CAA TLS record composer (/spf-check, /dmarc-gen) for DeepSeek Harness."
     },
@@ -582,9 +582,9 @@
         "triggerOrder": 38
       },
       "bundleBytes": {
-        "server": 6640,
+        "server": 6647,
         "client": 12052,
-        "total": 18692
+        "total": 18699
       },
       "description": "Offline docker-compose.yml / compose.yaml topology inspector, host port-collision & circular depends_on detector, and container security auditor (/compose-audit) for DeepSeek Harness."
     },
@@ -605,9 +605,9 @@
         "triggerOrder": 60
       },
       "bundleBytes": {
-        "server": 5026,
+        "server": 5033,
         "client": 11400,
-        "total": 16426
+        "total": 16433
       },
       "description": "Offline Dockerfile security & image-size best-practice static auditor (10 deterministic rules, 0-100 score, multi-stage & non-root checks, /docker-audit) for DeepSeek Harness."
     },
@@ -629,9 +629,9 @@
         "triggerOrder": 13
       },
       "bundleBytes": {
-        "server": 4149,
+        "server": 4163,
         "client": 8688,
-        "total": 12837
+        "total": 12851
       },
       "description": "Offline WebCrypto PBKDF2-SHA256 (210k iter) + AES-256-GCM authenticated config/snippet sealer for safe encrypted team handoffs (/seal-file, /unseal-file) for DeepSeek Harness."
     },
@@ -653,9 +653,9 @@
         "triggerOrder": 66
       },
       "bundleBytes": {
-        "server": 4946,
+        "server": 4960,
         "client": 8089,
-        "total": 13035
+        "total": 13049
       },
       "description": "Zero-leak .env structure auditor & safe .env.example template generator for DeepSeek Harness (detects duplicate/empty keys, masks secrets with typed placeholders, /gen-env-example, /env-keys)."
     },
@@ -676,9 +676,9 @@
         "triggerOrder": 56
       },
       "bundleBytes": {
-        "server": 3519,
+        "server": 3526,
         "client": 7803,
-        "total": 11322
+        "total": 11329
       },
       "description": "Offline Git 12-week SVG contribution heatmap, top contributors, weekday cadence, and zero-token /git-stats analytics for DeepSeek Harness."
     },
@@ -700,9 +700,9 @@
         "triggerOrder": 23
       },
       "bundleBytes": {
-        "server": 4610,
+        "server": 4624,
         "client": 10431,
-        "total": 15041
+        "total": 15055
       },
       "description": "Offline Git branch name generator, Conventional Commits 1.0.0 linter & Pull Request Markdown checklist builder (/branch-name, /commit-lint) for DeepSeek Harness."
     },
@@ -723,9 +723,9 @@
         "triggerOrder": 29
       },
       "bundleBytes": {
-        "server": 4867,
+        "server": 4874,
         "client": 9980,
-        "total": 14847
+        "total": 14854
       },
       "description": "Offline GitHub Actions workflow YAML security & reliability auditor (script injection, pwn-request, unpinned SHA actions, permissions, timeout-minutes, /gha-audit) for DeepSeek Harness."
     },
@@ -747,9 +747,9 @@
         "triggerOrder": 49
       },
       "bundleBytes": {
-        "server": 5849,
+        "server": 5863,
         "client": 10734,
-        "total": 16583
+        "total": 16597
       },
       "description": "Offline .gitignore template composer (Node, Python, Rust, Go, Docker, AI/ML, OS/IDE) & pattern rule matcher with negation/globstar trace (/gi-compose, /gi-test) for DeepSeek Harness."
     },
@@ -770,9 +770,9 @@
         "triggerOrder": 52
       },
       "bundleBytes": {
-        "server": 8229,
+        "server": 8236,
         "client": 13901,
-        "total": 22130
+        "total": 22137
       },
       "description": "Offline GraphQL SDL parser, type/operation explorer, unresolved-type linter & runnable query/mutation skeleton generator (/gql-types) for DeepSeek Harness."
     },
@@ -793,9 +793,9 @@
         "triggerOrder": 14
       },
       "bundleBytes": {
-        "server": 4263,
+        "server": 4270,
         "client": 10396,
-        "total": 14659
+        "total": 14666
       },
       "description": "Offline HTTP Archive (.har) slowest-request & payload analyzer + cookie/Authorization/token privacy sanitizer for safe bug-report sharing (/har-summary) for DeepSeek Harness."
     },
@@ -817,9 +817,9 @@
         "triggerOrder": 70
       },
       "bundleBytes": {
-        "server": 5454,
+        "server": 5461,
         "client": 8349,
-        "total": 13803
+        "total": 13810
       },
       "description": "Concurrent local dev-service & AI endpoint health monitor with latency tracking, SSRF guard, persistent target list, and /probe & /services-health commands for DeepSeek Harness."
     },
@@ -841,9 +841,9 @@
         "triggerOrder": 48
       },
       "bundleBytes": {
-        "server": 8868,
+        "server": 8882,
         "client": 16504,
-        "total": 25372
+        "total": 25386
       },
       "description": "Offline RFC HTTP status code reference, response security header auditor (0-100 grade) & CORS/Cache-Control builder (/http-code, /cors-gen) for DeepSeek Harness."
     },
@@ -865,9 +865,9 @@
         "triggerOrder": 7
       },
       "bundleBytes": {
-        "server": 5340,
+        "server": 5354,
         "client": 10785,
-        "total": 16125
+        "total": 16139
       },
       "description": "Offline CLDR & Intl localization workbench: multi-locale currency/compact formatter, 6-category PluralRules explorer & ICU MessageFormat plural completeness auditor (/intl-fmt, /cldr-plural) for DeepSeek Harness."
     },
@@ -888,9 +888,9 @@
         "triggerOrder": 55
       },
       "bundleBytes": {
-        "server": 3625,
+        "server": 3632,
         "client": 9369,
-        "total": 12994
+        "total": 13001
       },
       "description": "Semantic deep JSON diff and RFC 6902 JSON Patch generator (order-independent object diff, JSON Pointer escaping, /json-diff) for DeepSeek Harness."
     },
@@ -912,9 +912,9 @@
         "triggerOrder": 31
       },
       "bundleBytes": {
-        "server": 4500,
+        "server": 4514,
         "client": 9398,
-        "total": 13898
+        "total": 13912
       },
       "description": "Offline JSONL / NDJSON validator, LLM SFT chat-dataset auditor (role stats & token estimates), field extractor & JSONL <-> JSON Array converter (/jsonl-check, /jsonl-sample) for DeepSeek Harness."
     },
@@ -937,9 +937,9 @@
         "triggerOrder": 4
       },
       "bundleBytes": {
-        "server": 9982,
+        "server": 10003,
         "client": 14930,
-        "total": 24912
+        "total": 24933
       },
       "description": "Offline JSON formatter/key-sorter, safe JSONPath query engine, TypeScript interface & JSON Schema generator, and JSON-to-YAML converter for DeepSeek Harness (/json-fmt, /json-ts, /json-path)."
     },
@@ -960,9 +960,9 @@
         "triggerOrder": 21
       },
       "bundleBytes": {
-        "server": 4274,
+        "server": 4281,
         "client": 9815,
-        "total": 14089
+        "total": 14096
       },
       "description": "Offline LaTeX & Markdown-math delimiter/environment/brace/left-right balance linter & scientific macro cheat workbench (/latex-lint) for DeepSeek Harness."
     },
@@ -983,9 +983,9 @@
         "triggerOrder": 33
       },
       "bundleBytes": {
-        "server": 7850,
+        "server": 7857,
         "client": 14289,
-        "total": 22139
+        "total": 22146
       },
       "description": "Offline SPDX Open-Source LICENSE text & multi-language source-file SPDX header generator (MIT, Apache-2.0, BSD-3-Clause, ISC, MPL-2.0, GPL-3.0, Unlicense, /spdx) for DeepSeek Harness."
     },
@@ -1006,9 +1006,9 @@
         "triggerOrder": 72
       },
       "bundleBytes": {
-        "server": 4188,
+        "server": 4195,
         "client": 8456,
-        "total": 12644
+        "total": 12651
       },
       "description": "Fast O(1) tail-seek local log & JSONL viewer with ERROR/WARN/INFO filtering, live auto-refresh, secret redaction, and zero-token /tail-log command for DeepSeek Harness."
     },
@@ -1029,9 +1029,9 @@
         "triggerOrder": 43
       },
       "bundleBytes": {
-        "server": 4676,
+        "server": 4683,
         "client": 8721,
-        "total": 13397
+        "total": 13404
       },
       "description": "Offline read-only project task & script catalog for package.json, Makefile, justfile & pyproject.toml with dependency trace and copyable commands (/tasks) for DeepSeek Harness."
     },
@@ -1053,9 +1053,9 @@
         "triggerOrder": 71
       },
       "bundleBytes": {
-        "server": 6889,
+        "server": 6903,
         "client": 13811,
-        "total": 20700
+        "total": 20714
       },
       "description": "Zero-CDN XSS-safe offline Markdown previewer, automatic TOC outline extractor, reading-time estimator, and standalone HTML exporter for DeepSeek Harness (/md-toc, /md-stats)."
     },
@@ -1077,9 +1077,9 @@
         "triggerOrder": 27
       },
       "bundleBytes": {
-        "server": 5070,
+        "server": 5084,
         "client": 10815,
-        "total": 15885
+        "total": 15899
       },
       "description": "Offline CJK-aligned GFM Markdown table formatter, column sorter, transposer & Markdown -> LaTeX booktabs / JSON / CSV converter (/md-table-fmt, /md-table-latex) for DeepSeek Harness."
     },
@@ -1101,9 +1101,9 @@
         "triggerOrder": 42
       },
       "bundleBytes": {
-        "server": 8354,
+        "server": 8368,
         "client": 14807,
-        "total": 23161
+        "total": 23175
       },
       "description": "Offline safe recursive-descent scientific calculator (zero eval), descriptive statistics (mean/median/stdDev/IQR/P95/P99) & matrix transpose/determinant workbench (/calc, /stats) for DeepSeek Harness."
     },
@@ -1124,9 +1124,9 @@
         "triggerOrder": 16
       },
       "bundleBytes": {
-        "server": 4402,
+        "server": 4409,
         "client": 10290,
-        "total": 14692
+        "total": 14699
       },
       "description": "Offline Model Context Protocol (mcpServers) JSON config validator, hardcoded-secret guard, Windows cmd /c npx checker & sanitized template exporter (/mcp-lint) for DeepSeek Harness."
     },
@@ -1147,9 +1147,9 @@
         "triggerOrder": 77
       },
       "bundleBytes": {
-        "server": 9845,
+        "server": 9852,
         "client": 14811,
-        "total": 24656
+        "total": 24663
       },
       "description": "Offline Mermaid syntax linter, zero-CDN pure-SVG flowchart & sequence previewer, 8 engineering diagram templates, and /mermaid-check command for DeepSeek Harness."
     },
@@ -1172,9 +1172,9 @@
         "triggerOrder": 53
       },
       "bundleBytes": {
-        "server": 6529,
+        "server": 6536,
         "client": 12331,
-        "total": 18860
+        "total": 18867
       },
       "description": "Deterministic seeded offline mock dataset generator with JSON, RFC 4180 CSV & SQL INSERT exports (/mock-json, /mock-csv, /mock-sql) for DeepSeek Harness."
     },
@@ -1196,9 +1196,9 @@
         "triggerOrder": 15
       },
       "bundleBytes": {
-        "server": 6700,
+        "server": 6714,
         "client": 11478,
-        "total": 18178
+        "total": 18192
       },
       "description": "Offline developer, database, observability & local AI port atlas (Ollama, vLLM, Qdrant, Postgres, Redis, Vite, Prometheus) + cross-OS firewall rule builder (/port-info, /fw-rule) for DeepSeek Harness."
     },
@@ -1220,9 +1220,9 @@
         "triggerOrder": 34
       },
       "bundleBytes": {
-        "server": 4724,
+        "server": 4738,
         "client": 10970,
-        "total": 15694
+        "total": 15708
       },
       "description": "Offline production Nginx & Caddy reverse-proxy config generator with WebSocket, AI/LLM SSE unbuffered streaming & TLS security presets (/nginx-proxy, /caddy-proxy) for DeepSeek Harness."
     },
@@ -1244,9 +1244,9 @@
         "triggerOrder": 18
       },
       "bundleBytes": {
-        "server": 3776,
+        "server": 3774,
         "client": 9470,
-        "total": 13246
+        "total": 13244
       },
       "description": "Offline OAuth 2.1 RFC 7636 PKCE S256 verifier/challenge generator, authorization URL builder & OIDC claims auditor (/pkce, /oauth-url) for DeepSeek Harness."
     },
@@ -1267,9 +1267,9 @@
         "triggerOrder": 58
       },
       "bundleBytes": {
-        "server": 4021,
+        "server": 4028,
         "client": 12450,
-        "total": 16471
+        "total": 16478
       },
       "description": "Offline OpenAPI 3.x & Swagger 2.0 JSON spec explorer with endpoint search, parameter inspector, and one-click cURL / fetch snippet generator for DeepSeek Harness (/openapi-list)."
     },
@@ -1291,9 +1291,9 @@
         "triggerOrder": 9
       },
       "bundleBytes": {
-        "server": 9023,
+        "server": 9037,
         "client": 13777,
-        "total": 22800
+        "total": 22814
       },
       "description": "Offline Data Engineering storage & warehouse scan-cost estimator: Apache Arrow RAM, Parquet (Zstd/Snappy), CSV/JSONL footprint & BigQuery/Athena column-pruned cost calculator (/storage-est, /warehouse-cost) for DeepSeek Harness."
     },
@@ -1315,9 +1315,9 @@
         "triggerOrder": 6
       },
       "bundleBytes": {
-        "server": 7966,
+        "server": 7980,
         "client": 12613,
-        "total": 20579
+        "total": 20593
       },
       "description": "Offline DeepSeek Harness (0.2.2-rc.5+) plugin scaffold generator & manifest auditor: generates Cordis patch, Node ESM + CJS __ModuleLoader__ React bundles, slash commands & package.json validator (/dsh-init, /dsh-manifest-lint)."
     },
@@ -1338,9 +1338,9 @@
         "triggerOrder": 32
       },
       "bundleBytes": {
-        "server": 5207,
+        "server": 5214,
         "client": 11696,
-        "total": 16903
+        "total": 16910
       },
       "description": "Offline deterministic LLM prompt & output evaluation workbench with weighted rubric assertions (contains, forbidden, regex, valid_json, json_keys, length, code blocks) & Markdown scorecard (/eval-output) for DeepSeek Harness."
     },
@@ -1361,9 +1361,9 @@
         "triggerOrder": 22
       },
       "bundleBytes": {
-        "server": 3447,
+        "server": 3454,
         "client": 9524,
-        "total": 12971
+        "total": 12978
       },
       "description": "Offline LLM prompt token compactor that converts repetitive JSON object arrays into schema-once TOON/TSV notation & strips null/empty fields with exact token savings (/compact-json) for DeepSeek Harness."
     },
@@ -1384,9 +1384,9 @@
         "triggerOrder": 40
       },
       "bundleBytes": {
-        "server": 6091,
+        "server": 6098,
         "client": 11731,
-        "total": 17822
+        "total": 17829
       },
       "description": "Offline Protocol Buffers (.proto) parser, field-tag conflict & reserved-range linter, gRPC service explorer & TypeScript interface generator (/proto-inspect) for DeepSeek Harness."
     },
@@ -1407,9 +1407,9 @@
         "triggerOrder": 25
       },
       "bundleBytes": {
-        "server": 5415,
+        "server": 5422,
         "client": 11113,
-        "total": 16528
+        "total": 16535
       },
       "description": "Offline Python requirements.txt & pyproject.toml PEP 508 dependency pinning, PEP 503 duplicate, extra-index-url supply-chain auditor & uv migration generator (/py-deps) for DeepSeek Harness."
     },
@@ -1430,9 +1430,9 @@
         "triggerOrder": 17
       },
       "bundleBytes": {
-        "server": 3859,
+        "server": 3866,
         "client": 10515,
-        "total": 14374
+        "total": 14381
       },
       "description": "Offline RAG document chunking & overlap simulator (fixed-window, sentence-boundary & Markdown-heading splitters, token stats & JSONL export, /rag-chunks) for DeepSeek Harness."
     },
@@ -1454,9 +1454,9 @@
         "triggerOrder": 20
       },
       "bundleBytes": {
-        "server": 4154,
+        "server": 4168,
         "client": 9673,
-        "total": 13827
+        "total": 13841
       },
       "description": "Offline Redis RESP2/RESP3 wire-protocol encoder/decoder, production command safety linter & keyspace RAM overhead estimator (/redis-resp, /redis-mem) for DeepSeek Harness."
     },
@@ -1479,9 +1479,9 @@
         "triggerOrder": 78
       },
       "bundleBytes": {
-        "server": 9113,
+        "server": 9134,
         "client": 17559,
-        "total": 26672
+        "total": 26693
       },
       "description": "100% offline developer Swiss-Army lab for DeepSeek Harness: Regex debugger with capture groups, 5-field Cron next-10-runs evaluator, offline JWT decoder, Epoch/Base64/JSON tools, and /cron, /regex, /jwt commands."
     },
@@ -1503,9 +1503,9 @@
         "triggerOrder": 50
       },
       "bundleBytes": {
-        "server": 8271,
+        "server": 8285,
         "client": 13459,
-        "total": 21730
+        "total": 21744
       },
       "description": "Offline SemVer 2.0.0 parser, comparator, ^/~/hyphen/OR range evaluator, version sorter & bump calculator (/semver-check, /semver-sort) for DeepSeek Harness."
     },
@@ -1550,9 +1550,9 @@
         "triggerOrder": 74
       },
       "bundleBytes": {
-        "server": 6929,
+        "server": 6936,
         "client": 8963,
-        "total": 15892
+        "total": 15899
       },
       "description": "Isolated Node VM JavaScript scratchpad & reusable snippet runner with strict timeout, console capture, and zero-token /eval-js command for DeepSeek Harness."
     },
@@ -1573,9 +1573,9 @@
         "triggerOrder": 28
       },
       "bundleBytes": {
-        "server": 6042,
+        "server": 6049,
         "client": 11396,
-        "total": 17438
+        "total": 17445
       },
       "description": "Offline SQL CREATE TABLE DDL parser that generates Mermaid erDiagram code & TypeScript DTO interfaces with PK/FK relation detection (/ddl-erd) for DeepSeek Harness."
     },
@@ -1597,9 +1597,9 @@
         "triggerOrder": 61
       },
       "bundleBytes": {
-        "server": 5330,
+        "server": 5344,
         "client": 11090,
-        "total": 16420
+        "total": 16434
       },
       "description": "Offline SQL pretty-formatter, minifier, and destructive-query safety linter (flags missing WHERE on UPDATE/DELETE, DROP/TRUNCATE, SELECT *) for DeepSeek Harness (/sql-fmt, /sql-lint)."
     },
@@ -1621,9 +1621,9 @@
         "triggerOrder": 79
       },
       "bundleBytes": {
-        "server": 6536,
+        "server": 6550,
         "client": 9567,
-        "total": 16103
+        "total": 16117
       },
       "description": "Zero-dependency local SQLite explorer, schema inspector, and read-only SQL query studio for DeepSeek Harness powered by Node 22 native node:sqlite (/sql & /sqlite-schema)."
     },
@@ -1645,9 +1645,9 @@
         "triggerOrder": 30
       },
       "bundleBytes": {
-        "server": 4860,
+        "server": 4874,
         "client": 10860,
-        "total": 15720
+        "total": 15734
       },
       "description": "Offline OpenSSH config parser, MITM/ForwardAgent security auditor & SSH port-forwarding tunnel command builder (/ssh-audit, /ssh-tunnel) for DeepSeek Harness."
     },
@@ -1668,9 +1668,9 @@
         "triggerOrder": 39
       },
       "bundleBytes": {
-        "server": 4578,
+        "server": 4585,
         "client": 9679,
-        "total": 14257
+        "total": 14264
       },
       "description": "Offline PEM & X.509 TLS certificate inspector (subject, issuer, expiry countdown, SANs, SHA-256 fingerprint, public key details & private-key leak guard, /cert-info) for DeepSeek Harness."
     },
@@ -1692,9 +1692,9 @@
         "triggerOrder": 64
       },
       "bundleBytes": {
-        "server": 4515,
+        "server": 4529,
         "client": 10905,
-        "total": 15420
+        "total": 15434
       },
       "description": "Offline SVG XSS sanitizer, size optimizer, Base64 Data-URI encoder, and React JSX component converter for DeepSeek Harness (/svg-jsx, /svg-clean)."
     },
@@ -1715,9 +1715,9 @@
         "triggerOrder": 67
       },
       "bundleBytes": {
-        "server": 4436,
+        "server": 4443,
         "client": 10346,
-        "total": 14782
+        "total": 14789
       },
       "description": "Zero-Git offline LCS text & file diff comparator with similarity score, whitespace-ignore toggle, unified patch export, and /text-diff command for DeepSeek Harness."
     },
@@ -1739,9 +1739,9 @@
         "triggerOrder": 46
       },
       "bundleBytes": {
-        "server": 5050,
+        "server": 5064,
         "client": 11861,
-        "total": 16911
+        "total": 16925
       },
       "description": "Offline IANA multi-timezone world clock, Unix epoch/ISO-8601/RFC-2822 converter & 24h cross-region meeting overlap planner (/tz, /tz-overlap) for DeepSeek Harness."
     },
@@ -1762,9 +1762,9 @@
         "triggerOrder": 62
       },
       "bundleBytes": {
-        "server": 5766,
+        "server": 5773,
         "client": 11688,
-        "total": 17454
+        "total": 17461
       },
       "description": "Offline zero-dependency TOML / INI to JSON bidirectional converter and config linter (pyproject.toml, Cargo.toml, wrangler.toml) for DeepSeek Harness (/toml-json)."
     },
@@ -1785,9 +1785,9 @@
         "triggerOrder": 26
       },
       "bundleBytes": {
-        "server": 4991,
+        "server": 4998,
         "client": 10955,
-        "total": 15946
+        "total": 15953
       },
       "description": "Offline JSONC-tolerant tsconfig.json strictness, ESM moduleResolution & modern TypeScript compilerOptions auditor (0-100 score, /ts-audit) for DeepSeek Harness."
     },
@@ -1809,9 +1809,9 @@
         "triggerOrder": 54
       },
       "bundleBytes": {
-        "server": 7932,
+        "server": 7946,
         "client": 15230,
-        "total": 23162
+        "total": 23176
       },
       "description": "Offline Unicode codepoint/Trojan-Source/invisible-char inspector and i18n JSON locale key & placeholder diff workbench (/unicode-inspect, /i18n-diff) for DeepSeek Harness."
     },
@@ -1833,9 +1833,9 @@
         "triggerOrder": 63
       },
       "bundleBytes": {
-        "server": 4924,
+        "server": 4938,
         "client": 13642,
-        "total": 18566
+        "total": 18580
       },
       "description": "Offline developer number base (BigInt DEC/HEX/BIN/OCT), storage unit (SI & IEC), and LLM VRAM + KV-cache memory estimator for DeepSeek Harness (/radix, /vram)."
     },
@@ -1857,9 +1857,9 @@
         "triggerOrder": 44
       },
       "bundleBytes": {
-        "server": 3849,
+        "server": 3863,
         "client": 10296,
-        "total": 14145
+        "total": 14159
       },
       "description": "Offline RFC 3986 URL breakdown inspector, query param editor/sorter, tracker/UTM stripper & punycode/credential guard (/url-parse, /url-clean) for DeepSeek Harness."
     },
@@ -1882,9 +1882,9 @@
         "triggerOrder": 75
       },
       "bundleBytes": {
-        "server": 5604,
+        "server": 5618,
         "client": 12067,
-        "total": 17671
+        "total": 17685
       },
       "description": "Local ephemeral HTTP webhook receiver, payload/header inspector, HMAC-SHA256 signature verifier, and cURL replay generator built into DeepSeek Harness (/webhook-url, /webhook-recent)."
     },
@@ -1906,9 +1906,9 @@
         "triggerOrder": 51
       },
       "bundleBytes": {
-        "server": 6657,
+        "server": 6671,
         "client": 11395,
-        "total": 18052
+        "total": 18066
       },
       "description": "Offline XML/HTML well-formedness linter, pretty-printer, tag/depth analyzer & XML-to-JSON tree converter (/xml-fmt, /xml-stats) for DeepSeek Harness."
     },
@@ -1929,9 +1929,9 @@
         "triggerOrder": 45
       },
       "bundleBytes": {
-        "server": 6867,
+        "server": 6874,
         "client": 12413,
-        "total": 19280
+        "total": 19287
       },
       "description": "Offline YAML syntax/tab/duplicate-key linter & Kubernetes manifest security/reliability auditor (0-100 hardening score, /k8s-audit) for DeepSeek Harness."
     }

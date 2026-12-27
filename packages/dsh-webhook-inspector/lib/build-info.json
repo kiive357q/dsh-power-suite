@@ -2,8 +2,8 @@
   "package": "dsh-webhook-inspector",
   "version": "0.1.0",
   "dsh": ">=0.2.2-rc.5 <0.3.0",
-  "serverBytes": 5604,
+  "serverBytes": 5618,
   "clientBytes": 12067,
   "minified": true,
-  "built": "2026-12-14T14:39:59.944Z"
+  "built": "2026-12-27T07:37:33.822Z"
 }
